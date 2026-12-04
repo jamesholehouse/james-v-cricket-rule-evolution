@@ -116,7 +116,7 @@
   "sig": "57cb4957e25c",
   "role": "secondary",
   "subtype": "split",
-  "why": "Stumping is split out of old Law 17 (and from the wicket-keeper Law) into its own new Law 23 'Stumped'. The rule change stays primary: the Law now requires that the ball not be touched by bat or hand and that the wicket be put down by the wicket-keeper."
+  "why": "Stumping is split out of old Law 17 (and from clauses of other old Laws) into its own new Law 23 'Stumped'. The rule change stays primary: the Law now requires that the ball not be touched by bat or hand and that the wicket be put down by the wicket-keeper."
  },
  {
   "event_id": "1857_1884_E033",
@@ -187,13 +187,6 @@
   "role": "primary",
   "subtype": "merge",
   "why": "Old Law 40 (foot-fault: umpire must call 'no ball' if the bowler's foot is not behind the bowling crease and within the return crease) is dissolved into the delivery Law, new Law 11 ('otherwise the umpire shall call \"No-Ball\"')."
- },
- {
-  "event_id": "1857_1884_E056",
-  "sig": "14452cff6843",
-  "role": "secondary",
-  "subtype": "pure_relocation",
-  "why": "The wicket-keeper Law is renumbered from old Law 35 to new Law 42. The rule change stays primary: 'shall stand behind the wicket' is added, the no-movement rule becomes 'noise, or motion' that incommodes the striker, and exceptions under Laws 26-30 are added."
  },
  {
   "event_id": "1857_1884_E057",

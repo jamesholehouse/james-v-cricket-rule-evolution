@@ -116,7 +116,7 @@ fig.tight_layout()
 save(fig, "01_rule_change_over_time.png")
 
 # ---------- 2/3. additions and subtractions ----------
-reloc_ev = {r["event_id"] for r in labels if r["category"] == "RELOCATION" or r["secondary_category"] == "RELOCATION"}
+reloc_ev = {r["event_id"] for r in labels if r["category"] == "RELOCATION" or r["relocation_secondary"]}
 sub_ev = {r["event_id"] for r in sub}
 words = lambda t: len((t or "").split())
 
@@ -155,7 +155,7 @@ for kind, fname, col in (("merge", "04_mergers.png", YELLOW), ("split", "05_spli
     for r in labels:
         if r["category"] == "RELOCATION" and r["subtype"] == kind:
             prim[r["pair"]] += 1
-        if r["secondary_category"] == "RELOCATION" and r["secondary_subtype"] == kind:
+        if r["relocation_secondary"] == kind:
             sec[r["pair"]] += 1
     fig, ax = plt.subplots(figsize=(13, 4.8))
     bt = stack(ax, [[prim[p] for p in PAIRS], [sec[p] for p in PAIRS]], [col, BLUE],

@@ -112,6 +112,8 @@ def apply_relocation(l, e, rl, problems):
         if not l["rationale"]:
             l["rationale"] = o["why"]
     else:
+        # always recorded in its own field, because the secondary_category slot may already hold another (e.g. UNCATEGORISED) tag
+        l["relocation_secondary"] = o["subtype"]
         if l["secondary_category"]:
             l["notes"] = (l["notes"] + " " if l["notes"] else "") + f"Also a relocation ({o['subtype']}): {o['why']}"
         else:
@@ -324,7 +326,7 @@ def main():
                              secondary_category=l["secondary_category"], secondary_subtype=l["secondary_subtype"],
                              confidence=l["confidence"], basis=l["basis"], rationale=l["rationale"],
                              evidence=";".join(l["evidence"]), date_evidence=l["date_evidence"], integrity=l["integrity"],
-                             notes=l["notes"], label_ref=l.get("_ref", "mechanical"), semantic_only=int(is_semantic(l)), scope_change=int(is_scope(l)), source_edition_issue=int(edition_issue(l)), substantive_change=int((not is_semantic(l) or is_scope(l) or l["category"] == "RELOCATION" or l["secondary_category"] == "RELOCATION") and l["category"] != "NOT_A_CHANGE" or l["category"] == "RELOCATION"), review_status=VERD.get(e["event_id"],{}).get("status","unreviewed"), reviewer_notes=VERD.get(e["event_id"],{}).get("note",""), taxonomy_version=TAX["version"]))
+                             notes=l["notes"], label_ref=l.get("_ref", "mechanical"), semantic_only=int(is_semantic(l)), scope_change=int(is_scope(l)), source_edition_issue=int(edition_issue(l)), relocation_secondary=l.get("relocation_secondary", ""), substantive_change=int((not is_semantic(l) or is_scope(l) or l["category"] == "RELOCATION" or bool(l.get("relocation_secondary"))) and l["category"] != "NOT_A_CHANGE" or l["category"] == "RELOCATION"), review_status=VERD.get(e["event_id"],{}).get("status","unreviewed"), reviewer_notes=VERD.get(e["event_id"],{}).get("note",""), taxonomy_version=TAX["version"]))
     json.dump(keys, open(KEYFILE, "w"), indent=0, sort_keys=True)
     if rows:
         with open(OUT, "w", newline="") as f:

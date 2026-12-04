@@ -134,15 +134,6 @@
   }
  },
  {
-  "event_id": "1902_1906_E015",
-  "sig": "07229cfddf30",
-  "why": "F3: secondary category repeated the primary; the specific source (Cricket 1906) gives a fairness reason for the two-day time limit.",
-  "set": {
-   "secondary_category": "",
-   "secondary_subtype": ""
-  }
- },
- {
   "event_id": "1884_1890_E023",
   "sig": "fcf283d7cf0d",
   "why": "F3: nothing supports the secondary EXTERNAL_FORCE.",
@@ -388,6 +379,343 @@
   "why": "G-pass: the difference is a printing variant of the 1900 Wright pamphlet (1902 reads 'then'), not a formatting difference.",
   "set": {
    "subtype": "edition_artefact"
+  }
+ },
+ {
+  "event_id": "1902_1906_E015",
+  "sig": "07229cfddf30",
+  "why": "F3: secondary category repeated the primary; the specific source (Cricket 1906) gives a fairness reason for the two-day time limit. G2: the 1906 Cricket report (S36-08) states a fairness purpose for the time limit; secondary ENJOYMENT/fairness_spirit restored.",
+  "set": {
+   "secondary_category": "ENJOYMENT",
+   "secondary_subtype": "fairness_spirit"
+  }
+ },
+ {
+  "event_id": "1828_1830_E008",
+  "sig": "6d0d7314c5d8",
+  "why": "G2 (stated-cause check): the event is the unofficial 1830 booklet's c.1811 wording replacing the 1828 reprint's 1816 wording (text runs backwards); not a change to the Laws.",
+  "set": {
+   "category": "NOT_A_CHANGE",
+   "subtype": "edition_artefact",
+   "confidence": "medium",
+   "basis": "derived",
+   "secondary_category": "",
+   "secondary_subtype": ""
+  },
+  "append": {
+   "what_changed": "[Corrected: artefact of the unofficial 1830 booklet, not a rule change.]"
+  }
+ },
+ {
+  "event_id": "1896_1900_E016",
+  "sig": "049ce4c581e0",
+  "why": "G2 (stated-cause check): 'either umpire' in Law 10 is a printing variant of the Wright & Co. 1900 text; ACS 1899 and 1902 keep 'the umpire' in Law 10. The real 1899 change is to Law 48A (event 1896_1900_E029).",
+  "set": {
+   "category": "NOT_A_CHANGE",
+   "subtype": "edition_artefact",
+   "confidence": "medium",
+   "basis": "derived",
+   "secondary_category": "",
+   "secondary_subtype": ""
+  },
+  "append": {
+   "what_changed": "[Corrected: printing variant, not a change to Law 10.]"
+  }
+ },
+ {
+  "event_id": "1803_1806_E003",
+  "sig": "c2fcc663a9e6",
+  "why": "G2 (stated-cause check): Rait Kerr serial 50 records when the plural 'bails' first appears, not why; the purpose is the labeller's inference.",
+  "set": {
+   "basis": "inferred"
+  }
+ },
+ {
+  "event_id": "1923_1932_E013",
+  "sig": "8990a6bb4d84",
+  "why": "G2 (stated-cause check): the source records the change but gives no purpose for it.",
+  "set": {
+   "basis": "inferred"
+  }
+ },
+ {
+  "event_id": "1968_1980_E048",
+  "sig": "43d073045073",
+  "why": "G2 (stated-cause check): the cause rests on Wikipedia placing the pad-play controversy next to the 1972 change; no source says one caused the other.",
+  "set": {
+   "basis": "inferred",
+   "confidence": "low"
+  }
+ },
+ {
+  "event_id": "2010_2017_E052",
+  "sig": "fa18711223c0",
+  "why": "G2 (stated-cause check): the only purpose cited is the 2017 preface's aim for the whole Code, which is an inferred basis under the project rule.",
+  "set": {
+   "basis": "inferred"
+  }
+ },
+ {
+  "event_id": "2017_2019_E063",
+  "sig": "e390982e8473",
+  "why": "G2 (stated-cause check): the rationale itself says it follows from the Law 41.7 rework; S04 gives no separate reason.",
+  "set": {
+   "basis": "inferred"
+  }
+ },
+ {
+  "event_id": "1900_1902_E002",
+  "sig": "b881bc5d35c0",
+  "why": "G2 (stated-cause check): Rait Kerr's 'Legislation of a general nature' / 'Other measures adopted to assist the bowler' passages are in chapter 4, not chapter 5.",
+  "replace": {
+   "rationale": [
+    "Rait Kerr serial 114 (May 2nd 1900): enforcement of the follow-on becomes optional; one-day limit 75 runs. In ch. 5 he says the follow-on and declaration changes of the period 'were primarily directed towards reducing the number of drawn matches', that the compulsory rule forced a side 'to field for two consecutive innings on the improved pitches of the day, and then possibly to have to bat last on a crumbling pitch', and that pressure from Australia and the failure to win the 1899 Old Trafford Test after Australia had automatically followed on brought 'the change to an optional rule in the following year'.",
+    "Rait Kerr serial 114 (May 2nd 1900): enforcement of the follow-on becomes optional; one-day limit 75 runs. In ch. 4 he says the follow-on and declaration changes of the period 'were primarily directed towards reducing the number of drawn matches', that the compulsory rule forced a side 'to field for two consecutive innings on the improved pitches of the day, and then possibly to have to bat last on a crumbling pitch', and that pressure from Australia and the failure to win the 1899 Old Trafford Test after Australia had automatically followed on brought 'the change to an optional rule in the following year'."
+   ]
+  }
+ },
+ {
+  "event_id": "1900_1902_E057",
+  "sig": "5825b9cd4b9d",
+  "why": "G2 (stated-cause check): Rait Kerr's 'Legislation of a general nature' / 'Other measures adopted to assist the bowler' passages are in chapter 4, not chapter 5.",
+  "replace": {
+   "rationale": [
+    "Rait Kerr serial 114 (May 2nd 1900): follow-on optional, limits 150 (three-day) and 100 (two-day). Ch. 5 gives the cause: the follow-on/declaration changes 'were primarily directed towards reducing the number of drawn matches'; the compulsory rule was absurd on improved pitches, and pressure from Australia plus the failure to win the 1899 Old Trafford Test after Australia had automatically followed on brought the optional rule 'in the following year'.",
+    "Rait Kerr serial 114 (May 2nd 1900): follow-on optional, limits 150 (three-day) and 100 (two-day). Ch. 4 gives the cause: the follow-on/declaration changes 'were primarily directed towards reducing the number of drawn matches'; the compulsory rule was absurd on improved pitches, and pressure from Australia plus the failure to win the 1899 Old Trafford Test after Australia had automatically followed on brought the optional rule 'in the following year'."
+   ]
+  }
+ },
+ {
+  "event_id": "1900_1902_E058",
+  "sig": "62881db4c2ab",
+  "why": "G2 (stated-cause check): Rait Kerr's 'Legislation of a general nature' / 'Other measures adopted to assist the bowler' passages are in chapter 4, not chapter 5.",
+  "replace": {
+   "rationale": [
+    "Rait Kerr serial 115 (May 2nd 1900): declaration allowed in a three-day match after the start of the luncheon interval on the second day. Ch. 5: the follow-on and declaration alterations of the period 'were primarily directed towards reducing the number of drawn matches, which resulted from the huge scores following on the improvement of pitches and batting technique'. He states this for the declaration changes as a group, hence medium confidence. The Notes are interpretations of the 1902 Lacey edition.",
+    "Rait Kerr serial 115 (May 2nd 1900): declaration allowed in a three-day match after the start of the luncheon interval on the second day. Ch. 4: the follow-on and declaration alterations of the period 'were primarily directed towards reducing the number of drawn matches, which resulted from the huge scores following on the improvement of pitches and batting technique'. He states this for the declaration changes as a group, hence medium confidence. The Notes are interpretations of the 1902 Lacey edition."
+   ]
+  }
+ },
+ {
+  "event_id": "1902_1906_E016",
+  "sig": "27d6a3e14102",
+  "why": "G2 (stated-cause check): Rait Kerr's 'Legislation of a general nature' / 'Other measures adopted to assist the bowler' passages are in chapter 4, not chapter 5.",
+  "replace": {
+   "rationale": [
+    "Rait Kerr serial 117 (May 7th 1902): the bowling crease is lengthened to 8 feet 8 inches. In ch. 5, under 'Other measures adopted to assist the bowler' (measures showing 'the restoration of the balance of power between the bowler and the batsman'), he says 'In 1902 on the recommendation of the County captains the length of the Bowling crease was increased by two feet to eight feet eight inches', a change first proposed by the umpire Thoms in 1888.",
+    "Rait Kerr serial 117 (May 7th 1902): the bowling crease is lengthened to 8 feet 8 inches. In ch. 4, under 'Other measures adopted to assist the bowler' (measures showing 'the restoration of the balance of power between the bowler and the batsman'), he says 'In 1902 on the recommendation of the County captains the length of the Bowling crease was increased by two feet to eight feet eight inches', a change first proposed by the umpire Thoms in 1888."
+   ]
+  }
+ },
+ {
+  "event_id": "1908_1910_E013",
+  "sig": "4eaca61b854a",
+  "why": "G2 (stated-cause check): Rait Kerr's 'Legislation of a general nature' / 'Other measures adopted to assist the bowler' passages are in chapter 4, not chapter 5.",
+  "replace": {
+   "rationale": [
+    "Rait Kerr serial 119 (May 4th 1910): a declaration is allowed at any time on the second day of a three-day match. Ch. 5: the follow-on and declaration alterations of the period 'were primarily directed towards reducing the number of drawn matches' (stated for these Laws as a group, hence medium).",
+    "Rait Kerr serial 119 (May 4th 1910): a declaration is allowed at any time on the second day of a three-day match. Ch. 4: the follow-on and declaration alterations of the period 'were primarily directed towards reducing the number of drawn matches' (stated for these Laws as a group, hence medium)."
+   ]
+  }
+ },
+ {
+  "event_id": "1932_1939_E040",
+  "sig": "2d618f1c5ea1",
+  "why": "G2 (stated-cause check): the phrase is a formula Rait Kerr says all agreed, not his own words.",
+  "replace": {
+   "rationale": [
+    "he calls it 'an offence against the spirit of the game'",
+    "he says it was agreed by all to be 'an offence against the spirit of the game'"
+   ]
+  }
+ },
+ {
+  "event_id": "2017_2019_E062",
+  "sig": "772893a7eccf",
+  "why": "G2 (stated-cause check): the 'overly harsh' words are the world-wide feedback reported by MCC (S04), not MCC's own judgement; S04 treats player safety as the aim being maintained, not the cause.",
+  "set": {
+   "secondary_category": "",
+   "secondary_subtype": ""
+  },
+  "replace": {
+   "rationale": [
+    "MCC (S04): the 2017 rule was 'overly harsh, particularly on younger bowlers'",
+    "MCC (S04) reports that feedback from around the world found the 2017 rule 'overly harsh, particularly on younger bowlers'"
+   ]
+  }
+ },
+ {
+  "event_id": "2017_2019_E066",
+  "sig": "3689d49b5852",
+  "why": "G2 (stated-cause check): S04 says the accidental run-out scenario 'has come to light principally on the back of TV replays'; the change was made because some did not feel the 'attempt' wording allowed such run-outs. The dropped last sentence of 41.2 is 'determined to be more umpire guidance than Laws' (S04).",
+  "set": {
+   "secondary_category": "",
+   "secondary_subtype": ""
+  },
+  "replace": {
+   "rationale": [
+    "made 'principally on the back of TV replays' of accidental run-outs of the non-striker by the bowler.",
+    "the scenario of accidental run-outs of the non-striker by the bowler 'has come to light principally on the back of TV replays' (S04). The final sentence of 41.2 was dropped as 'more umpire guidance than Laws' (S04)."
+   ]
+  }
+ },
+ {
+  "event_id": "2017_2019_E069",
+  "sig": "0f48ff928dd1",
+  "why": "G2 (stated-cause check): S04 reads 'is thus the embodiment of the player he/she is replacing'; quote trimmed to the exact words.",
+  "replace": {
+   "rationale": [
+    "'is the embodiment of the player he/she is replacing'",
+    "'the embodiment of the player he/she is replacing'"
+   ]
+  }
+ },
+ {
+  "event_id": "2010_2017_E079",
+  "sig": "e9facca60804",
+  "why": "G2 (stated-cause check): the quoted 'additional clarity ... when fielders work as a team' is S03's reason for Law 19 (Boundaries); S03's reason for the Caught Law is that it 'has been reworded and renumbered to add clarification to what constitutes a fair catch' and the boundary-catch circumstances 'have been fully clarified'. The 2017 additions in 33.2.2.3 have no stated cause.",
+  "replace": {
+   "rationale": [
+    "MCC's 2013 explanation of the boundary-catch rewrite (S03): the changes 'give additional clarity ... when fielders work as a team' and the Law is 'fully clarified' (2013 part).",
+    "MCC's 2013 explanation (S03): the Caught Law 'has been reworded and renumbered to add clarification to what constitutes a fair catch', and 'the circumstances surrounding what constitutes a fair catch on the boundary have been fully clarified' (2013 part)."
+   ]
+  }
+ },
+ {
+  "event_id": "2010_2017_E038",
+  "sig": "1625665977d4",
+  "why": "G2 (stated-cause check): the event also removes the protective-helmet dead-ball case and 'Lost ball is called' in 2017 (no stated cause) and changes 'a serious injury' to 'a possibly serious injury'; the gender wording is semantic only.",
+  "set": {
+   "secondary_category": "UNCATEGORISED",
+   "secondary_subtype": "no_cause_stated"
+  },
+  "append": {
+   "what_changed": "Also in this event (2017): the protective-helmet dead-ball case and 'Lost ball is called' are removed; 'a serious injury' becomes 'a possibly serious injury'; pronouns made gender-neutral."
+  }
+ },
+ {
+  "event_id": "2010_2017_E042",
+  "sig": "9640515a1475",
+  "why": "G2 (stated-cause check): the 2017 items in the event (underarm No ball, over-head bouncer, fielder intercepting, deliberate front-foot No ball, caution to warning) have no stated cause.",
+  "set": {
+   "secondary_category": "UNCATEGORISED",
+   "secondary_subtype": "no_cause_stated"
+  }
+ },
+ {
+  "event_id": "1884_1890_E011",
+  "sig": "8e02b8774a25",
+  "why": "G2 (stated-cause check): the bowler/batsman-balance secondary is not supported: Rait Kerr says the longer over 'off-set' the change-of-ends help to the bowler.",
+  "set": {
+   "secondary_category": "",
+   "secondary_subtype": ""
+  }
+ },
+ {
+  "event_id": "1947_1952_E005",
+  "sig": "d8b82e0b4c6b",
+  "why": "G2 (stated-cause check): the removal follows from the Australian Board's September 1951 decision, so it is a consequential change, not a codification.",
+  "set": {
+   "subtype": "consequential"
+  }
+ },
+ {
+  "event_id": "2017_2019_E036",
+  "sig": "ee3d91730d2b",
+  "why": "G2 (stated-cause check): the merged second label (21.12 revoking the No ball call) is ENJOYMENT/fairness_spirit, stated by S04; the TV-replays background belongs to 41.16.",
+  "set": {
+   "secondary_category": "ENJOYMENT",
+   "secondary_subtype": "fairness_spirit"
+  }
+ },
+ {
+  "event_id": "2010_2017_E023",
+  "sig": "275ec00e0a0b",
+  "why": "G2 (stated-cause check): a pronoun/gender-neutral rewording changes no rule; the cause (S02) is social, not legal. Recategorised as semantic-only; the S02 passage stays in the rationale.",
+  "set": {
+   "category": "SEMANTIC_WORDING",
+   "subtype": "pronoun_gender"
+  }
+ },
+ {
+  "event_id": "2010_2017_E027",
+  "sig": "4ebfbbd32083",
+  "why": "G2 (stated-cause check): a pronoun/gender-neutral rewording changes no rule; the cause (S02) is social, not legal. Recategorised as semantic-only; the S02 passage stays in the rationale.",
+  "set": {
+   "category": "SEMANTIC_WORDING",
+   "subtype": "pronoun_gender"
+  }
+ },
+ {
+  "event_id": "2010_2017_E059",
+  "sig": "4aba4160329c",
+  "why": "G2 (stated-cause check): a pronoun/gender-neutral rewording changes no rule; the cause (S02) is social, not legal. Recategorised as semantic-only; the S02 passage stays in the rationale.",
+  "set": {
+   "category": "SEMANTIC_WORDING",
+   "subtype": "pronoun_gender"
+  }
+ },
+ {
+  "event_id": "2010_2017_E092",
+  "sig": "fc9fa2c780bd",
+  "why": "G2 (stated-cause check): a pronoun/gender-neutral rewording changes no rule; the cause (S02) is social, not legal. Recategorised as semantic-only; the S02 passage stays in the rationale.",
+  "set": {
+   "category": "SEMANTIC_WORDING",
+   "subtype": "pronoun_gender"
+  }
+ },
+ {
+  "event_id": "2010_2017_E002",
+  "sig": "b94cc4413b21",
+  "why": "G2 (stated-cause check): the event is mainly new definitions (off side, on side, in front of and behind the popping crease) plus gender-neutral rewording; no source states why the definitions were added.",
+  "set": {
+   "category": "STRUCTURAL",
+   "subtype": "codification_definition",
+   "basis": "inferred",
+   "confidence": "medium",
+   "secondary_category": "SEMANTIC_WORDING",
+   "secondary_subtype": "pronoun_gender"
+  },
+  "append": {
+   "notes": "The gender-neutral rewording is stated by MCC (S02) as the aim of the 2017 Code's drafting."
+  }
+ },
+ {
+  "event_id": "2010_2017_E036",
+  "sig": "25b1c57891e1",
+  "why": "G2 (stated-cause check): the event also replaces the umpires' dispute clause (2010 Law 3.12 -> 2017 2.11 'the umpires together shall make the final decision') and drops 'of his intention to do so'; no source states why. The gender-neutral wording is semantic only.",
+  "set": {
+   "category": "UNCATEGORISED",
+   "subtype": "no_cause_stated",
+   "basis": "none",
+   "confidence": "medium",
+   "secondary_category": "SEMANTIC_WORDING",
+   "secondary_subtype": "pronoun_gender"
+  },
+  "append": {
+   "what_changed": "Also: the umpires' dispute clause is rewritten ('the umpires together shall make the final decision') and 'of his intention to do so' is dropped."
+  }
+ },
+ {
+  "event_id": "1939_1947_E042",
+  "sig": "4c901309b861",
+  "why": "G2 (stated-cause check): S39 press items are marked unverified/not-to-be-quoted; neither label depends on them.",
+  "set": {
+   "evidence": [
+    "S16",
+    "S09"
+   ]
+  }
+ },
+ {
+  "event_id": "1939_1947_E021",
+  "sig": "6d06ae803fd9",
+  "why": "G2 (stated-cause check): S39 press items are marked unverified/not-to-be-quoted; neither label depends on them.",
+  "set": {
+   "evidence": [
+    "S16",
+    "S09"
+   ]
   }
  }
 ]

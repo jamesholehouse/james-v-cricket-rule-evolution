@@ -142,7 +142,7 @@
  {
   "event_id": "1939_1947_E010",
   "sig": "b8c47448af5c",
-  "role": "primary",
+  "role": "secondary",
   "subtype": "split",
   "why": "The beating-the-pitch/sawdust provision of old Law 9 and its Note (d) on foot-holes are split off into a new Law 12 'Maintenance of the Pitch', with the added cross-reference 'provided Law 46 be not thereby contravened'."
  },
@@ -166,13 +166,6 @@
   "role": "secondary",
   "subtype": "pure_relocation",
   "why": "The declaration Law moves from Law 54 to Law 15 (next to the innings and follow-on Laws); its Notes move to Law 10 Note 3 and Law 22 Note 3 or are dropped. Also changed: in three-day matches a declaration may be made 'on the second and succeeding days' (1939: 'at any time on the second day'), and it is made by the Captain."
- },
- {
-  "event_id": "1939_1947_E017",
-  "sig": "6db23017c125",
-  "role": "primary",
-  "subtype": "pure_relocation",
-  "why": "Old Law 55 (no play on the first day(s)) is moved to new Law 16 and recast as one general sentence: Laws 14 and 15 apply according to the number of days' play remaining."
  },
  {
   "event_id": "1939_1947_E019",
@@ -287,41 +280,6 @@
   "why": "Law 3 absorbs old Law 52 ('No Umpire shall be changed during a match without the consent of both Captains') while its 1939 Notes move to Laws 4, 45 and 46. Also changed: umpires appointed 'before the toss for innings' to control the game 'with absolute impartiality'."
  },
  {
-  "event_id": "1939_1947_E040",
-  "sig": "15f85be3b790",
-  "role": "secondary",
-  "subtype": "pure_relocation",
-  "why": "The Bye and Leg Bye Law moves from Law 17 to Law 30. Also changed: a leg bye off the striker's 'dress or person except his hand', and 'If the striker wilfully deflects the ball with any part of his person, no runs are scored, and the batsmen may not change ends' (1939: kicks the ball)."
- },
- {
-  "event_id": "1939_1947_E048",
-  "sig": "8d77c619440e",
-  "role": "secondary",
-  "subtype": "pure_relocation",
-  "why": "The Bowled Law moves from Law 21 to Law 34 (the dismissal Laws are regrouped). Also changed: out Bowled if he 'kicks or hits' the ball on to his wicket before completing his stroke, and the Note on a stump bowled down with the bails remaining is dropped."
- },
- {
-  "event_id": "1939_1947_E051",
-  "sig": "3f8329621355",
-  "role": "secondary",
-  "subtype": "pure_relocation",
-  "why": "Judged by the text, the Hit the Ball Twice Law moves from old Law 27 to new Law 37 (the pairing with old Law 28 Run out is a Law-number artefact). Also changed: 'except for the sole purpose of guarding his wicket', no runs from a ball lawfully struck twice except from an overthrow, and returning the ball to a fieldsman with the bat infringes the Law."
- },
- {
-  "event_id": "1939_1947_E053",
-  "sig": "413bb63d0878",
-  "role": "primary",
-  "subtype": "pure_relocation",
-  "why": "The Hit Wicket Law moves from Law 25 to Law 38 and its Notes are merged into one list; 'or dress' is dropped because 'person' now includes dress by a general Note. No change to what is required."
- },
- {
-  "event_id": "1939_1947_E054",
-  "sig": "8d91a6215340",
-  "role": "secondary",
-  "subtype": "pure_relocation",
-  "why": "The L.B.W. Law moves from Law 24 to Law 39, with the 'touched bat or hand first' Note moving into the Law. Also changed: the striker's person must be in a straight line between wicket and wicket 'even though the point of impact be above the level of the bails', and a ball intercepted full pitch is covered."
- },
- {
   "event_id": "1939_1947_E055",
   "sig": "90e96ef586cd",
   "role": "primary",
@@ -424,7 +382,7 @@
   "sig": "8f20ed6c53ad",
   "role": "primary",
   "subtype": "merge",
-  "why": "Old Law 16 (start of play delayed by weather) disappears as a Law and is merged into the follow-on Law 13 as 'Day's Play Lost'. The receiving Law 13 record is event 1968_1980_E009, which is not on the candidate list."
+  "why": "Old Law 16 (start of play delayed by weather) disappears as a Law and is merged into the follow-on Law 13 as 'Day's Play Lost'. The receiving event carries the secondary merge tag."
  },
  {
   "event_id": "1968_1980_E013",
@@ -452,7 +410,7 @@
   "sig": "07daedd8ba19",
   "role": "primary",
   "subtype": "merge",
-  "why": "Old Law 27 (No Ball continued: ball not dead on the call, runs, out from a No Ball) disappears as a Law and is merged into Law 24 'No Ball'. The receiving Law 24 record is event 1968_1980_E028, which is not on the candidate list."
+  "why": "Old Law 27 (No Ball continued: ball not dead on the call, runs, out from a No Ball) disappears as a Law and is merged into Law 24 'No Ball'. The receiving event carries the secondary merge tag."
  },
  {
   "event_id": "1968_1980_E032",
@@ -501,7 +459,7 @@
   "sig": "9ae51df2f63f",
   "role": "primary",
   "subtype": "merge",
-  "why": "Old Law 33 (Batsman Retiring) disappears as a Law and is merged into Law 2 (Substitutes and Runners; Batsman Retiring; Batsman Commencing Innings). The receiving Law 2 record is event 1968_1980_E017, which is not on the candidate list."
+  "why": "Old Law 33 (Batsman Retiring) disappears as a Law and is merged into Law 2 (Substitutes and Runners; Batsman Retiring; Batsman Commencing Innings). The receiving event carries the secondary merge tag."
  },
  {
   "event_id": "1968_1980_E046",
@@ -536,6 +494,6 @@
   "sig": "6ab7a75fa2de",
   "role": "primary",
   "subtype": "merge",
-  "why": "Old Law 45 (umpires' duties before the toss: special regulations, conditions, wickets, watch or clock) disappears as a Law and is folded into Law 3 'The Umpires'. The receiving Law 3 record is event 1968_1980_E036, which is not on the candidate list."
+  "why": "Old Law 45 (umpires' duties before the toss: special regulations, conditions, wickets, watch or clock) disappears as a Law and is folded into Law 3 'The Umpires'. The receiving event carries the secondary merge tag."
  }
 ]

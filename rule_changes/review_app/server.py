@@ -202,7 +202,7 @@ class H(BaseHTTPRequestHandler):
             out = []
             for s, r in zip(rows, LABELS):
                 if q.get("pair") and s["pair"] != q["pair"]: continue
-                if q.get("category") and s["category"] != q["category"]: continue
+                if q.get("category") and s["category"] not in q["category"].split(","): continue
                 if q.get("status") and s["status"] != q["status"]: continue
                 if q.get("basis") and s["basis"] != q["basis"]: continue
                 if q.get("confidence") and s["confidence"] != q["confidence"]: continue

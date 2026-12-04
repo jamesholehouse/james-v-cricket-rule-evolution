@@ -44,6 +44,11 @@ small{color:var(--mut)}@media(max-width:800px){body{flex-direction:column;height
   <label><input type="checkbox" id="substantive"> substantive only</label>
   <label><input type="checkbox" id="suspect"> integrity: suspect</label>
  </div>
+ <div id="presets" style="padding:6px 8px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px;align-items:center"><small>Quick views:</small>
+  <button onclick="preset({basis:'stated',category:'ENJOYMENT,NOVEL_EVENT,EXTERNAL_FORCE,ECONOMY'},'Stated causes: causal categories')">Stated cause (causal)</button>
+  <button onclick="preset({basis:'stated',category:'STRUCTURAL'},'Stated purpose: structural')">Stated purpose (structural)</button>
+  <button onclick="preset({basis:'stated'},'All stated')">All stated</button>
+  <button onclick="preset({},'')">Reset</button><small id="plab"></small></div>
  <div id="prog"></div><div id="list"></div>
 </div>
 <div id="main"><p>Select an event. Keys: <b>j/k</b> next/previous, <b>c</b> confirm, <b>x</b> reject, <b>r</b> needs research, <b>e</b> edited (focus note).</p></div>
@@ -62,11 +67,13 @@ async function init(){const m=await api("/api/meta");
  $("#pair").innerHTML='<option value="">all pairs</option>'+m.pairs.map(p=>`<option>${p}</option>`).join("");
  $("#category").innerHTML='<option value="">all categories</option>'+m.categories.map(p=>`<option>${p}</option>`).join("");
  $("#status").innerHTML='<option value="">any status</option>'+m.statuses.map(p=>`<option>${p}</option>`).join("");
- for(const id of["q","pair","category","status","basis","confidence","substantive","suspect"])$("#"+id).addEventListener("input",load);
+ for(const id of["q","pair","category","status","basis","confidence","substantive","suspect"])$("#"+id).addEventListener("input",()=>{delete extra[id];if(!Object.keys(extra).length)$("#plab").textContent="";load()});
  const h=location.hash.slice(1);await load();if(h)open(h)}
+let extra={};
+function preset(o,label){extra=o;for(const id of["q","pair","category","status","basis","confidence"])$("#"+id).value="";$("#substantive").checked=false;$("#suspect").checked=false;$("#plab").textContent=label?" showing: "+label:"";load()}
 async function load(){const p=new URLSearchParams();
  for(const id of["q","pair","category","status","basis","confidence"])if($("#"+id).value)p.set(id,$("#"+id).value);
- if($("#substantive").checked)p.set("substantive","1");if($("#suspect").checked)p.set("suspect","1");
+ if($("#substantive").checked)p.set("substantive","1");if($("#suspect").checked)p.set("suspect","1");for(const[k,v]of Object.entries(extra))if(!p.has(k))p.set(k,v);
  const r=await api("/api/events?"+p);events=r.events;const b=r.stats.by_status;
  $("#prog").textContent=`${events.length} shown · ${r.stats.total-(b.unreviewed||0)}/${r.stats.total} reviewed (`+Object.entries(b).map(([k,v])=>k+" "+v).join(", ")+")";
  renderList()}

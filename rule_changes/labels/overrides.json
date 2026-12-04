@@ -307,5 +307,87 @@
   "append": {
    "what_changed": "ALSO a real rule change: Law 21: the result conditions change ('at the end of the match' dropped; the win-by-Penalty-runs test is re-formed)."
   }
+ },
+ {
+  "event_id": "2010_2017_E029",
+  "sig": "4189e911bba9",
+  "why": "G-pass: the Obstructing-the-field runs clause was already in Law 18 of the 2010 text (processed 2010 Law 18 reads 'dismissed Obstructing the field, the batting side shall also score the runs completed before the offence'); only the catch-prevented exception is taken over from Law 37 and the wording is extended.",
+  "replace": {
+   "what_changed": [
+    "(the rule already existed in Law 37.5 of the 2010 text and is relocated into Law 18)",
+    "(the Obstructing-the-field runs clause was already in Law 18 of the 2010 text; the new part is the exception that no runs other than penalties are scored when the obstruction prevented a catch, taken over from Law 37.5)"
+   ]
+  }
+ },
+ {
+  "event_id": "2010_2017_E058",
+  "sig": "7e415a1e1957",
+  "why": "G-pass: the gloves-webbing specification is still in Law 27 in 2017 (27.2, reworded and cross-referring to Appendix E); it was not moved out of the Law.",
+  "replace": {
+   "what_changed": [
+    "the gloves-webbing specification is moved out of the Law (to Appendix E of the Laws);",
+    "the gloves-webbing specification stays in the Law (reworded, with a cross-reference to Appendix E);"
+   ]
+  }
+ },
+ {
+  "event_id": "2010_2017_E087",
+  "sig": "29e87221c2a6",
+  "why": "G-pass: the removed Law 38 clause duplicated a rule already in Law 18 in 2010 (Law 18 had 'If, however, a striker who has a runner is himself dismissed Run out, no runs other than penalties shall be scored'), so this is removal of a duplicate, not a transfer.",
+  "replace": {
+   "what_changed": [
+    "the substance reappears in Law 18.",
+    "the same rule was already in Law 18 (2010), so this removes a duplicate; Law 18 is reworded in 2017."
+   ]
+  }
+ },
+ {
+  "event_id": "2010_2017_E089",
+  "sig": "05cbd091d23d",
+  "why": "G-pass: the 2017 text of these clauses cites '38.1', i.e. they stay in the Run-out Law; the pipeline pairs them with Law 39 only because of how the digitised 2017 text is split at the Law 38/39 boundary. No move.",
+  "set": {
+   "category": "NOT_A_CHANGE",
+   "subtype": "segmentation_artefact",
+   "confidence": "medium",
+   "basis": "derived",
+   "secondary_category": "",
+   "secondary_subtype": ""
+  },
+  "replace": {
+   "what_changed": [
+    "moves from the Run-out Law to Stumped.",
+    "appears to move from the Run-out Law to Stumped, but the 2017 text keeps it in the Run-out Law (cross-reference '38.1'): a digitisation boundary artefact."
+   ]
+  }
+ },
+ {
+  "event_id": "1992_2000_E032",
+  "sig": "4f94a17cf599",
+  "why": "G-pass: the 1992 text has no Laws 45-46 (it has 42 Laws); Law 3 already carried the umpires' duties and Notes in 1992. The 2000 rewrite folds the Law 3 Notes into the Law text.",
+  "set": {
+   "subtype": "notes_revision"
+  },
+  "replace": {
+   "what_changed": [
+    "absorbing the former Laws 45-46 content and Notes.",
+    "bringing the 1992 Notes to Law 3 (attendance, consultation, fitness of ground, weather and light) into the Law text."
+   ]
+  }
+ },
+ {
+  "event_id": "1823_1828_E065",
+  "sig": "2fd7a1dc6b04",
+  "why": "G-pass: the difference is a source-lineage artefact of the 1828 reprint, not a formatting difference.",
+  "set": {
+   "subtype": "edition_artefact"
+  }
+ },
+ {
+  "event_id": "1896_1900_E033",
+  "sig": "688e34ca85fa",
+  "why": "G-pass: the difference is a printing variant of the 1900 Wright pamphlet (1902 reads 'then'), not a formatting difference.",
+  "set": {
+   "subtype": "edition_artefact"
+  }
  }
 ]

@@ -1,0 +1,30 @@
+[
+ {
+  "event_id": "1968_1980_E009",
+  "sig": "64230275fb02",
+  "role": "secondary",
+  "subtype": "merge",
+  "why": "Old Law 16 (start of play delayed by weather) is merged into this Law 13 as 'Day's Play Lost'. Receiving side of the merge labelled on the removal event."
+ },
+ {
+  "event_id": "1968_1980_E028",
+  "sig": "8239635e19d0",
+  "role": "secondary",
+  "subtype": "merge",
+  "why": "Old Law 27 (No Ball continued) is merged into this Law 24. Receiving side of the merge labelled on the removal event."
+ },
+ {
+  "event_id": "1968_1980_E017",
+  "sig": "aa728b670f17",
+  "role": "secondary",
+  "subtype": "merge",
+  "why": "Old Law 33 (Batsman retiring) is merged into this Law 2. Receiving side of the merge labelled on the removal event."
+ },
+ {
+  "event_id": "1968_1980_E036",
+  "sig": "8f1359c751cc",
+  "role": "secondary",
+  "subtype": "merge",
+  "why": "Old Law 45 (umpires' duties before the toss) is folded into this Law 3. Receiving side of the merge labelled on the removal event."
+ }
+]

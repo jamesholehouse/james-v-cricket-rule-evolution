@@ -1,0 +1,135 @@
+edition,node_id,relation,target,quote
+1835,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1835,WIDE.P22,interacts,No ball: same Law 13 sentence lets the striker run off a no-ball (NOBALL.P48),the striker shall be allowed as many runs as he can get
+1835,WIDE.P26,interacts,No ball: same Law 13 sentence restricts dismissals off a no-ball (NOBALL.P63),he shall not be put out except by running out
+1835,WIDE.P29,interacts,No ball: same clause enters bowlers' names for no-balls (NOBALL.P59),
+1857,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1857,WIDE.P22,interacts,No ball: same Law 13 sentence lets the striker run off a no-ball (NOBALL.P48),the striker shall be allowed as many runs as he can get
+1857,WIDE.P26,interacts,No ball: same Law 13 sentence restricts dismissals off a no-ball (NOBALL.P63),he shall not be put out except by running out
+1857,WIDE.P29,interacts,No ball: same clause enters bowlers' names for no-balls (NOBALL.P59),
+1884,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1884,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1890,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1890,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1892,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1892,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1896,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1896,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1900,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1900,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1902,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1902,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1902,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1906,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1906,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1906,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1908,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1908,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1908,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1908,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1910,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1910,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1910,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1910,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1911,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1911,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1911,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1911,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1913,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1913,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1913,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1913,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1914,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1914,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1914,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1914,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1918,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1918,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1918,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1918,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1920,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1920,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1920,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1920,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1923,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1923,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1923,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1923,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1932,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1932,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1932,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1932,WIDE.P28,interacts,"No ball: 'A Batsman cannot be stumped off a No Ball' (from 1908, NOBALL.P64): stumping is the dismissal that distinguishes a wide from a no-ball",
+1939,WIDE.P14,interacts,No ball: same Law (45/49/48a/48A) tells the umpire to call No ball instantly upon delivery (NOBALL.P43),
+1939,WIDE.P22,depends_on,"Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball', so runs off a wide are never byes (event 1857_1884_E021 for 1884)",not having been called
+1939,WIDE.P25,interacts,Law 13 Note: 'This Law should be read with Law 16 ... neither a No Ball nor Wide Ball shall be reckoned as one of the over' (no-ball note NOBALL.P57 restating the rule),
+1939,WIDE.P26,cross_reference,"Laws 23 (Stumped), 25 (Hit wicket), 28 (Run out), 29 (Handled the ball), 30 (Obstructing the field)","Laws 23, 25, 28, 29 and 30"
+1947,WIDE.P16,cross_reference,Law 28 Note 2 'The umpire signals Wide by extending both arms horizontally' (same signal printed twice),
+1947,WIDE.P20,interacts,"Law 44 (The Fieldsman): 5-run penalty for wilful stopping added 'to the score of Byes, Leg Byes, No Balls or Wides as the case may be' (event 1939_1947_E062)",No Balls or Wides as the case may be
+1947,WIDE.P22,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball (event 1939_1947_E040),not having been called
+1947,WIDE.P26,cross_reference,"Laws 38 (Hit wicket), 42 (Stumped), 36 (Handled the ball), 40 (Obstructing the field); run out",
+1952,WIDE.P16,cross_reference,Law 28 Note 2 'The umpire signals Wide by extending both arms horizontally' (same signal printed twice),
+1952,WIDE.P20,interacts,"Law 44 (The Fieldsman): 5-run penalty for wilful stopping added 'to the score of Byes, Leg Byes, No Balls or Wides as the case may be' (event 1939_1947_E062)",No Balls or Wides as the case may be
+1952,WIDE.P22,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball (event 1939_1947_E040),not having been called
+1952,WIDE.P26,cross_reference,"Laws 38 (Hit wicket), 42 (Stumped), 36 (Handled the ball), 40 (Obstructing the field); run out",
+1962,WIDE.P16,cross_reference,Law 28 Note 2 'The umpire signals Wide by extending both arms horizontally' (same signal printed twice),
+1962,WIDE.P20,interacts,"Law 44 (The Fieldsman): 5-run penalty for wilful stopping added 'to the score of Byes, Leg Byes, No Balls or Wides as the case may be' (event 1939_1947_E062)",No Balls or Wides as the case may be
+1962,WIDE.P22,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball (event 1939_1947_E040),not having been called
+1962,WIDE.P26,cross_reference,"Laws 38 (Hit wicket), 42 (Stumped), 36 (Handled the ball), 40 (Obstructing the field); run out",
+1968,WIDE.P16,cross_reference,Law 28 Note 2 'The umpire signals Wide by extending both arms horizontally' (same signal printed twice),
+1968,WIDE.P20,interacts,"Law 44 (The Fieldsman): 5-run penalty for wilful stopping added 'to the score of Byes, Leg Byes, No Balls or Wides as the case may be' (event 1939_1947_E062)",No Balls or Wides as the case may be
+1968,WIDE.P22,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball (event 1939_1947_E040),not having been called
+1968,WIDE.P26,cross_reference,"Laws 38 (Hit wicket), 42 (Stumped), 36 (Handled the ball), 40 (Obstructing the field); run out",
+1980,WIDE.P19,cross_reference,Law 23.4 (The Ball is Not Dead): '(e) The Umpire has called no ball or wide',see Law 23.4
+1980,WIDE.P20,interacts,Law 18.6 (Runs Scored for Penalties: Law 25 Wide Ball) and Law 41.1 (5-run fielding penalty scored to wides as the case may be),25. (Wide Ball)
+1980,WIDE.P22,depends_on,Law 26 (Bye and Leg-Bye): byes only off a ball 'not having been called wide or no ball',not having been called
+1980,WIDE.P22,interacts,No ball: 'a wide ball which is not a no ball' (no-ball precedence implicit; forerunner of NOBALL.P46),a wide ball which is not a no ball
+1980,WIDE.P25,cross_reference,Law 22.3 (No Ball or Wide Ball) and Law 23 Note (b)(ii): after a dead-ball call the bowler gets an additional ball if a wide has been called,unless a
+1980,WIDE.P26,cross_reference,"Laws 35 (Hit Wicket), 39 (Stumped), 33 (Handled the Ball), 37 (Obstructing the Field); run out",
+1992,WIDE.P19,cross_reference,Law 23.4 (The Ball is Not Dead): '(e) The Umpire has called no ball or wide',see Law 23.4
+1992,WIDE.P20,interacts,Law 18.6 (Runs Scored for Penalties: Law 25 Wide Ball) and Law 41.1 (5-run fielding penalty scored to wides as the case may be),25. (Wide Ball)
+1992,WIDE.P22,depends_on,Law 26 (Bye and Leg-Bye): byes only off a ball 'not having been called wide or no ball',not having been called
+1992,WIDE.P22,interacts,No ball: 'a wide ball which is not a no ball' (no-ball precedence implicit; forerunner of NOBALL.P46),a wide ball which is not a no ball
+1992,WIDE.P25,cross_reference,Law 22.3 (No Ball or Wide Ball) and Law 23 Note (b)(ii): after a dead-ball call the bowler gets an additional ball if a wide has been called,unless a
+1992,WIDE.P26,cross_reference,"Laws 35 (Hit Wicket), 39 (Stumped), 33 (Handled the Ball), 37 (Obstructing the Field); run out",
+2000,WIDE.C01,interacts,Law 24.7 / 21.8 (Ball coming to rest in front of striker's wicket): now called No ball and Dead ball (NOBALL.P42); replaces the old wide-law rule WIDE.P09,
+2000,WIDE.P01,exception_to,"No ball overrides wide: only 'a ball, not being a No ball' can be a Wide (NOBALL.P46)",not being a No ball
+2000,WIDE.P01,depends_on,WIDE.P06 definition of passing wide (normal cricket stroke),according to the definition in
+2000,WIDE.P18,cross_reference,"Law 24.10 (No ball to over-ride Wide), NOBALL.P46",See Law 24.10 (No ball to over-ride Wide)
+2000,WIDE.P20,interacts,"Laws 18.6 (runs for penalties incl. Law 25), 18.5 (deliberate short runs: wide penalty stands), 19 (boundaries: wide penalty stands with a boundary; event 2008_2010_E034), 41 (fielder: illegal fielding/helmet penalties added to the Wide; event 2008_2010_E089), 18 (events 2008_2010_E029)",the penalty for a No ball or a Wide
+2000,WIDE.P22,depends_on,"Law 26.1 (Byes): 'not being a No ball or a Wide' (2010: 'delivered by the bowler' added, event 2008_2010_E057)",not being a No ball or a Wide
+2000,WIDE.P25,cross_reference,Law 22.4 (Balls not to count in the over): '(iii) if it is a Wide',if it is a Wide
+2000,WIDE.P26,cross_reference,"Laws 33 (Handled the ball), 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out), 39 (Stumped)",
+2008,WIDE.C01,interacts,Law 24.7 / 21.8 (Ball coming to rest in front of striker's wicket): now called No ball and Dead ball (NOBALL.P42); replaces the old wide-law rule WIDE.P09,
+2008,WIDE.P01,exception_to,"No ball overrides wide: only 'a ball, not being a No ball' can be a Wide (NOBALL.P46)",not being a No ball
+2008,WIDE.P01,depends_on,WIDE.P06 definition of passing wide (normal cricket stroke),according to the definition in
+2008,WIDE.P18,cross_reference,"Law 24.10 (No ball to over-ride Wide), NOBALL.P46",See Law 24.10 (No ball to over-ride Wide)
+2008,WIDE.P20,interacts,"Laws 18.6 (runs for penalties incl. Law 25), 18.5 (deliberate short runs: wide penalty stands), 19 (boundaries: wide penalty stands with a boundary; event 2008_2010_E034), 41 (fielder: illegal fielding/helmet penalties added to the Wide; event 2008_2010_E089), 18 (events 2008_2010_E029)",the penalty for a No ball or a Wide
+2008,WIDE.P22,depends_on,"Law 26.1 (Byes): 'not being a No ball or a Wide' (2010: 'delivered by the bowler' added, event 2008_2010_E057)",not being a No ball or a Wide
+2008,WIDE.P25,cross_reference,Law 22.4 (Balls not to count in the over): '(iii) if it is a Wide',if it is a Wide
+2008,WIDE.P26,cross_reference,"Laws 33 (Handled the ball), 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out), 39 (Stumped)",
+2010,WIDE.C01,interacts,Law 24.7 / 21.8 (Ball coming to rest in front of striker's wicket): now called No ball and Dead ball (NOBALL.P42); replaces the old wide-law rule WIDE.P09,
+2010,WIDE.P01,exception_to,"No ball overrides wide: only 'a ball, not being a No ball' can be a Wide (NOBALL.P46)",not being a No ball
+2010,WIDE.P01,depends_on,WIDE.P06 definition of passing wide (normal cricket stroke),according to the definition in
+2010,WIDE.P18,cross_reference,"Law 24.10 (No ball to over-ride Wide), NOBALL.P46",See Law 24.10 (No ball to over-ride Wide)
+2010,WIDE.P20,interacts,"Laws 18.6 (runs for penalties incl. Law 25), 18.5 (deliberate short runs: wide penalty stands), 19 (boundaries: wide penalty stands with a boundary; event 2008_2010_E034), 41 (fielder: illegal fielding/helmet penalties added to the Wide; event 2008_2010_E089), 18 (events 2008_2010_E029)",the penalty for a No ball or a Wide
+2010,WIDE.P22,depends_on,"Law 26.1 (Byes): 'not being a No ball or a Wide' (2010: 'delivered by the bowler' added, event 2008_2010_E057)",not being a No ball or a Wide
+2010,WIDE.P25,cross_reference,Law 22.4 (Balls not to count in the over): '(iii) if it is a Wide',if it is a Wide
+2010,WIDE.P26,cross_reference,"Laws 33 (Handled the ball), 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out), 39 (Stumped)",
+2017,WIDE.C01,interacts,Law 24.7 / 21.8 (Ball coming to rest in front of striker's wicket): now called No ball and Dead ball (NOBALL.P42); replaces the old wide-law rule WIDE.P09,
+2017,WIDE.P01,exception_to,"No ball overrides wide: only 'a ball, not being a No ball' can be a Wide (NOBALL.P46)",not being a No ball
+2017,WIDE.P01,depends_on,WIDE.P06 definition of passing wide (normal cricket stroke),according to the definition in
+2017,WIDE.P18,cross_reference,"Law 21.13 (No ball to over-ride Wide), NOBALL.P46",See Law 21.13 (No ball to over-ride Wide)
+2017,WIDE.P20,interacts,"Laws 18.5 (deliberate short runs: umpire signals 'No ball or Wide to the scorers, if applicable' with 5 Penalty runs; event 2010_2017_E026), 18.6 (penalty runs incl. Law 22), 19 (boundaries)","signal No ball or Wide to the scorers, if applicable"
+2017,WIDE.P22,depends_on,Law 23.1 (Byes): 'not being a Wide' (byes now possible off a no-ball but still not off a wide; event 2010_2017_E049),not being a Wide
+2017,WIDE.P25,cross_reference,Law 17.3 (Validity of balls): 17.3.2.4 'if it is a Wide'; Law 20 valid-ball clause 'unless No ball or Wide ball has been called' (event 2010_2017_E041),if it is a Wide
+2017,WIDE.P26,cross_reference,"Laws 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out), 39 (Stumped)",
+2017,WIDE.P32,cross_reference,"Law 18.10.3: the bowler is debited with all runs scored as Wides (events 2010_2017_E030, E031)",all runs scored as Wides
+2019,WIDE.C01,interacts,Law 24.7 / 21.8 (Ball coming to rest in front of striker's wicket): now called No ball and Dead ball (NOBALL.P42); replaces the old wide-law rule WIDE.P09,
+2019,WIDE.P01,exception_to,"No ball overrides wide: only 'a ball, not being a No ball' can be a Wide (NOBALL.P46)",not being a No ball
+2019,WIDE.P01,depends_on,WIDE.P06 definition of passing wide (normal cricket stroke),according to the definition in
+2019,WIDE.P18,cross_reference,"Law 21.13 (No ball to over-ride Wide), NOBALL.P46",See Law 21.13 (No ball to over-ride Wide)
+2019,WIDE.P20,interacts,"Laws 18.5 (deliberate short runs: umpire signals 'No ball or Wide to the scorers, if applicable' with 5 Penalty runs; event 2010_2017_E026), 18.6 (penalty runs incl. Law 22), 19 (boundaries)","signal No ball or Wide to the scorers, if applicable"
+2019,WIDE.P22,depends_on,Law 23.1 (Byes): 'not being a Wide' (byes now possible off a no-ball but still not off a wide; event 2010_2017_E049),not being a Wide
+2019,WIDE.P25,cross_reference,Law 17.3 (Validity of balls): 17.3.2.4 'if it is a Wide'; Law 20 valid-ball clause 'unless No ball or Wide ball has been called' (event 2010_2017_E041),if it is a Wide
+2019,WIDE.P26,cross_reference,"Laws 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out), 39 (Stumped)",
+2019,WIDE.P32,cross_reference,"Law 18.10.3: the bowler is debited with all runs scored as Wides (events 2010_2017_E030, E031)",all runs scored as Wides

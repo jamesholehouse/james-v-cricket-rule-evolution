@@ -1,0 +1,387 @@
+level,unit,label,start,end,years,density,births,suspensions,revisions,recode,sample,birth_rate
+aspect,lbw,L.B.W.,1774,1785,11,4,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1785,1786,1,4,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1786,1788,2,4,2,1,2,0,all editions,1.0
+aspect,lbw,L.B.W.,1788,1803,15,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1803,1806,3,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1806,1809,3,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1809,1816,7,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1816,1820,4,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1820,1823,3,5,0,0,2,0,all editions,0.0
+aspect,lbw,L.B.W.,1823,1828,5,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1828,1830,2,5,0,0,2,0,all editions,0.0
+aspect,lbw,L.B.W.,1830,1835,5,5,0,0,2,0,all editions,0.0
+aspect,lbw,L.B.W.,1835,1857,22,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1857,1884,27,5,0,0,1,1,all editions,0.0
+aspect,lbw,L.B.W.,1884,1890,6,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1890,1892,2,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1892,1896,4,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1896,1900,4,5,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1900,1902,2,5,3,0,0,0,all editions,1.5
+aspect,lbw,L.B.W.,1902,1906,4,8,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1906,1908,2,8,1,0,1,0,all editions,0.5
+aspect,lbw,L.B.W.,1908,1910,2,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1910,1911,1,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1911,1913,2,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1913,1914,1,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1914,1918,4,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1918,1920,2,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1920,1923,3,9,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1923,1932,9,9,1,0,0,0,all editions,0.1111111111111111
+aspect,lbw,L.B.W.,1932,1939,7,10,4,0,2,0,all editions,0.5714285714285714
+aspect,lbw,L.B.W.,1939,1947,8,14,3,3,11,1,all editions,0.375
+aspect,lbw,L.B.W.,1947,1952,5,14,1,0,1,0,all editions,0.2
+aspect,lbw,L.B.W.,1952,1962,10,15,1,0,0,0,all editions,0.1
+aspect,lbw,L.B.W.,1962,1968,6,16,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,1968,1980,12,16,3,1,15,1,all editions,0.25
+aspect,lbw,L.B.W.,1980,1992,12,16,0,0,1,0,all editions,0.0
+aspect,lbw,L.B.W.,1992,2000,8,16,2,1,6,1,all editions,0.25
+aspect,lbw,L.B.W.,2000,2008,8,18,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,2008,2010,2,18,0,0,0,0,all editions,0.0
+aspect,lbw,L.B.W.,2010,2017,7,18,1,0,5,1,all editions,0.14285714285714285
+aspect,lbw,L.B.W.,2017,2019,2,19,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1752,1755,3,4,0,0,2,0,all editions,0.0
+aspect,noball,No-ball,1755,1774,19,4,0,1,3,0,all editions,0.0
+aspect,noball,No-ball,1774,1785,11,3,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1785,1786,1,3,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1786,1788,2,3,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1788,1803,15,3,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1803,1806,3,3,3,0,0,0,all editions,1.0
+aspect,noball,No-ball,1806,1809,3,6,0,3,0,0,all editions,0.0
+aspect,noball,No-ball,1809,1816,7,3,5,0,0,0,all editions,0.7142857142857143
+aspect,noball,No-ball,1816,1820,4,8,0,0,1,0,all editions,0.0
+aspect,noball,No-ball,1820,1823,3,8,0,0,1,0,all editions,0.0
+aspect,noball,No-ball,1823,1828,5,8,0,0,1,0,all editions,0.0
+aspect,noball,No-ball,1828,1830,2,8,0,2,2,0,all editions,0.0
+aspect,noball,No-ball,1830,1835,5,6,5,0,5,0,all editions,1.0
+aspect,noball,No-ball,1835,1857,22,11,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1857,1884,27,11,4,3,8,1,all editions,0.14814814814814814
+aspect,noball,No-ball,1884,1890,6,12,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1890,1892,2,12,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1892,1896,4,12,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1896,1900,4,12,1,0,2,0,all editions,0.25
+aspect,noball,No-ball,1900,1902,2,13,13,0,0,0,all editions,6.5
+aspect,noball,No-ball,1902,1906,4,26,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1906,1908,2,26,3,0,0,0,all editions,1.5
+aspect,noball,No-ball,1908,1910,2,29,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1910,1911,1,29,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1911,1913,2,29,2,0,0,0,all editions,1.0
+aspect,noball,No-ball,1913,1914,1,31,0,0,1,0,all editions,0.0
+aspect,noball,No-ball,1914,1918,4,31,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1918,1920,2,31,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1920,1923,3,31,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1923,1932,9,31,0,0,3,0,all editions,0.0
+aspect,noball,No-ball,1932,1939,7,31,5,0,10,0,all editions,0.7142857142857143
+aspect,noball,No-ball,1939,1947,8,36,1,8,27,1,all editions,0.125
+aspect,noball,No-ball,1947,1952,5,24,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1952,1962,10,24,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1962,1968,6,24,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1968,1980,12,24,11,4,20,1,all editions,0.9166666666666666
+aspect,noball,No-ball,1980,1992,12,31,0,0,0,0,all editions,0.0
+aspect,noball,No-ball,1992,2000,8,31,11,5,25,1,all editions,1.375
+aspect,noball,No-ball,2000,2008,8,37,0,0,2,0,all editions,0.0
+aspect,noball,No-ball,2008,2010,2,37,1,0,14,0,all editions,0.5
+aspect,noball,No-ball,2010,2017,7,38,6,1,36,1,all editions,0.8571428571428571
+aspect,noball,No-ball,2017,2019,2,43,3,0,3,0,all editions,1.5
+aspect,followon,Follow-on,1835,1857,22,2,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1857,1884,27,2,1,0,2,1,all editions,0.037037037037037035
+aspect,followon,Follow-on,1884,1890,6,3,0,0,2,0,all editions,0.0
+aspect,followon,Follow-on,1890,1892,2,3,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1892,1896,4,3,2,0,1,0,all editions,0.5
+aspect,followon,Follow-on,1896,1900,4,4,1,2,1,0,all editions,0.25
+aspect,followon,Follow-on,1900,1902,2,3,3,1,2,0,all editions,1.5
+aspect,followon,Follow-on,1902,1906,4,4,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1906,1908,2,4,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1908,1910,2,4,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1910,1911,1,4,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1911,1913,2,4,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1913,1914,1,4,2,0,0,0,all editions,2.0
+aspect,followon,Follow-on,1914,1918,4,6,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1918,1920,2,6,1,0,1,0,all editions,0.5
+aspect,followon,Follow-on,1920,1923,3,7,0,0,1,0,all editions,0.0
+aspect,followon,Follow-on,1923,1932,9,7,1,0,1,0,all editions,0.1111111111111111
+aspect,followon,Follow-on,1932,1939,7,8,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1939,1947,8,8,1,0,8,1,all editions,0.125
+aspect,followon,Follow-on,1947,1952,5,6,0,1,0,0,all editions,0.0
+aspect,followon,Follow-on,1952,1962,10,5,0,0,1,0,all editions,0.0
+aspect,followon,Follow-on,1962,1968,6,5,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1968,1980,12,5,2,0,5,1,all editions,0.16666666666666666
+aspect,followon,Follow-on,1980,1992,12,7,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,1992,2000,8,7,4,0,5,1,all editions,0.5
+aspect,followon,Follow-on,2000,2008,8,11,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,2008,2010,2,11,0,0,0,0,all editions,0.0
+aspect,followon,Follow-on,2010,2017,7,11,1,1,10,1,all editions,0.14285714285714285
+aspect,followon,Follow-on,2017,2019,2,11,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1806,1809,3,3,0,3,0,0,all editions,0.0
+aspect,wide,Wide ball,1816,1820,4,3,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1820,1823,3,3,2,0,2,0,all editions,0.6666666666666666
+aspect,wide,Wide ball,1823,1828,5,5,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1828,1830,2,5,0,2,2,0,all editions,0.0
+aspect,wide,Wide ball,1830,1835,5,3,6,0,2,0,all editions,1.2
+aspect,wide,Wide ball,1835,1857,22,9,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1857,1884,27,9,0,4,5,1,all editions,0.0
+aspect,wide,Wide ball,1884,1890,6,5,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1890,1892,2,5,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1892,1896,4,5,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1896,1900,4,5,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1900,1902,2,5,7,0,0,0,all editions,3.5
+aspect,wide,Wide ball,1902,1906,4,12,2,0,0,0,all editions,0.5
+aspect,wide,Wide ball,1906,1908,2,14,2,0,0,0,all editions,1.0
+aspect,wide,Wide ball,1908,1910,2,16,0,0,1,0,all editions,0.0
+aspect,wide,Wide ball,1910,1911,1,16,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1911,1913,2,16,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1913,1914,1,16,0,0,1,0,all editions,0.0
+aspect,wide,Wide ball,1914,1918,4,16,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1918,1920,2,16,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1920,1923,3,16,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1923,1932,9,16,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1932,1939,7,16,2,0,4,0,all editions,0.2857142857142857
+aspect,wide,Wide ball,1939,1947,8,16,1,4,10,1,all editions,0.125
+aspect,wide,Wide ball,1947,1952,5,13,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1952,1962,10,13,1,0,0,0,all editions,0.1
+aspect,wide,Wide ball,1962,1968,6,14,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1968,1980,12,14,4,1,13,1,all editions,0.3333333333333333
+aspect,wide,Wide ball,1980,1992,12,17,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,1992,2000,8,17,5,4,12,1,all editions,0.625
+aspect,wide,Wide ball,2000,2008,8,18,0,0,0,0,all editions,0.0
+aspect,wide,Wide ball,2008,2010,2,18,0,0,3,0,all editions,0.0
+aspect,wide,Wide ball,2010,2017,7,18,0,0,18,1,all editions,0.0
+aspect,wide,Wide ball,2017,2019,2,18,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1890,1892,2,3,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1892,1896,4,3,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1896,1900,4,3,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1900,1902,2,3,5,0,3,0,all editions,2.5
+aspect,declare,Declaration,1902,1906,4,9,1,0,1,0,all editions,0.25
+aspect,declare,Declaration,1906,1908,2,10,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1908,1910,2,10,0,0,1,0,all editions,0.0
+aspect,declare,Declaration,1910,1911,1,10,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1911,1913,2,10,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1913,1914,1,10,2,0,0,0,all editions,2.0
+aspect,declare,Declaration,1914,1918,4,12,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1918,1920,2,12,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1920,1923,3,12,1,0,0,0,all editions,0.3333333333333333
+aspect,declare,Declaration,1923,1932,9,13,0,0,3,0,all editions,0.0
+aspect,declare,Declaration,1932,1939,7,13,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1939,1947,8,13,0,3,11,1,all editions,0.0
+aspect,declare,Declaration,1947,1952,5,8,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1952,1962,10,8,0,1,5,0,all editions,0.0
+aspect,declare,Declaration,1962,1968,6,4,3,0,0,0,all editions,0.5
+aspect,declare,Declaration,1968,1980,12,7,0,0,8,1,all editions,0.0
+aspect,declare,Declaration,1980,1992,12,6,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,1992,2000,8,6,6,2,2,1,all editions,0.75
+aspect,declare,Declaration,2000,2008,8,10,0,0,0,0,all editions,0.0
+aspect,declare,Declaration,2008,2010,2,10,1,0,3,0,all editions,0.5
+aspect,declare,Declaration,2010,2017,7,11,3,1,10,1,all editions,0.42857142857142855
+aspect,declare,Declaration,2017,2019,2,13,0,0,1,0,all editions,0.0
+code,code,Whole code,1752,1755,3,980,0,0,0,0,all editions,0.0
+code,code,Whole code,1755,1774,19,969,3,1,2,0,all editions,0.15789473684210525
+code,code,Whole code,1774,1785,11,860,0,1,0,0,all editions,0.0
+code,code,Whole code,1785,1786,1,837,0,0,0,0,all editions,0.0
+code,code,Whole code,1786,1788,2,820,1,0,5,0,all editions,0.5
+code,code,Whole code,1788,1803,15,985,0,0,3,0,all editions,0.0
+code,code,Whole code,1803,1806,3,1061,2,0,3,0,all editions,0.6666666666666666
+code,code,Whole code,1806,1809,3,1197,0,0,0,0,all editions,0.0
+code,code,Whole code,1809,1816,7,1073,0,0,1,0,all editions,0.0
+code,code,Whole code,1816,1820,4,1234,0,0,3,0,all editions,0.0
+code,code,Whole code,1820,1823,3,1259,3,5,3,0,all editions,1.0
+code,code,Whole code,1823,1828,5,1620,0,1,2,0,all editions,0.0
+code,code,Whole code,1828,1830,2,1594,0,0,1,0,all editions,0.0
+code,code,Whole code,1830,1835,5,1315,17,0,8,0,all editions,3.4
+code,code,Whole code,1835,1857,22,2014,2,1,3,0,all editions,0.09090909090909091
+code,code,Whole code,1857,1884,27,2053,8,0,19,1,all editions,0.2962962962962963
+code,code,Whole code,1884,1890,6,2483,1,0,2,0,all editions,0.16666666666666666
+code,code,Whole code,1890,1892,2,2516,0,0,0,0,all editions,0.0
+code,code,Whole code,1892,1896,4,2495,0,0,1,0,all editions,0.0
+code,code,Whole code,1896,1900,4,2504,0,0,4,0,all editions,0.0
+code,code,Whole code,1900,1902,2,2516,25,0,13,0,all editions,12.5
+code,code,Whole code,1902,1906,4,4730,3,1,2,0,all editions,0.75
+code,code,Whole code,1906,1908,2,4819,4,0,3,0,all editions,2.0
+code,code,Whole code,1908,1910,2,5068,1,0,2,0,all editions,0.5
+code,code,Whole code,1910,1911,1,5194,1,0,1,0,all editions,1.0
+code,code,Whole code,1911,1913,2,5249,2,1,1,0,all editions,1.0
+code,code,Whole code,1913,1914,1,5311,2,0,1,0,all editions,2.0
+code,code,Whole code,1914,1918,4,5415,0,0,0,0,all editions,0.0
+code,code,Whole code,1918,1920,2,5413,0,0,1,0,all editions,0.0
+code,code,Whole code,1920,1923,3,5433,0,0,4,0,all editions,0.0
+code,code,Whole code,1923,1932,9,5483,5,1,10,0,all editions,0.5555555555555556
+code,code,Whole code,1932,1939,7,5794,11,1,19,0,all editions,1.5714285714285714
+code,code,Whole code,1939,1947,8,10047,2,24,20,1,all editions,0.25
+code,code,Whole code,1947,1952,5,8404,5,2,9,0,all editions,1.0
+code,code,Whole code,1952,1962,10,8622,1,1,12,0,all editions,0.1
+code,code,Whole code,1962,1968,6,8835,3,0,6,0,all editions,0.5
+code,code,Whole code,1968,1980,12,9085,0,5,36,1,all editions,0.0
+code,code,Whole code,1980,1992,12,13440,2,0,8,0,all editions,0.16666666666666666
+code,code,Whole code,1992,2000,8,13674,3,0,47,1,all editions,0.375
+code,code,Whole code,2000,2008,8,24954,6,0,20,0,all editions,0.75
+code,code,Whole code,2008,2010,2,26670,1,0,59,0,all editions,0.5
+code,code,Whole code,2010,2017,7,28450,2,4,87,1,all editions,0.2857142857142857
+code,code,Whole code,2017,2019,2,32326,2,0,21,0,all editions,1.0
+aspect,lbw,L.B.W.,1785,1788,3,4,2,1,2,0,reliable editions,0.6666666666666666
+aspect,lbw,L.B.W.,1788,1803,15,5,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1803,1816,13,5,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1816,1820,4,5,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1820,1823,3,5,0,0,2,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1823,1892,69,5,0,0,5,1,reliable editions,0.0
+aspect,lbw,L.B.W.,1892,1896,4,5,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1896,1902,6,5,3,0,0,0,reliable editions,0.5
+aspect,lbw,L.B.W.,1902,1906,4,8,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1906,1908,2,8,1,0,1,0,reliable editions,0.5
+aspect,lbw,L.B.W.,1908,1910,2,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1910,1911,1,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1911,1913,2,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1913,1914,1,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1914,1918,4,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1918,1920,2,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1920,1923,3,9,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1923,1932,9,9,1,0,0,0,reliable editions,0.1111111111111111
+aspect,lbw,L.B.W.,1932,1939,7,10,4,0,2,0,reliable editions,0.5714285714285714
+aspect,lbw,L.B.W.,1939,1947,8,14,3,3,11,1,reliable editions,0.375
+aspect,lbw,L.B.W.,1947,1952,5,14,1,0,1,0,reliable editions,0.2
+aspect,lbw,L.B.W.,1952,1962,10,15,1,0,0,0,reliable editions,0.1
+aspect,lbw,L.B.W.,1962,1968,6,16,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1968,1980,12,16,3,1,15,1,reliable editions,0.25
+aspect,lbw,L.B.W.,1980,1992,12,16,0,0,1,0,reliable editions,0.0
+aspect,lbw,L.B.W.,1992,2000,8,16,2,1,6,1,reliable editions,0.25
+aspect,lbw,L.B.W.,2000,2008,8,18,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,2008,2010,2,18,0,0,0,0,reliable editions,0.0
+aspect,lbw,L.B.W.,2010,2017,7,18,1,0,5,1,reliable editions,0.14285714285714285
+aspect,lbw,L.B.W.,2017,2019,2,19,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1752,1755,3,4,0,0,2,0,reliable editions,0.0
+aspect,noball,No-ball,1755,1785,30,4,0,1,3,0,reliable editions,0.0
+aspect,noball,No-ball,1785,1788,3,3,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1788,1803,15,3,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1803,1816,13,3,8,3,0,0,reliable editions,0.6153846153846154
+aspect,noball,No-ball,1816,1820,4,8,0,0,1,0,reliable editions,0.0
+aspect,noball,No-ball,1820,1823,3,8,0,0,1,0,reliable editions,0.0
+aspect,noball,No-ball,1823,1892,69,8,9,5,16,1,reliable editions,0.13043478260869565
+aspect,noball,No-ball,1892,1896,4,12,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1896,1902,6,12,14,0,2,0,reliable editions,2.3333333333333335
+aspect,noball,No-ball,1902,1906,4,26,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1906,1908,2,26,3,0,0,0,reliable editions,1.5
+aspect,noball,No-ball,1908,1910,2,29,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1910,1911,1,29,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1911,1913,2,29,2,0,0,0,reliable editions,1.0
+aspect,noball,No-ball,1913,1914,1,31,0,0,1,0,reliable editions,0.0
+aspect,noball,No-ball,1914,1918,4,31,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1918,1920,2,31,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1920,1923,3,31,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1923,1932,9,31,0,0,3,0,reliable editions,0.0
+aspect,noball,No-ball,1932,1939,7,31,5,0,10,0,reliable editions,0.7142857142857143
+aspect,noball,No-ball,1939,1947,8,36,1,8,27,1,reliable editions,0.125
+aspect,noball,No-ball,1947,1952,5,24,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1952,1962,10,24,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1962,1968,6,24,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1968,1980,12,24,11,4,20,1,reliable editions,0.9166666666666666
+aspect,noball,No-ball,1980,1992,12,31,0,0,0,0,reliable editions,0.0
+aspect,noball,No-ball,1992,2000,8,31,11,5,25,1,reliable editions,1.375
+aspect,noball,No-ball,2000,2008,8,37,0,0,2,0,reliable editions,0.0
+aspect,noball,No-ball,2008,2010,2,37,1,0,14,0,reliable editions,0.5
+aspect,noball,No-ball,2010,2017,7,38,6,1,36,1,reliable editions,0.8571428571428571
+aspect,noball,No-ball,2017,2019,2,43,3,0,3,0,reliable editions,1.5
+aspect,followon,Follow-on,1892,1896,4,3,2,0,1,0,reliable editions,0.5
+aspect,followon,Follow-on,1896,1902,6,4,4,3,3,0,reliable editions,0.6666666666666666
+aspect,followon,Follow-on,1902,1906,4,4,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1906,1908,2,4,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1908,1910,2,4,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1910,1911,1,4,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1911,1913,2,4,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1913,1914,1,4,2,0,0,0,reliable editions,2.0
+aspect,followon,Follow-on,1914,1918,4,6,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1918,1920,2,6,1,0,1,0,reliable editions,0.5
+aspect,followon,Follow-on,1920,1923,3,7,0,0,1,0,reliable editions,0.0
+aspect,followon,Follow-on,1923,1932,9,7,1,0,1,0,reliable editions,0.1111111111111111
+aspect,followon,Follow-on,1932,1939,7,8,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1939,1947,8,8,1,0,8,1,reliable editions,0.125
+aspect,followon,Follow-on,1947,1952,5,6,0,1,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1952,1962,10,5,0,0,1,0,reliable editions,0.0
+aspect,followon,Follow-on,1962,1968,6,5,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1968,1980,12,5,2,0,5,1,reliable editions,0.16666666666666666
+aspect,followon,Follow-on,1980,1992,12,7,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,1992,2000,8,7,4,0,5,1,reliable editions,0.5
+aspect,followon,Follow-on,2000,2008,8,11,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,2008,2010,2,11,0,0,0,0,reliable editions,0.0
+aspect,followon,Follow-on,2010,2017,7,11,1,1,10,1,reliable editions,0.14285714285714285
+aspect,followon,Follow-on,2017,2019,2,11,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1816,1820,4,3,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1820,1823,3,3,2,0,2,0,reliable editions,0.6666666666666666
+aspect,wide,Wide ball,1823,1892,69,5,6,6,9,1,reliable editions,0.08695652173913043
+aspect,wide,Wide ball,1892,1896,4,5,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1896,1902,6,5,7,0,0,0,reliable editions,1.1666666666666667
+aspect,wide,Wide ball,1902,1906,4,12,2,0,0,0,reliable editions,0.5
+aspect,wide,Wide ball,1906,1908,2,14,2,0,0,0,reliable editions,1.0
+aspect,wide,Wide ball,1908,1910,2,16,0,0,1,0,reliable editions,0.0
+aspect,wide,Wide ball,1910,1911,1,16,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1911,1913,2,16,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1913,1914,1,16,0,0,1,0,reliable editions,0.0
+aspect,wide,Wide ball,1914,1918,4,16,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1918,1920,2,16,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1920,1923,3,16,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1923,1932,9,16,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1932,1939,7,16,2,0,4,0,reliable editions,0.2857142857142857
+aspect,wide,Wide ball,1939,1947,8,16,1,4,10,1,reliable editions,0.125
+aspect,wide,Wide ball,1947,1952,5,13,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1952,1962,10,13,1,0,0,0,reliable editions,0.1
+aspect,wide,Wide ball,1962,1968,6,14,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1968,1980,12,14,4,1,13,1,reliable editions,0.3333333333333333
+aspect,wide,Wide ball,1980,1992,12,17,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,1992,2000,8,17,5,4,12,1,reliable editions,0.625
+aspect,wide,Wide ball,2000,2008,8,18,0,0,0,0,reliable editions,0.0
+aspect,wide,Wide ball,2008,2010,2,18,0,0,3,0,reliable editions,0.0
+aspect,wide,Wide ball,2010,2017,7,18,0,0,18,1,reliable editions,0.0
+aspect,wide,Wide ball,2017,2019,2,18,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1892,1896,4,3,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1896,1902,6,3,5,0,3,0,reliable editions,0.8333333333333334
+aspect,declare,Declaration,1902,1906,4,9,1,0,1,0,reliable editions,0.25
+aspect,declare,Declaration,1906,1908,2,10,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1908,1910,2,10,0,0,1,0,reliable editions,0.0
+aspect,declare,Declaration,1910,1911,1,10,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1911,1913,2,10,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1913,1914,1,10,2,0,0,0,reliable editions,2.0
+aspect,declare,Declaration,1914,1918,4,12,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1918,1920,2,12,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1920,1923,3,12,1,0,0,0,reliable editions,0.3333333333333333
+aspect,declare,Declaration,1923,1932,9,13,0,0,3,0,reliable editions,0.0
+aspect,declare,Declaration,1932,1939,7,13,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1939,1947,8,13,0,3,11,1,reliable editions,0.0
+aspect,declare,Declaration,1947,1952,5,8,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1952,1962,10,8,0,1,5,0,reliable editions,0.0
+aspect,declare,Declaration,1962,1968,6,4,3,0,0,0,reliable editions,0.5
+aspect,declare,Declaration,1968,1980,12,7,0,0,8,1,reliable editions,0.0
+aspect,declare,Declaration,1980,1992,12,6,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,1992,2000,8,6,6,2,2,1,reliable editions,0.75
+aspect,declare,Declaration,2000,2008,8,10,0,0,0,0,reliable editions,0.0
+aspect,declare,Declaration,2008,2010,2,10,1,0,3,0,reliable editions,0.5
+aspect,declare,Declaration,2010,2017,7,11,3,1,10,1,reliable editions,0.42857142857142855
+aspect,declare,Declaration,2017,2019,2,13,0,0,1,0,reliable editions,0.0
+code,code,Whole code,1752,1755,3,980,0,0,0,0,reliable editions,0.0
+code,code,Whole code,1755,1785,30,969,3,2,2,0,reliable editions,0.1
+code,code,Whole code,1785,1788,3,837,1,0,5,0,reliable editions,0.3333333333333333
+code,code,Whole code,1788,1803,15,985,0,0,3,0,reliable editions,0.0
+code,code,Whole code,1803,1816,13,1061,2,0,4,0,reliable editions,0.15384615384615385
+code,code,Whole code,1816,1820,4,1234,0,0,3,0,reliable editions,0.0
+code,code,Whole code,1820,1823,3,1259,3,5,3,0,reliable editions,1.0
+code,code,Whole code,1823,1892,69,1620,28,2,35,1,reliable editions,0.4057971014492754
+code,code,Whole code,1892,1896,4,2495,0,0,1,0,reliable editions,0.0
+code,code,Whole code,1896,1902,6,2504,25,0,17,0,reliable editions,4.166666666666667
+code,code,Whole code,1902,1906,4,4730,3,1,2,0,reliable editions,0.75
+code,code,Whole code,1906,1908,2,4819,4,0,3,0,reliable editions,2.0
+code,code,Whole code,1908,1910,2,5068,1,0,2,0,reliable editions,0.5
+code,code,Whole code,1910,1911,1,5194,1,0,1,0,reliable editions,1.0
+code,code,Whole code,1911,1913,2,5249,2,1,1,0,reliable editions,1.0
+code,code,Whole code,1913,1914,1,5311,2,0,1,0,reliable editions,2.0
+code,code,Whole code,1914,1918,4,5415,0,0,0,0,reliable editions,0.0
+code,code,Whole code,1918,1920,2,5413,0,0,1,0,reliable editions,0.0
+code,code,Whole code,1920,1923,3,5433,0,0,4,0,reliable editions,0.0
+code,code,Whole code,1923,1932,9,5483,5,1,10,0,reliable editions,0.5555555555555556
+code,code,Whole code,1932,1939,7,5794,11,1,19,0,reliable editions,1.5714285714285714
+code,code,Whole code,1939,1947,8,10047,2,24,20,1,reliable editions,0.25
+code,code,Whole code,1947,1952,5,8404,5,2,9,0,reliable editions,1.0
+code,code,Whole code,1952,1962,10,8622,1,1,12,0,reliable editions,0.1
+code,code,Whole code,1962,1968,6,8835,3,0,6,0,reliable editions,0.5
+code,code,Whole code,1968,1980,12,9085,0,5,36,1,reliable editions,0.0
+code,code,Whole code,1980,1992,12,13440,2,0,8,0,reliable editions,0.16666666666666666
+code,code,Whole code,1992,2000,8,13674,3,0,47,1,reliable editions,0.375
+code,code,Whole code,2000,2008,8,24954,6,0,20,0,reliable editions,0.75
+code,code,Whole code,2008,2010,2,26670,1,0,59,0,reliable editions,0.5
+code,code,Whole code,2010,2017,7,28450,2,4,87,1,reliable editions,0.2857142857142857
+code,code,Whole code,2017,2019,2,32326,2,0,21,0,reliable editions,1.0

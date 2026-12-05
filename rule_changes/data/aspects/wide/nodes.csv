@@ -1,0 +1,38 @@
+node_id,label,kind,first_edition,last_edition,description
+WIDE,Wide ball,root,1806,,"The wide ball: a delivery the umpire judges out of the striker's reach (too wide or too high), its call, penalty, scoring and consequences."
+WIDE.C01,What is a wide,concept,1806,,"The test for a wide (out of the striker's reach, by height or width, judged by the umpire) and the cases that are not wides."
+WIDE.C02,"The call, signal and revocation",concept,1823,,"Who decides a wide and when it is called and signalled, when the call is revoked, and the state of the ball after the call."
+WIDE.C03,Penalty and runs,concept,1806,,"The run(s) awarded for a wide, how they are entered, and what happens to runs actually run off a wide."
+WIDE.C06,Recording and the bowler's analysis,concept,1835,,How wides are entered on the score sheet and whether they are charged to the bowler.
+WIDE.P01,Out-of-reach test (main definition),provision,1806,,A ball bowled over the striker's head or so wide that he cannot reach it (in the umpire's opinion) is a wide.
+WIDE.P02,Normal guard position test,provision,1947,,"The ball must also have been out of reach of the striker in his normal guard position, so a striker cannot create a wide by moving away."
+WIDE.P03,Wide stands though striker attempts to hit,provision,1823,1828,The wide run is given even if the striker tries to hit the ball.
+WIDE.P04,Striker moving into reach: not a wide,provision,1835,,"If the striker moves and brings the ball within his reach, it is not a wide."
+WIDE.P05,Striker moving out of reach: not a wide,provision,1980,,"If the striker, by moving, causes the ball to pass out of his reach, it is not a wide."
+WIDE.P06,Definition: within reach of a normal stroke,provision,2000,,The ball passes 'wide' unless it is sufficiently within reach for the striker to hit it with the bat by a normal cricket stroke.
+WIDE.P07,Ball touching bat or person: not a wide,provision,2000,,A delivery that touches the striker's bat or person is not a wide (from 2017: only if the contact is as the ball passes him).
+WIDE.P08,Note: the test is reach,provision,1902,1939,Note telling umpires that the test for a wide is whether the ball is within the striker's reach.
+WIDE.P09,Ball at rest before the striker: not a wide,provision,1906,1992,A delivered ball that stops before reaching the striker is not a wide (no runs added unless struck).
+WIDE.P10,Striker's right to hit a ball at rest,provision,1906,1992,The striker may hit a ball that has stopped in front of him without interference from the fielding side (from 1980: one attempt).
+WIDE.P11,Fielding interference: ball replaced,provision,1962,1992,"If the fielding side interferes with a ball at rest, the umpire replaces the ball and the fielders return to their places."
+WIDE.P12,Dead ball after one attempt at a ball at rest,provision,1980,1992,"The umpire calls dead ball once the striker has made one attempt at, or shows he will not hit, a ball at rest."
+WIDE.P13,"Umpire adjudges, with or without appeal",provision,1823,1857,"The umpire gives the wide on his own initiative, with or without an appeal from the batting side."
+WIDE.P14,Call as soon as the ball passes the striker,provision,1835,,The umpire calls (from 1947 calls and signals) 'Wide ball' as soon as the ball has passed the striker (his wicket).
+WIDE.P15,Wide from the instant of delivery,provision,2000,,"Although called only once it passes the striker, the delivery counts as a wide from the instant of delivery (from 2017: from the delivery stride)."
+WIDE.P16,Signal: both arms horizontal,provision,1902,,The umpire signals a wide to the scorers by extending both arms horizontally.
+WIDE.P17,Call ignored/revoked if the striker hits the ball,provision,1902,,"If the striker hits (from 2000: makes any contact with) a ball called wide, the call is ignored or revoked."
+WIDE.P18,Call revoked if the delivery is a no-ball,provision,2000,,A wide call is revoked when the delivery is called a no-ball (no-ball takes precedence).
+WIDE.P19,Ball not dead on the call,provision,1908,,"The call of wide does not make the ball dead: play continues, runs can be run and some dismissals remain possible."
+WIDE.P20,One-run penalty for a wide,provision,1806,,"The batting side is given one run (notch) for a wide; how it is entered (as a bye until 1828, then as a wide), and from 2000 awarded in addition to other runs."
+WIDE.P21,Penalty stands if a batsman is out,provision,1980,,The one-run wide penalty is kept even if a batsman is dismissed off the delivery.
+WIDE.P22,All runs from a wide count as wides,provision,1835,,Runs actually run (from 2000 also boundary allowances) off a wide count and are scored as wides.
+WIDE.P23,Note: byes and overthrows off a wide are wides,provision,1902,1939,Byes or overthrows run from a wide are scored as wides.
+WIDE.P24,Note: batsmen keep ends after one run,provision,1902,1939,"When one run is made from a wide the batsmen stay at the ends they ran to (the run made is the wide, not an extra penalty run)."
+WIDE.P25,Wide not counted in the over,provision,1806,,"A wide is not reckoned as one of the balls of the over, so the bowler must bowl another."
+WIDE.P26,Ways of being out off a wide,provision,1835,,"The list of dismissals possible from a wide (1835-1857: run out only; 1939 on: stumped, hit wicket, run out, handled the ball (to 2010), obstructing the field)."
+WIDE.P27,Note: hit wicket off a wide,provision,1902,1932,A batsman may be out hit wicket when striking at a wide.
+WIDE.P28,Note: stumped or run out off a wide,provision,1908,1932,After a wide is called the batsman may be out stumped or run out.
+WIDE.P29,Bowlers' names entered for wides,provision,1835,1857,The names of bowlers who bowl wides are to be placed on the score.
+WIDE.P30,Wides recorded on the score sheet,provision,1902,1939,"Although not counted in the over, wides are recorded in their proper place on the score sheet."
+WIDE.P31,Scoring method: extras and bowler's analysis,provision,1939,1968,Recommended score-sheet method: wide runs entered as extras and marked in the bowler's analysis with a cross.
+WIDE.P32,Wide runs debited against the bowler,provision,2000,,All runs resulting from a wide (other than 5-run penalties) are debited against the bowler.

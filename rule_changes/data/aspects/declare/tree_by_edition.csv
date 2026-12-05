@@ -1,0 +1,380 @@
+edition,node_id,parent_id,printed_location,quote,status
+1890,DECLARE,,,,new
+1890,DECLARE.C01,DECLARE,,,new
+1890,DECLARE.C02,DECLARE,,,new
+1890,DECLARE.P01,DECLARE.C01,Law 54,On the last day of a match,new
+1890,DECLARE.P05,DECLARE.C01,Law 54,and in a one day match at any time,new
+1890,DECLARE.P08,DECLARE.C02,Law 54,the in-side may declare their innings at any end,new
+1892,DECLARE,,,,unchanged
+1892,DECLARE.C01,DECLARE,,,unchanged
+1892,DECLARE.C02,DECLARE,,,unchanged
+1892,DECLARE.P01,DECLARE.C01,Law 54,On the last day of a match,unchanged
+1892,DECLARE.P05,DECLARE.C01,Law 54,"or if a one-day match, at any time",unchanged
+1892,DECLARE.P08,DECLARE.C02,Law 54,the in-side shall be empowered to declare the innings at an end,unchanged
+1896,DECLARE,,,,unchanged
+1896,DECLARE.C01,DECLARE,,,unchanged
+1896,DECLARE.C02,DECLARE,,,unchanged
+1896,DECLARE.P01,DECLARE.C01,Law 54,On the last day of a match,unchanged
+1896,DECLARE.P05,DECLARE.C01,Law 54,"or if a one-day match, at any time",unchanged
+1896,DECLARE.P08,DECLARE.C02,Law 54,the in-side shall be empowered to declare the innings at an end,unchanged
+1900,DECLARE,,,,unchanged
+1900,DECLARE.C01,DECLARE,,,unchanged
+1900,DECLARE.C02,DECLARE,,,unchanged
+1900,DECLARE.P01,DECLARE.C01,"Law 54 (printed as '1.-' after Law 53 in the Wright & Co. pamphlet; pre-May-1900 text, the 1900 revision is not printed)",On the last day of a match,unchanged
+1900,DECLARE.P05,DECLARE.C01,"Law 54 (printed as '1.-' after Law 53 in the Wright & Co. pamphlet; pre-May-1900 text, the 1900 revision is not printed)",or if a one day match at any time,unchanged
+1900,DECLARE.P08,DECLARE.C02,"Law 54 (printed as '1.-' after Law 53 in the Wright & Co. pamphlet; pre-May-1900 text, the 1900 revision is not printed)",the in-side shall be empowered to declare the innings at an end,unchanged
+1902,DECLARE,,,,unchanged
+1902,DECLARE.C01,DECLARE,,,unchanged
+1902,DECLARE.C02,DECLARE,,,unchanged
+1902,DECLARE.C04,DECLARE,,,new
+1902,DECLARE.C06,DECLARE,,,new
+1902,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at or after the luncheon interval on the second day",new
+1902,DECLARE.P03,DECLARE.C01,Law 54,"in a two days’ match on the second day, at any time",new
+1902,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1902,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1902,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,new
+1902,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,new
+1902,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",new
+1902,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",new
+1902,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",new
+1906,DECLARE,,,,unchanged
+1906,DECLARE.C01,DECLARE,,,unchanged
+1906,DECLARE.C02,DECLARE,,,unchanged
+1906,DECLARE.C04,DECLARE,,,unchanged
+1906,DECLARE.C06,DECLARE,,,unchanged
+1906,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at or after the luncheon interval on the second day",unchanged
+1906,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,modified
+1906,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,new
+1906,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1906,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1906,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1906,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1906,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1906,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1906,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1908,DECLARE,,,,unchanged
+1908,DECLARE.C01,DECLARE,,,unchanged
+1908,DECLARE.C02,DECLARE,,,unchanged
+1908,DECLARE.C04,DECLARE,,,unchanged
+1908,DECLARE.C06,DECLARE,,,unchanged
+1908,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at or after the luncheon interval on the second day",unchanged
+1908,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1908,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1908,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1908,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1908,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1908,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1908,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1908,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1908,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1910,DECLARE,,,,unchanged
+1910,DECLARE.C01,DECLARE,,,unchanged
+1910,DECLARE.C02,DECLARE,,,unchanged
+1910,DECLARE.C04,DECLARE,,,unchanged
+1910,DECLARE.C06,DECLARE,,,unchanged
+1910,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",modified
+1910,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1910,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1910,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1910,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1910,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1910,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1910,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1910,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1910,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1911,DECLARE,,,,unchanged
+1911,DECLARE.C01,DECLARE,,,unchanged
+1911,DECLARE.C02,DECLARE,,,unchanged
+1911,DECLARE.C04,DECLARE,,,unchanged
+1911,DECLARE.C06,DECLARE,,,unchanged
+1911,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",unchanged
+1911,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1911,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1911,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1911,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1911,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1911,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1911,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1911,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1911,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1913,DECLARE,,,,unchanged
+1913,DECLARE.C01,DECLARE,,,unchanged
+1913,DECLARE.C02,DECLARE,,,unchanged
+1913,DECLARE.C04,DECLARE,,,unchanged
+1913,DECLARE.C06,DECLARE,,,unchanged
+1913,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",unchanged
+1913,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1913,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1913,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1913,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1913,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1913,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1913,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1913,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1913,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1914,DECLARE,,,,unchanged
+1914,DECLARE.C01,DECLARE,,,unchanged
+1914,DECLARE.C02,DECLARE,,,unchanged
+1914,DECLARE.C03,DECLARE,,,new
+1914,DECLARE.C04,DECLARE,,,unchanged
+1914,DECLARE.C06,DECLARE,,,unchanged
+1914,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",unchanged
+1914,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1914,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1914,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1914,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1914,DECLARE.P11,DECLARE.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,new
+1914,DECLARE.P12,DECLARE.C03,Law 55,"if in a three day match there is no play on the first two days, Laws 53, 54 and Law 1 ' one day matches' shall apply as if the match were a one day match",new
+1914,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1914,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1914,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1914,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1914,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1918,DECLARE,,,,unchanged
+1918,DECLARE.C01,DECLARE,,,unchanged
+1918,DECLARE.C02,DECLARE,,,unchanged
+1918,DECLARE.C03,DECLARE,,,unchanged
+1918,DECLARE.C04,DECLARE,,,unchanged
+1918,DECLARE.C06,DECLARE,,,unchanged
+1918,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",unchanged
+1918,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1918,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1918,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1918,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1918,DECLARE.P11,DECLARE.C03,Law 55,Where there in no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1918,DECLARE.P12,DECLARE.C03,Law 55,"if in a three day match there is no play on the first two days, Laws 53, 54 and Law 1 ' one day matches ' shall apply as if the match were a one day match",unchanged
+1918,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not prechide a second innings.,unchanged
+1918,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1918,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1918,DECLARE.P23,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1918,DECLARE.P24,DECLARE.C06,Instructions to Umpires ('Declaring'),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1920,DECLARE,,,,unchanged
+1920,DECLARE.C01,DECLARE,,,unchanged
+1920,DECLARE.C02,DECLARE,,,unchanged
+1920,DECLARE.C03,DECLARE,,,unchanged
+1920,DECLARE.C04,DECLARE,,,unchanged
+1920,DECLARE.C06,DECLARE,,,unchanged
+1920,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",unchanged
+1920,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1920,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not bo made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1920,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1920,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1920,DECLARE.P11,DECLARE.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1920,DECLARE.P12,DECLARE.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 'one day matches' shall apply as if the match were a one day match",unchanged
+1920,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1920,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1920,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1920,DECLARE.P23,DECLARE.C06,Instructions to Umpires (margin side-heading 'Declaring. See Law 54.' in the raw OCR; lost in the processed text),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1920,DECLARE.P24,DECLARE.C06,Instructions to Umpires (margin side-heading 'Declaring. See Law 54.' in the raw OCR; lost in the processed text),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1923,DECLARE,,,,unchanged
+1923,DECLARE.C01,DECLARE,,,unchanged
+1923,DECLARE.C02,DECLARE,,,unchanged
+1923,DECLARE.C03,DECLARE,,,unchanged
+1923,DECLARE.C04,DECLARE,,,unchanged
+1923,DECLARE.C06,DECLARE,,,unchanged
+1923,DECLARE.P02,DECLARE.C01,Law 54,"in a three days’ match, at any time on the second day",unchanged
+1923,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1923,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1923,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1923,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1923,DECLARE.P11,DECLARE.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1923,DECLARE.P12,DECLARE.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one day match",unchanged
+1923,DECLARE.P13,DECLARE.C03,Law 55 (MCC editions 1923-1939 print 'Law 54 and Law 1'; the ACS 1922-1927 transcriptions give 'Law 1' only),"Where there is no play on the first day of a two-day match, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one-day match.",new
+1923,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1923,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1923,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1923,DECLARE.P23,DECLARE.C06,Instructions to Umpires (margin side-heading 'Declaring. See Law 54.' in the raw OCR; lost in the processed text),"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1923,DECLARE.P24,DECLARE.C06,Instructions to Umpires (margin side-heading 'Declaring. See Law 54.' in the raw OCR; lost in the processed text),"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose ... the roller it prefers, otherwise an extra ten minutes will be allowed for rolling.",unchanged
+1932,DECLARE,,,,unchanged
+1932,DECLARE.C01,DECLARE,,,unchanged
+1932,DECLARE.C02,DECLARE,,,unchanged
+1932,DECLARE.C03,DECLARE,,,unchanged
+1932,DECLARE.C04,DECLARE,,,unchanged
+1932,DECLARE.C06,DECLARE,,,unchanged
+1932,DECLARE.P02,DECLARE.C01,Law 54,"in a match of three days or more, at any time on the second day",modified
+1932,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power to declare his innings at a close at any time,unchanged
+1932,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1932,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1932,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1932,DECLARE.P11,DECLARE.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1932,DECLARE.P12,DECLARE.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one day match",unchanged
+1932,DECLARE.P13,DECLARE.C03,Law 55 (MCC editions 1923-1939 print 'Law 54 and Law 1'; the ACS 1922-1927 transcriptions give 'Law 1' only),"Where there is no play on the first day of a two-day match, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one-day match.",unchanged
+1932,DECLARE.P15,DECLARE.C04,Notes on Law 54,A declaration of a first innings does not preclude a second innings.,unchanged
+1932,DECLARE.P16,DECLARE.C04,Notes on Law 54,an innings declared at an end is regarded as completed,unchanged
+1932,DECLARE.P17,DECLARE.P16,Notes on Law 54,"the victory, if accomplished, is in runs and not by wickets",unchanged
+1932,DECLARE.P23,DECLARE.C06,Notes on Law 54,"If a side declare its innings during the luncheon interval, it must do so within fifteen minutes after the commencement of such interval otherwise an extra seven minutes will be allowed for rolling.",modified
+1932,DECLARE.P24,DECLARE.C06,Notes on Law 54,"If a side declare its innings closed in the morning before play commences, it must do so in sufficient time to enable the other side to choose the roller it prefers, otherwise an extra seven minutes will be allowed for rolling.",modified
+1939,DECLARE,,,,unchanged
+1939,DECLARE.C01,DECLARE,,,unchanged
+1939,DECLARE.C02,DECLARE,,,unchanged
+1939,DECLARE.C03,DECLARE,,,unchanged
+1939,DECLARE.C04,DECLARE,,,unchanged
+1939,DECLARE.C06,DECLARE,,,unchanged
+1939,DECLARE.P02,DECLARE.C01,Law 54,"in a match of three days or more, at any time on the second day",unchanged
+1939,DECLARE.P03,DECLARE.C01,Law 54,in a two days’ match the Captain of the batting side has power t6 declare his innings at a close at any time,unchanged
+1939,DECLARE.P04,DECLARE.P03,Law 54,but such declaration may not be made on the first day later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1939,DECLARE.P05,DECLARE.C01,Law 54,in a one day match at any time,unchanged
+1939,DECLARE.P08,DECLARE.C02,Law 54,The In-side may declare their innings at an end,unchanged
+1939,DECLARE.P11,DECLARE.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1939,DECLARE.P12,DECLARE.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 1 ""one day matches"" shall apply as if the match were a one day match",unchanged
+1939,DECLARE.P13,DECLARE.C03,Law 55,"Where there is no play on the first day of a two day match, Law 54 and Law 1 ""one day matches"" shall apply as if the match were a one day match.",unchanged
+1939,DECLARE.P15,DECLARE.C04,Law 54 Note (c),A declaration of a first innings docs not preclude a second innings.,unchanged
+1939,DECLARE.P16,DECLARE.C04,Law 54 Note (d),an innings declared at an end is regarded as completed,unchanged
+1939,DECLARE.P17,DECLARE.P16,Law 54 Note (d),"the victory, if accomplished, is in runs and not by wickets",unchanged
+1939,DECLARE.P23,DECLARE.C06,Law 54 Note (a),"If a side declare its innings during the luncheon interval, it must do so within fiftccn minutes after the commencement of such interval otherwise an extra seven minutes will be allowed for rolling.",unchanged
+1939,DECLARE.P24,DECLARE.C06,Law 54 Note (b),If a side declare its innings closed in the morning before play commbnucs. it must do so in sufficient time to enable the other side to choose the roller it prefers. otherwise an extra seven minutes will be allowed for rolling.,unchanged
+1947,DECLARE,,,,unchanged
+1947,DECLARE.C01,DECLARE,,,unchanged
+1947,DECLARE.C02,DECLARE,,,unchanged
+1947,DECLARE.C03,DECLARE,,,unchanged
+1947,DECLARE.C06,DECLARE,,,unchanged
+1947,DECLARE.P02,DECLARE.C01,Law 15 (Declarations),"in a match of three days or more, at any time on the second and succeeding days",modified
+1947,DECLARE.P03,DECLARE.C01,Law 15 (Declarations),"in a two-day match, at any time",moved
+1947,DECLARE.P04,DECLARE.P03,Law 15 (Declarations),but on the first day not later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,moved
+1947,DECLARE.P05,DECLARE.C01,Law 15 (Declarations),"in a one-day match, at any time",moved
+1947,DECLARE.P08,DECLARE.C02,Law 15 (Declarations),The Captain of the Batting side may declare an innings closed,modified
+1947,DECLARE.P14,DECLARE.C03,Law 16,When the start of play is delayed by weather Laws 14 and 15 shall apply in accordance with the number of days’ play remaining from the actual start of the match.,new
+1947,DECLARE.P23,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(b) during the luncheon interval later than 15 minutes after the start of such interval,modified
+1947,DECLARE.P24,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(a) before play starts on any day so late that the other captain is prevented from exercising his option in regard to rolling under this Law,modified
+1952,DECLARE,,,,unchanged
+1952,DECLARE.C01,DECLARE,,,unchanged
+1952,DECLARE.C02,DECLARE,,,unchanged
+1952,DECLARE.C03,DECLARE,,,unchanged
+1952,DECLARE.C06,DECLARE,,,unchanged
+1952,DECLARE.P02,DECLARE.C01,Law 15 (Declarations),"in a match of three days or more, at any time on the second and succeeding days",unchanged
+1952,DECLARE.P03,DECLARE.C01,Law 15 (Declarations),"in a two-day match, at any time",unchanged
+1952,DECLARE.P04,DECLARE.P03,Law 15 (Declarations),but on the first day not later than 1 hour and 40 minutes before the hour agreed on for drawing stumps,unchanged
+1952,DECLARE.P05,DECLARE.C01,Law 15 (Declarations),"in a one-day match, at any time",unchanged
+1952,DECLARE.P08,DECLARE.C02,Law 15 (Declarations),The Captain of the Batting side may declare an innings closed,unchanged
+1952,DECLARE.P14,DECLARE.C03,Law 16,When the start of play is delayed by weather Laws 14 and 15 shall apply in accordance with the number of days’ play remaining from the actual start of the match.,unchanged
+1952,DECLARE.P23,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(b) during the luncheon interval later than 15 minutes after the start of such interval,unchanged
+1952,DECLARE.P24,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(a) before play starts on any day so late that the other captain is prevented from exercising his option in regard to rolling under this Law,unchanged
+1962,DECLARE,,,,unchanged
+1962,DECLARE.C01,DECLARE,,,unchanged
+1962,DECLARE.C02,DECLARE,,,unchanged
+1962,DECLARE.C06,DECLARE,,,unchanged
+1962,DECLARE.P06,DECLARE.C01,Law 15 (Declarations),may declare an innings closed at any time during a match irrespective of its duration,new
+1962,DECLARE.P08,DECLARE.C02,Law 15 (Declarations),The Captain of the batting side may declare an innings closed,unchanged
+1962,DECLARE.P23,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(b) during the luncheon interval later than 15 minutes after the start of such interval,unchanged
+1962,DECLARE.P24,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(a) before play starts on any day so late that the other captain is prevented from exercising his option in regard to rolling under this Law,unchanged
+1968,DECLARE,,,,unchanged
+1968,DECLARE.C01,DECLARE,,,unchanged
+1968,DECLARE.C02,DECLARE,,,unchanged
+1968,DECLARE.C05,DECLARE,,,new
+1968,DECLARE.C06,DECLARE,,,unchanged
+1968,DECLARE.P06,DECLARE.C01,Law 15 (Declarations),may declare an innings closed at any time during a match irrespective of its duration,unchanged
+1968,DECLARE.P08,DECLARE.C02,Law 15 (Declarations),The Captain of the batting side may declare an innings closed,unchanged
+1968,DECLARE.P18,DECLARE.C05,Law 15 Note 1,A captain may forfeit his second innings.,new
+1968,DECLARE.P21,DECLARE.P18,Law 15 Note 1,his decision must be notified to the opposing captain and umpires in sufficient time to allow seven minutes rolling of the pitch,new
+1968,DECLARE.P22,DECLARE.P18,Law 15 Note 1,"In this event, the interval between innings shall be 10 minutes",new
+1968,DECLARE.P23,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(b) during the luncheon interval later than 15 minutes after the start of such interval,unchanged
+1968,DECLARE.P24,DECLARE.C06,"Notes on Law 10 (rolling; Note 3, Note 2 in 1968)",(a) before play starts on any day so late that the other captain is prevented from exercising his option in regard to rolling under this Law,unchanged
+1980,DECLARE,,,,unchanged
+1980,DECLARE.C01,DECLARE,,,unchanged
+1980,DECLARE.C02,DECLARE,,,unchanged
+1980,DECLARE.C05,DECLARE,,,unchanged
+1980,DECLARE.C06,DECLARE,,,unchanged
+1980,DECLARE.P06,DECLARE.C01,Law 14.1 (Time of Declaration),may declare an innings closed at any time during a match irrespective of its duration,moved
+1980,DECLARE.P08,DECLARE.C02,Law 14.1 (Time of Declaration),The Captain of the batting side may declare an innings closed,moved
+1980,DECLARE.P18,DECLARE.C05,Law 14.2 (Forfeiture of Second Innings),A Captain may forfeit his second innings,moved
+1980,DECLARE.P21,DECLARE.P18,Law 14.2 (Forfeiture of Second Innings),provided his decision to do so is notified to the opposing Captain and Umpires in sufficient time to allow 7 minutes rolling of the pitch,moved
+1980,DECLARE.P22,DECLARE.P18,Law 14.2 (Forfeiture of Second Innings),The normal 10 minute interval between innings shall be applied.,moved
+1980,DECLARE.P25,DECLARE.C06,Law 10.1 (Rolling),"If a Captain declares an innings closed less than 15 minutes before the resumption of play, and the other Captain is thereby prevented from exercising his option of 7 minutes rolling or if he is so prevented for any other reason the time for rolling shall be taken out of the normal playing time.",new
+1992,DECLARE,,,,unchanged
+1992,DECLARE.C01,DECLARE,,,unchanged
+1992,DECLARE.C02,DECLARE,,,unchanged
+1992,DECLARE.C05,DECLARE,,,unchanged
+1992,DECLARE.C06,DECLARE,,,unchanged
+1992,DECLARE.P06,DECLARE.C01,Law 14.1 (Time of Declaration),may declare an innings closed at any time during a match irrespective of its duration,unchanged
+1992,DECLARE.P08,DECLARE.C02,Law 14.1 (Time of Declaration),The Captain of the batting side may declare an innings closed,unchanged
+1992,DECLARE.P18,DECLARE.C05,Law 14.2 (Forfeiture of Second Innings),A Captain may forfeit his second innings,unchanged
+1992,DECLARE.P21,DECLARE.P18,Law 14.2 (Forfeiture of Second Innings),provided his decision to do so is notified to the opposing Captain and Umpires in sufficient time to allow 7 minutes rolling of the pitch,unchanged
+1992,DECLARE.P22,DECLARE.P18,Law 14.2 (Forfeiture of Second Innings),The normal 10 minute interval between innings shall be applied.,unchanged
+1992,DECLARE.P25,DECLARE.C06,Law 10.1 (Rolling),"If a Captain declares an innings closed less than 15 minutes before the resumption of play, and the other Captain is thereby prevented from exercising his option of 7 minutes rolling or if he is so prevented for any other reason the time for rolling shall be taken out of the normal playing time.",unchanged
+2000,DECLARE,,,,unchanged
+2000,DECLARE.C01,DECLARE,,,unchanged
+2000,DECLARE.C02,DECLARE,,,unchanged
+2000,DECLARE.C04,DECLARE,,,new
+2000,DECLARE.C05,DECLARE,,,unchanged
+2000,DECLARE.C06,DECLARE,,,unchanged
+2000,DECLARE.P06,DECLARE.C01,Law 14.1 (Time of declaration),"may declare an innings closed, when the ball is dead, at any time during a match",unchanged
+2000,DECLARE.P07,DECLARE.P06,Law 14.1 (Time of declaration),"declare an innings closed, when the ball is dead",new
+2000,DECLARE.P08,DECLARE.C02,Law 14.1 (Time of declaration),The captain of the batting side may declare an innings closed,unchanged
+2000,DECLARE.P09,DECLARE.C02,Law 14.3 (Notification),A captain shall notify the opposing captain and the umpires of his decision to declare or to forfeit an innings.,new
+2000,DECLARE.P16,DECLARE.C04,Law 12.3(c) (Completed innings),innings is to be considered as completed if ... the captain declares the innings closed,new
+2000,DECLARE.P18,DECLARE.C05,Law 14.2 (Forfeiture of an innings),A captain may forfeit either of his side's innings.,modified
+2000,DECLARE.P20,DECLARE.P18,Law 14.2 (Forfeiture of an innings); restated in Law 21.1,A forfeited innings shall be considered as a completed innings.,new
+2000,DECLARE.P25,DECLARE.C06,Law 10.1(e) (Insufficient time to complete rolling),"If a captain declares an innings closed, or forfeits an innings, or enforces the follow-on, and the other captain is prevented thereby from exercising his option of the rolling permitted (maximum 7 minutes)",modified
+2000,DECLARE.P26,DECLARE.C06,Law 15.4(b) (No allowance for interval between innings),"if a captain declares an innings closed during an interruption in play of more than 10 minutes duration, no adjustment shall be made to the time for resumption of play on account of the 10 minutes between innings, which shall be considered as included in the interruption.",new
+2000,DECLARE.P28,DECLARE.C06,Law 15.4(c) (No allowance for interval between innings),"if a captain declares an innings closed during any interval other than an interval for drinks, the interval shall be of the agreed duration and shall be considered to include the 10 minutes between innings.",new
+2008,DECLARE,,,,unchanged
+2008,DECLARE.C01,DECLARE,,,unchanged
+2008,DECLARE.C02,DECLARE,,,unchanged
+2008,DECLARE.C04,DECLARE,,,unchanged
+2008,DECLARE.C05,DECLARE,,,unchanged
+2008,DECLARE.C06,DECLARE,,,unchanged
+2008,DECLARE.P06,DECLARE.C01,Law 14.1 (Time of declaration),"may declare an innings closed, when the ball is dead, at any time during a match",unchanged
+2008,DECLARE.P07,DECLARE.P06,Law 14.1 (Time of declaration),"declare an innings closed, when the ball is dead",unchanged
+2008,DECLARE.P08,DECLARE.C02,Law 14.1 (Time of declaration),The captain of the batting side may declare an innings closed,unchanged
+2008,DECLARE.P09,DECLARE.C02,Law 14.3 (Notification),A captain shall notify the opposing captain and the umpires of his decision to declare or to forfeit an innings.,unchanged
+2008,DECLARE.P16,DECLARE.C04,Law 12.3(c) (Completed innings),innings is to be considered as completed if ... the captain declares the innings closed,unchanged
+2008,DECLARE.P18,DECLARE.C05,Law 14.2 (Forfeiture of an innings),A captain may forfeit either of his side's innings.,unchanged
+2008,DECLARE.P20,DECLARE.P18,Law 14.2 (Forfeiture of an innings); restated in Law 21.1,A forfeited innings shall be considered as a completed innings.,unchanged
+2008,DECLARE.P25,DECLARE.C06,Law 10.1(e) (Insufficient time to complete rolling),"If a captain declares an innings closed, or forfeits an innings, or enforces the follow-on, and the other captain is prevented thereby from exercising his option of the rolling permitted (maximum 7 minutes)",unchanged
+2008,DECLARE.P26,DECLARE.C06,Law 15.4(b) (No allowance for interval between innings),"if a captain declares an innings closed during an interruption in play of more than 10 minutes duration, no adjustment shall be made to the time for resumption of play on account of the 10 minutes between innings, which shall be considered as included in the interruption.",unchanged
+2008,DECLARE.P28,DECLARE.C06,Law 15.4(c) (No allowance for interval between innings),"if a captain declares an innings closed during any interval other than an interval for drinks, the interval shall be of the agreed duration and shall be considered to include the 10 minutes between innings.",unchanged
+2010,DECLARE,,,,unchanged
+2010,DECLARE.C01,DECLARE,,,unchanged
+2010,DECLARE.C02,DECLARE,,,unchanged
+2010,DECLARE.C04,DECLARE,,,unchanged
+2010,DECLARE.C05,DECLARE,,,unchanged
+2010,DECLARE.C06,DECLARE,,,unchanged
+2010,DECLARE.P06,DECLARE.C01,Law 14.1 (Time of declaration),"may declare an innings closed, when the ball is dead, at any time during the innings",modified
+2010,DECLARE.P07,DECLARE.P06,Law 14.1 (Time of declaration),"declare an innings closed, when the ball is dead",unchanged
+2010,DECLARE.P08,DECLARE.C02,Law 14.1 (Time of declaration),The captain of the side batting may declare an innings closed,unchanged
+2010,DECLARE.P09,DECLARE.C02,Law 14.3 (Notification),A captain shall notify the opposing captain and the umpires of his decision to declare or to forfeit an innings.,unchanged
+2010,DECLARE.P16,DECLARE.C04,Law 12.3(c) (Completed innings),innings is to be considered as completed if ... the captain declares the innings closed,unchanged
+2010,DECLARE.P18,DECLARE.C05,Law 14.2 (Forfeiture of an innings),A captain may forfeit either of his side’s innings,unchanged
+2010,DECLARE.P19,DECLARE.P18,Law 14.2 (Forfeiture of an innings),at any time before the commencement of that innings,new
+2010,DECLARE.P20,DECLARE.P18,Law 14.2 (Forfeiture of an innings),A forfeited innings shall be considered to be a completed innings.,moved
+2010,DECLARE.P25,DECLARE.C06,Law 10.1(e) (Insufficient time to complete rolling),"If, when a captain declares an innings closed, or forfeits an innings, or enforces the follow-on, there is insufficient time for the pitch to be rolled for 7 minutes, or if there is insufficient time for any other reason, the batting captain shall nevertheless be permitted to exercise his option to have such rolling.",modified
+2010,DECLARE.P26,DECLARE.C06,Law 15.4(b) (No allowance for interval between innings),"if a captain declares an innings closed during an interruption in play of more than 10 minutes duration, no adjustment shall be made to the time for resumption of play on account of the 10 minute interval between innings, which shall be considered as included in the interruption.",unchanged
+2010,DECLARE.P28,DECLARE.C06,Law 15.4(c) (No allowance for interval between innings),"if a captain declares an innings closed during any interval other than an interval for drinks, the interval shall be of the agreed duration and shall be considered to include the 10 minute interval between innings.",unchanged
+2017,DECLARE,,,,unchanged
+2017,DECLARE.C01,DECLARE,,,unchanged
+2017,DECLARE.C02,DECLARE,,,unchanged
+2017,DECLARE.C04,DECLARE,,,unchanged
+2017,DECLARE.C05,DECLARE,,,unchanged
+2017,DECLARE.C06,DECLARE,,,unchanged
+2017,DECLARE.P06,DECLARE.C01,Law 15.1 (Time of declaration),"may declare an innings closed, when the ball is dead, at any time during the innings",moved
+2017,DECLARE.P07,DECLARE.P06,Law 15.1 (Time of declaration),"declare an innings closed, when the ball is dead",moved
+2017,DECLARE.P08,DECLARE.C02,Law 15.1 (Time of declaration),The captain of the side batting may declare an innings closed,moved
+2017,DECLARE.P09,DECLARE.C02,Law 15.3 (Notification),A captain shall notify the opposing captain and the umpires of any decision to declare or to forfeit an innings.,moved
+2017,DECLARE.P10,DECLARE.P09,Law 15.3 (Notification),"Once notified, the decision cannot be changed.",new
+2017,DECLARE.P16,DECLARE.C04,Law 13.3.3 (Completed innings),innings is to be considered as completed if any of the following applies ... the captain declares the innings closed,moved
+2017,DECLARE.P18,DECLARE.C05,Law 15.2 (Forfeiture of an innings),A captain may forfeit either of his/her side's innings,moved
+2017,DECLARE.P19,DECLARE.P18,Law 15.2 (Forfeiture of an innings),at any time before the commencement of that innings,moved
+2017,DECLARE.P20,DECLARE.P18,Law 15.2 (Forfeiture of an innings),A forfeited innings shall be considered to be a completed innings.,moved
+2017,DECLARE.P26,DECLARE.C06,Law 11.3.2 (Allowance for interval between innings),"if a captain declares an innings closed during an interruption in play of more than 10 minutes duration, provided that at least 10 minutes remains of the interruption, no adjustment shall be made",modified
+2017,DECLARE.P27,DECLARE.P26,Law 11.3.2 (Allowance for interval between innings),"If less than 10 minutes remains of the interruption when the captain declares the innings closed, or forfeits an innings, the next innings shall commence 10 minutes after the declaration or forfeiture is made.",new
+2017,DECLARE.P28,DECLARE.C06,Law 11.3.3 (Allowance for interval between innings),"if a captain declares an innings closed during any interval other than an interval for drinks, provided that at least 10 minutes remains of the interval, the interval shall be of the agreed duration",modified
+2017,DECLARE.P29,DECLARE.P28,Law 11.3.3 (Allowance for interval between innings),"If less than 10 minutes remains of the interval when the captain declares the innings closed, or forfeits an innings, the interval shall be extended as necessary and the next innings shall commence 10 minutes after the declaration or forfeiture is made.",new
+2019,DECLARE,,,,unchanged
+2019,DECLARE.C01,DECLARE,,,unchanged
+2019,DECLARE.C02,DECLARE,,,unchanged
+2019,DECLARE.C04,DECLARE,,,unchanged
+2019,DECLARE.C05,DECLARE,,,unchanged
+2019,DECLARE.C06,DECLARE,,,unchanged
+2019,DECLARE.P06,DECLARE.C01,Law 15.1 (Time of declaration),"may declare an innings closed, when the ball is dead, at any time during the innings",unchanged
+2019,DECLARE.P07,DECLARE.P06,Law 15.1 (Time of declaration),"declare an innings closed, when the ball is dead",unchanged
+2019,DECLARE.P08,DECLARE.C02,Law 15.1 (Time of declaration),The captain of the side batting may declare an innings closed,unchanged
+2019,DECLARE.P09,DECLARE.C02,Law 15.3 (Notification),A captain shall notify the opposing captain and the umpires of any decision to declare or to forfeit an innings.,unchanged
+2019,DECLARE.P10,DECLARE.P09,Law 15.3 (Notification),"Once notified, the decision cannot be changed.",unchanged
+2019,DECLARE.P16,DECLARE.C04,Law 15.1 (Time of declaration); also Law 13.3.3 (Completed innings),A declared innings shall be considered to be a completed innings.,moved
+2019,DECLARE.P18,DECLARE.C05,Law 15.2 (Forfeiture of an innings),A captain may forfeit either of his/her side's innings,unchanged
+2019,DECLARE.P19,DECLARE.P18,Law 15.2 (Forfeiture of an innings),at any time before the commencement of that innings,unchanged
+2019,DECLARE.P20,DECLARE.P18,Law 15.2 (Forfeiture of an innings),A forfeited innings shall be considered to be a completed innings.,unchanged
+2019,DECLARE.P26,DECLARE.C06,Law 11.3.2 (Allowance for interval between innings),"if a captain declares an innings closed during an interruption in play of more than 10 minutes duration, provided that at least 10 minutes remains of the interruption, no adjustment shall be made",unchanged
+2019,DECLARE.P27,DECLARE.P26,Law 11.3.2 (Allowance for interval between innings),"If less than 10 minutes remains of the interruption when the captain declares the innings closed, or forfeits an innings, the next innings shall commence 10 minutes after the declaration or forfeiture is made.",unchanged
+2019,DECLARE.P28,DECLARE.C06,Law 11.3.3 (Allowance for interval between innings),"if a captain declares an innings closed during any interval other than an interval for drinks, provided that at least 10 minutes remains of the interval, the interval shall be of the agreed duration",unchanged
+2019,DECLARE.P29,DECLARE.P28,Law 11.3.3 (Allowance for interval between innings),"If less than 10 minutes remains of the interval when the captain declares the innings closed, or forfeits an innings, the interval shall be extended as necessary and the next innings shall commence 10 minutes after the declaration or forfeiture is made.",unchanged

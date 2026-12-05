@@ -1,0 +1,593 @@
+edition,node_id,parent_id,printed_location,quote,status
+1806,WIDE,,,,new
+1806,WIDE.C01,WIDE,,,new
+1806,WIDE.C03,WIDE,,,new
+1806,WIDE.P01,WIDE.C01,"Bowling laws (unnumbered, 'The Bowler') [dataset 1806 = Bailey printing c.1809-11]","If the Bowler tosses the Ball over the Striker’s head, or bowls it so wide that the Striker cannot play at it",new
+1806,WIDE.P20,WIDE.C03,"Bowling laws (unnumbered, 'The Bowler') [dataset 1806 = Bailey printing c.1809-11]","the party that is in shall be allowed one notch, to be put down to the Byes",new
+1806,WIDE.P25,WIDE,"Bowling laws (unnumbered, 'The Bowler') [dataset 1806 = Bailey printing c.1809-11]",those Balls not to be reckoned as any of the four Balls,new
+1816,WIDE,,,,new
+1816,WIDE.C01,WIDE,,,new
+1816,WIDE.C03,WIDE,,,new
+1816,WIDE.P01,WIDE.C01,"Bowling laws (unnumbered, under 'The Ball')","If the bowler tosses the ball over the Striker's head, or bowls it so wide that the Striker cannot play at it",new
+1816,WIDE.P20,WIDE.C03,"Bowling laws (unnumbered, under 'The Ball'); clean-up text 'to them', raw OCR 'to the/'","the party that is in shall be allowed one notch, to be put down",new
+1816,WIDE.P25,WIDE,"Bowling laws (unnumbered, under 'The Ball')",those balls not to be reckoned in any of the four balls,new
+1820,WIDE,,,,unchanged
+1820,WIDE.C01,WIDE,,,unchanged
+1820,WIDE.C03,WIDE,,,unchanged
+1820,WIDE.P01,WIDE.C01,"Bowling laws (unnumbered, under 'The Ball')","If the Bowler tosses the Ball over the Striker’s head, or bowls it so wide that the Striker cannot play at it",unchanged
+1820,WIDE.P20,WIDE.C03,"Bowling laws (unnumbered, under 'The Ball')","the Party that is in shall be allowed One Notch, to be put down to the Byes",unchanged
+1820,WIDE.P25,WIDE,"Bowling laws (unnumbered, under 'The Ball')",those Balls not to be reckoned as any of the Four Balls,unchanged
+1823,WIDE,,,,unchanged
+1823,WIDE.C01,WIDE,,,unchanged
+1823,WIDE.C02,WIDE,,,new
+1823,WIDE.C03,WIDE,,,unchanged
+1823,WIDE.P01,WIDE.C01,Bowling laws (numbers lost in clean-up),"If the Bowler toss the Ball over the Striker's Head, or bowl it so wide that it shall be out of Distance to be played at",modified
+1823,WIDE.P03,WIDE.P01,Bowling laws (numbers lost in clean-up),even although he attempt to hit it,new
+1823,WIDE.P13,WIDE.C02,Bowling laws (numbers lost in clean-up),the umpire (either with or without an Appeal from the Party receiving the innings) shall adjudge,new
+1823,WIDE.P20,WIDE.C03,Bowling laws (numbers lost in clean-up),shall adjudge one Run to the striker ... which shall be put down to the Byes,modified
+1823,WIDE.P25,WIDE,Bowling laws (numbers lost in clean-up),such Ball shall not be reckoned as any of the four Balls,unchanged
+1828,WIDE,,,,unchanged
+1828,WIDE.C01,WIDE,,,unchanged
+1828,WIDE.C02,WIDE,,,unchanged
+1828,WIDE.C03,WIDE,,,unchanged
+1828,WIDE.P01,WIDE.C01,Law 12,"If the bowler toss the ball over the striker’s head, or bowl it so wide that it shall be out of distance to be played at",unchanged
+1828,WIDE.P03,WIDE.P01,Law 12,even though he attempt to hit it,unchanged
+1828,WIDE.P13,WIDE.C02,Law 12,the umpire (either with or without an appeal from the party receiving the innings) shall adjudge,unchanged
+1828,WIDE.P20,WIDE.C03,Law 12,shall adjudge one run to the striker ... which shall be put down to the byes,unchanged
+1828,WIDE.P25,WIDE,Law 12,such ball shall not be reckoned as any of the four balls,unchanged
+1830,WIDE,,,,unchanged
+1830,WIDE.C01,WIDE,,,unchanged
+1830,WIDE.C03,WIDE,,,unchanged
+1830,WIDE.P01,WIDE.C01,"Bowler's laws (unnumbered booklet) [unofficial 1830 booklet, unreliable]","If the bowler tosses the ball over the striker’s head, or bowls it so wide that the striker cannot play at it",modified
+1830,WIDE.P20,WIDE.C03,"Bowler's laws (unnumbered booklet) [unofficial 1830 booklet, unreliable]","the party that is in shall be allowed one notch, to be put down as a wide ball",modified
+1830,WIDE.P25,WIDE,"Bowler's laws (unnumbered booklet) [unofficial 1830 booklet, unreliable]",and those balls not to be reckoned as any of the four balls,unchanged
+1835,WIDE,,,,unchanged
+1835,WIDE.C01,WIDE,,,unchanged
+1835,WIDE.C02,WIDE,,,new
+1835,WIDE.C03,WIDE,,,unchanged
+1835,WIDE.C06,WIDE,,,new
+1835,WIDE.P01,WIDE.C01,Law 12,"If the bowler shall toss the ball over the striker’s head, or bowl it so wide that in the opinion of the umpire it shall not be fairly within the reach of the batsman",modified
+1835,WIDE.P04,WIDE.P01,Law 12,but if the batsman shall by any means bring himself within reach of the ball the run shall not be adjudged,new
+1835,WIDE.P13,WIDE.C02,Law 12,either with or without an appeal,new
+1835,WIDE.P14,WIDE.C02,Law 45,Wide Ball as soon as ever it shall pass the striker,new
+1835,WIDE.P20,WIDE.C03,Law 12 (also Law 13),he shall adjudge one run to the parties receiving the innings ... which shall be put down to the score of wide balls,modified
+1835,WIDE.P22,WIDE.C03,Law 13,the striker shall be allowed as many runs as he can get ... All runs obtained for “Wide Balls” to be scored to “Wide Balls.”,new
+1835,WIDE.P25,WIDE,Law 12,such ball shall not be reckoned as one of the four balls,unchanged
+1835,WIDE.P26,WIDE,Law 13 (shared with No ball),and he shall not be put out except by running out,new
+1835,WIDE.P29,WIDE.C06,Law 13 (shared with No ball),"The names of the bowlers who bowl “Wide Balls,” or “No Balls,” in future to be placed on the score",new
+1857,WIDE,,,,unchanged
+1857,WIDE.C01,WIDE,,,unchanged
+1857,WIDE.C02,WIDE,,,unchanged
+1857,WIDE.C03,WIDE,,,unchanged
+1857,WIDE.C06,WIDE,,,unchanged
+1857,WIDE.P01,WIDE.C01,Law 12 [Toronto reprint],"If the bowler shall toss the ball over the striker’s head, or bowl it so wide that in the opinion of the umpire it shall not be fairly within the reach of the batsman",unchanged
+1857,WIDE.P04,WIDE.P01,Law 12 [Toronto reprint],but if the batsman shall by any means bring himself within reach of the ball the run shall not be adjudged,unchanged
+1857,WIDE.P13,WIDE.C02,Law 12 [Toronto reprint],either with or without an appeal,unchanged
+1857,WIDE.P14,WIDE.C02,Law 45 (Laws 44-47 imputed from 1835: pages missing in the Toronto scan) [Toronto reprint],Wide Ball as soon as ever it shall pass the striker,unchanged
+1857,WIDE.P20,WIDE.C03,Law 12 (also Law 13) [Toronto reprint],he shall adjudge one run to the party receiving the innings ... which shall be put down to the score of wide balls,unchanged
+1857,WIDE.P22,WIDE.C03,Law 13 [Toronto reprint],the striker shall be allowed as many runs as he can get ... All runs obtained for “wide balls” to be scored to “wide balls.”,unchanged
+1857,WIDE.P25,WIDE,Law 12 [Toronto reprint],such ball shall not be reckoned as one of the four balls,unchanged
+1857,WIDE.P26,WIDE,Law 13 (shared with No ball) [Toronto reprint],and he shall not be put out except by running out,unchanged
+1857,WIDE.P29,WIDE.C06,Law 13 (shared with No ball) [Toronto reprint],"The names of the bowlers who bowl “wide balls” or “no balls,” in future to be placed on the score",unchanged
+1884,WIDE,,,,unchanged
+1884,WIDE.C01,WIDE,,,unchanged
+1884,WIDE.C02,WIDE,,,unchanged
+1884,WIDE.C03,WIDE,,,unchanged
+1884,WIDE.P01,WIDE.C01,Law 12 [Pile printing],If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,modified
+1884,WIDE.P14,WIDE.C02,Law 49 (Pile numbering; official Law 48B) [Pile printing],Wide ball as soon as it shall have passed the striker,modified
+1884,WIDE.P20,WIDE.C03,Law 16 [Pile printing],and if no run be otherwise obtained one run shall be so added,moved
+1884,WIDE.P22,WIDE.C03,Law 16 [Pile printing],From a wide ball as many runs as are run shall be added to the score as wide balls,moved
+1884,WIDE.P25,WIDE,Law 13 (The Over) [Pile printing],Neither a No Ball nor ... Wide ball shall be reckoned as one of the,moved
+1890,WIDE,,,,unchanged
+1890,WIDE.C01,WIDE,,,unchanged
+1890,WIDE.C02,WIDE,,,unchanged
+1890,WIDE.C03,WIDE,,,unchanged
+1890,WIDE.P01,WIDE.C01,Law 12 [pocket reprint],If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1890,WIDE.P14,WIDE.C02,Law 48a [pocket reprint],Wide ball as soon as it shall have passed the striker,unchanged
+1890,WIDE.P20,WIDE.C03,Law 16 [pocket reprint],and if no run be otherwise obtained one run shall be so added,unchanged
+1890,WIDE.P22,WIDE.C03,Law 16 [pocket reprint],From a wide ball as many runs as are run shall be added to the score as wide balls,unchanged
+1890,WIDE.P25,WIDE,Law 13 (The Over) [pocket reprint],Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1892,WIDE,,,,unchanged
+1892,WIDE.C01,WIDE,,,unchanged
+1892,WIDE.C02,WIDE,,,unchanged
+1892,WIDE.C03,WIDE,,,unchanged
+1892,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1892,WIDE.P14,WIDE.C02,Law 48 (second sentence as segmented),Wide ball as soon as it shall have passed the striker,unchanged
+1892,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1892,WIDE.P22,WIDE.C03,Law 16,From a wide ball as many runs as are run shall be added to the score as wide balls,unchanged
+1892,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1896,WIDE,,,,unchanged
+1896,WIDE.C01,WIDE,,,unchanged
+1896,WIDE.C02,WIDE,,,unchanged
+1896,WIDE.C03,WIDE,,,unchanged
+1896,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1896,WIDE.P14,WIDE.C02,Law 48 (second sentence as segmented),Wide ball as soon as it shall have passed the striker,unchanged
+1896,WIDE.P20,WIDE.C03,Law 16,and if no runs be otherwise obtained,unchanged
+1896,WIDE.P22,WIDE.C03,Law 16,From a wide ball as many runs as are run shall be added to the score as wide balls,unchanged
+1896,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1900,WIDE,,,,unchanged
+1900,WIDE.C01,WIDE,,,unchanged
+1900,WIDE.C02,WIDE,,,unchanged
+1900,WIDE.C03,WIDE,,,unchanged
+1900,WIDE.P01,WIDE.C01,Law 12 [Wright pamphlet],If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1900,WIDE.P14,WIDE.C02,Law 48b [Wright pamphlet],wide ball as soon as it shall have passed the striker,unchanged
+1900,WIDE.P20,WIDE.C03,Law 16 [Wright pamphlet],and if no runs be otherwise obtained,unchanged
+1900,WIDE.P22,WIDE.C03,Law 16 [Wright pamphlet],From a wide ball as many runs as are run shall be added to that score as wide balls,unchanged
+1900,WIDE.P25,WIDE,Law 13 (The Over) [Wright pamphlet],Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1902,WIDE,,,,unchanged
+1902,WIDE.C01,WIDE,,,unchanged
+1902,WIDE.C02,WIDE,,,unchanged
+1902,WIDE.C03,WIDE,,,unchanged
+1902,WIDE.C06,WIDE,,,new
+1902,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1902,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,new
+1902,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1902,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,new
+1902,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,new
+1902,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1902,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1902,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,new
+1902,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,new
+1902,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1902,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",new
+1902,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,new
+1906,WIDE,,,,unchanged
+1906,WIDE.C01,WIDE,,,unchanged
+1906,WIDE.C02,WIDE,,,unchanged
+1906,WIDE.C03,WIDE,,,unchanged
+1906,WIDE.C06,WIDE,,,unchanged
+1906,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1906,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1906,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",new
+1906,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,new
+1906,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1906,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1906,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1906,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1906,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1906,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1906,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1906,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1906,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1906,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1908,WIDE,,,,unchanged
+1908,WIDE.C01,WIDE,,,unchanged
+1908,WIDE.C02,WIDE,,,unchanged
+1908,WIDE.C03,WIDE,,,unchanged
+1908,WIDE.C06,WIDE,,,unchanged
+1908,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1908,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1908,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1908,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1908,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1908,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1908,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1908,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not become “dead”,new
+1908,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1908,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1908,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1908,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1908,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1908,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1908,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,new
+1908,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1910,WIDE,,,,unchanged
+1910,WIDE.C01,WIDE,,,unchanged
+1910,WIDE.C02,WIDE,,,unchanged
+1910,WIDE.C03,WIDE,,,unchanged
+1910,WIDE.C06,WIDE,,,unchanged
+1910,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1910,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1910,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1910,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1910,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1910,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1910,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1910,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,modified
+1910,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1910,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1910,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1910,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1910,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1910,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1910,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1910,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1911,WIDE,,,,unchanged
+1911,WIDE.C01,WIDE,,,unchanged
+1911,WIDE.C02,WIDE,,,unchanged
+1911,WIDE.C03,WIDE,,,unchanged
+1911,WIDE.C06,WIDE,,,unchanged
+1911,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1911,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1911,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1911,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1911,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1911,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1911,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1911,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,unchanged
+1911,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1911,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1911,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1911,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1911,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1911,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1911,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1911,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1913,WIDE,,,,unchanged
+1913,WIDE.C01,WIDE,,,unchanged
+1913,WIDE.C02,WIDE,,,unchanged
+1913,WIDE.C03,WIDE,,,unchanged
+1913,WIDE.C06,WIDE,,,unchanged
+1913,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1913,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1913,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1913,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1913,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1913,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1913,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1913,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,unchanged
+1913,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1913,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1913,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1913,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1913,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1913,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1913,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1913,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1914,WIDE,,,,unchanged
+1914,WIDE.C01,WIDE,,,unchanged
+1914,WIDE.C02,WIDE,,,unchanged
+1914,WIDE.C03,WIDE,,,unchanged
+1914,WIDE.C06,WIDE,,,unchanged
+1914,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1914,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1914,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1914,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1914,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1914,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1914,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1914,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,unchanged
+1914,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1914,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1914,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1914,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1914,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1914,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1914,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1914,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,modified
+1918,WIDE,,,,unchanged
+1918,WIDE.C01,WIDE,,,unchanged
+1918,WIDE.C02,WIDE,,,unchanged
+1918,WIDE.C03,WIDE,,,unchanged
+1918,WIDE.C06,WIDE,,,unchanged
+1918,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1918,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1918,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1918,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1918,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1918,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1918,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1918,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,unchanged
+1918,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1918,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1918,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1918,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1918,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1918,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1918,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1918,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1920,WIDE,,,,unchanged
+1920,WIDE.C01,WIDE,,,unchanged
+1920,WIDE.C02,WIDE,,,unchanged
+1920,WIDE.C03,WIDE,,,unchanged
+1920,WIDE.C06,WIDE,,,unchanged
+1920,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1920,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1920,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1920,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1920,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1920,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1920,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1920,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does noton that account become,unchanged
+1920,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1920,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1920,WIDE.P23,WIDE.P22,Notes on Law 16,When Byes or Overthrows are run from a “ Wide ” they are scored as “ Widen.”,unchanged
+1920,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1920,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1920,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1920,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1920,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1923,WIDE,,,,unchanged
+1923,WIDE.C01,WIDE,,,unchanged
+1923,WIDE.C02,WIDE,,,unchanged
+1923,WIDE.C03,WIDE,,,unchanged
+1923,WIDE.C06,WIDE,,,unchanged
+1923,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1923,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1923,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1923,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1923,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1923,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1923,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1923,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,unchanged
+1923,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1923,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1923,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1923,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1923,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1923,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1923,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1923,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1932,WIDE,,,,unchanged
+1932,WIDE.C01,WIDE,,,unchanged
+1932,WIDE.C02,WIDE,,,unchanged
+1932,WIDE.C03,WIDE,,,unchanged
+1932,WIDE.C06,WIDE,,,unchanged
+1932,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1932,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1932,WIDE.P09,WIDE.C01,Notes on Law 12,"When the ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1932,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1932,WIDE.P14,WIDE.C02,Law 48a,Wide Ball as soon as it shall have passed the striker,unchanged
+1932,WIDE.P16,WIDE.C02,Instructions to Umpires: Code of Signalling,Wides shall be signalled by extending both arms horizontally,unchanged
+1932,WIDE.P17,WIDE.P14,Notes on Law 12,If the striker hit a ball which has been called “Wide” the call should be ignored,unchanged
+1932,WIDE.P19,WIDE.C02,Notes on Law 12,When a wide is called the ball does not on that account become “dead”,unchanged
+1932,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1932,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1932,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1932,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1932,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1932,WIDE.P27,WIDE,Notes on Law 16,"A Batsman may be out “hit wicket,” when striking at a “Wide.”",unchanged
+1932,WIDE.P28,WIDE,Notes on Law 12,the batsman may be out stumped or run out,unchanged
+1932,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,unchanged
+1939,WIDE,,,,unchanged
+1939,WIDE.C01,WIDE,,,unchanged
+1939,WIDE.C02,WIDE,,,unchanged
+1939,WIDE.C03,WIDE,,,unchanged
+1939,WIDE.C06,WIDE,,,unchanged
+1939,WIDE.P01,WIDE.C01,Law 12,If the bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the umpire it is not within reach of the striker,unchanged
+1939,WIDE.P08,WIDE.P01,Notes on Law 12,The test for the Umpire to apply in deciding if the ball is wide is whether it is within reach of the Striker,unchanged
+1939,WIDE.P09,WIDE.C01,Law 12 Note (a),"When a ball has been delivered but remains stationary before reaching the striker no runs can be added to the score, unless it has been struck by the striker",unchanged
+1939,WIDE.P10,WIDE.P09,Notes on Law 12 (1939: Note (a)),The striker has a right to hit the ball without interference by the field,unchanged
+1939,WIDE.P14,WIDE.C02,Law 48A,Wide Ball as soon as it shall have passed the striker,unchanged
+1939,WIDE.P16,WIDE.C02,Notes for Scorers and Umpires 2 (code of signalling),Wides shall be signalled by extending both arms horizontally,unchanged
+1939,WIDE.P17,WIDE.P14,Law 12 Note (b),If the striker hit a ball which has been called “Wide” the call shall be ignored,modified
+1939,WIDE.P19,WIDE.C02,Law 12 Note (d),When a “Wide” is called the ball does not on that account become “dead”,unchanged
+1939,WIDE.P20,WIDE.C03,Law 16,and if no run be otherwise obtained one run shall be so added,unchanged
+1939,WIDE.P22,WIDE.C03,Law 16,From a Wide Ball as many runs as are run shall be added to the score as Wide Balls,unchanged
+1939,WIDE.P23,WIDE.P22,Notes on Law 16 (1939: Note (c)),When Byes or Overthrows are run from a “Wide” they are scored as “Wides.”,unchanged
+1939,WIDE.P24,WIDE.P22,Notes on Law 12 (1939: Note (c)),When only one run has been made ... the batsmen do not cross over to the positions they were in before the,unchanged
+1939,WIDE.P25,WIDE,Law 13 (The Over),Neither a No Ball nor ... Wide ball shall be reckoned as one of the,unchanged
+1939,WIDE.P26,WIDE,Law 12 Note (d),"the batsman may be out under Laws 23, 25, 28, 29 and 30",new
+1939,WIDE.P30,WIDE.C06,Notes on Law 13 (1939: Note (b)),Although not counted in the over ... No Balls ... and ... Wides ... recorded in their proper place on the score sheet,modified
+1939,WIDE.P31,WIDE.C06,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),"scored from “Wide Balls” are entered as “Extras,” ... inserted in the bowler’s analysis with a cross",new
+1947,WIDE,,,,unchanged
+1947,WIDE.C01,WIDE,,,unchanged
+1947,WIDE.C02,WIDE,,,unchanged
+1947,WIDE.C03,WIDE,,,unchanged
+1947,WIDE.C06,WIDE,,,unchanged
+1947,WIDE.P01,WIDE.C01,Law 28,If the Bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the Umpire it passes out of reach of the Striker,modified
+1947,WIDE.P02,WIDE.P01,Law 28,and would not have been within his reach when taking guard in the normal position,new
+1947,WIDE.P09,WIDE.C01,Law 28 Note 1,If a ball which the umpire considers to have been delivered comes to rest in front of the striker “Wide” should not be called,modified
+1947,WIDE.P10,WIDE.P09,Law 28 Note 1,which he has a right to do without interference by the fielding side,moved
+1947,WIDE.P14,WIDE.C02,Law 28,the Umpire shall call and signal “Wide Ball” as soon as it shall have passed the Striker,modified
+1947,WIDE.P16,WIDE.C02,Notes for Scorers and Umpires 2 (code of signalling); also Law 28 Note 2,Wides—by extending both arms horizontally,unchanged
+1947,WIDE.P17,WIDE.P14,Law 28 Note 3,An umpire should revoke the call if the striker hits a ball which has been called,moved
+1947,WIDE.P19,WIDE.C02,Law 29,The ball does not become “Dead” on the call of,moved
+1947,WIDE.P20,WIDE.C03,Law 29,or if no runs be made one run shall be so scored,moved
+1947,WIDE.P22,WIDE.C03,Law 29,"All runs that are run from a “Wide Ball"" shall be scored",moved
+1947,WIDE.P25,WIDE,Law 23 (The Over),Neither a No Ball nor ... Wide Ball shall be reckoned as one of the,moved
+1947,WIDE.P26,WIDE,Law 29,"if he break Laws 38 or 42 ... may be run out, or given out if he break Laws 36 or 40",moved
+1947,WIDE.P31,WIDE.C06,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),"scored from “Wide Balls” are entered as “Extras,” ... inserted in the bowler’s analysis with a cross",unchanged
+1952,WIDE,,,,unchanged
+1952,WIDE.C01,WIDE,,,unchanged
+1952,WIDE.C02,WIDE,,,unchanged
+1952,WIDE.C03,WIDE,,,unchanged
+1952,WIDE.C06,WIDE,,,unchanged
+1952,WIDE.P01,WIDE.C01,Law 28,If the Bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the Umpire it passes out of reach of the Striker,unchanged
+1952,WIDE.P02,WIDE.P01,Law 28,and would not have been within his reach when taking guard in the normal position,unchanged
+1952,WIDE.P09,WIDE.C01,Law 28 Note 1,comes to rest in front of the striker ... and no runs should be added to the score,unchanged
+1952,WIDE.P10,WIDE.P09,Law 28 Note 1,which he has a right to do without interference by the fielding side,unchanged
+1952,WIDE.P14,WIDE.C02,Law 28,the Umpire shall call and signal “Wide Ball” as soon as it shall have pased the Striker,unchanged
+1952,WIDE.P16,WIDE.C02,Notes for Scorers and Umpires 2 (code of signalling); also Law 28 Note 2,Wides—by extending both arms horizontally,unchanged
+1952,WIDE.P17,WIDE.P14,Law 28 Note 3,An umpire should revoke the call if the striker hits a ball which has been called,unchanged
+1952,WIDE.P19,WIDE.C02,Law 29,The ball docs not become “Dead” on the call of,unchanged
+1952,WIDE.P20,WIDE.C03,Law 29,or if no runs be made one run shall be so scored,unchanged
+1952,WIDE.P22,WIDE.C03,Law 29,All runs that arc run from a “Wide Ball” shall be scored,unchanged
+1952,WIDE.P25,WIDE,Law 23 (The Over),Neither a No Ball nor ... Wide Ball shall be reckoned as one of the,unchanged
+1952,WIDE.P26,WIDE,Law 29,"if he break Laws 38 or 42 ... may be run out, or given out if he break Laws 36 or 40",unchanged
+1952,WIDE.P31,WIDE.C06,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),"scored from “Wide Balls” are entered as “Extras,” ... inserted in the bowler’s analysis with a cross",unchanged
+1962,WIDE,,,,unchanged
+1962,WIDE.C01,WIDE,,,unchanged
+1962,WIDE.C02,WIDE,,,unchanged
+1962,WIDE.C03,WIDE,,,unchanged
+1962,WIDE.C06,WIDE,,,unchanged
+1962,WIDE.P01,WIDE.C01,Law 28,"If the Bowler shall bowl the ball so high over or so wide of the wicket that in the opinion of the Umpire it passes out of reach ... of the Striker, and would not",unchanged
+1962,WIDE.P02,WIDE.P01,Law 28,and would not have been within his reach when taking guard in the normal position,unchanged
+1962,WIDE.P09,WIDE.C01,Law 28 Note 1,If a ball which the umpire considers to have been delivered comes to rest in front of the striker “Wide” should not be called,unchanged
+1962,WIDE.P10,WIDE.P09,Law 28 Note 1,which he has a right to do without interference by the fielding side,unchanged
+1962,WIDE.P11,WIDE.P10,Law 28 Note 1,"Should the fielding side interfere, the umpire is justified in replacing the ball where it came to rest",new
+1962,WIDE.P14,WIDE.C02,Law 28,the Umpire shall call and signal “Wide Ball” as soon as it shall have passed the Striker,unchanged
+1962,WIDE.P16,WIDE.C02,Notes for Scorers and Umpires 2 (code of signalling); also Law 28 Note 2,Wides—by extending both arms horizontally,unchanged
+1962,WIDE.P17,WIDE.P14,Law 28 Note 3,An umpire should revoke the call if the striker hits a ball which has been called,unchanged
+1962,WIDE.P19,WIDE.C02,Law 29,The ball does not become “Dead” on the call of,unchanged
+1962,WIDE.P20,WIDE.C03,Law 29,or if no runs be made one run shall be so scored,unchanged
+1962,WIDE.P22,WIDE.C03,Law 29,"All runs that are run from a “Wide Ball"" shall be scored",unchanged
+1962,WIDE.P25,WIDE,Law 23 (The Over),Neither a No Ball nor ... Wide Ball shall be reckoned as one of the,unchanged
+1962,WIDE.P26,WIDE,Law 29,"if he breaks Laws ... 38 or 42, and either Bats ... may be run out, or given out if he",unchanged
+1962,WIDE.P31,WIDE.C06,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),"scored from “Wide Balls” are entered as “Extras,” ... inserted in the bowler’s analysis with a cross",unchanged
+1968,WIDE,,,,unchanged
+1968,WIDE.C01,WIDE,,,unchanged
+1968,WIDE.C02,WIDE,,,unchanged
+1968,WIDE.C03,WIDE,,,unchanged
+1968,WIDE.C06,WIDE,,,unchanged
+1968,WIDE.P01,WIDE.C01,Law 28,If the Bowler shall bowl the ball so high over or so ... wide of the wicket that in the opinion of the Umpire it passes out of reach of the Striker,unchanged
+1968,WIDE.P02,WIDE.P01,Law 28,and would not have been within his reach when taking guard in the normal position,unchanged
+1968,WIDE.P09,WIDE.C01,Law 28 Note 1,If a ball which the umpire considers to have been delivered comes to rest in front of the striker “Wide” should not be called,unchanged
+1968,WIDE.P10,WIDE.P09,Law 28 Note 1,which he has a right to do without interference by the fielding side,unchanged
+1968,WIDE.P11,WIDE.P10,Law 28 Note 1,"Should the fielding side interfere, the umpire is justified in replacing the ball where it came to rest",unchanged
+1968,WIDE.P14,WIDE.C02,Law 28,the Umpire shall call and signal “Wide Ball” as soon as it shall have passed the Striker,unchanged
+1968,WIDE.P16,WIDE.C02,Notes for Scorers and Umpires 2 (code of signalling); also Law 28 Note 2,Wides—by extending both arms horizontally,unchanged
+1968,WIDE.P17,WIDE.P14,Law 28 Note 3,An umpire should revoke the call if the striker hits a ball which has been called,unchanged
+1968,WIDE.P19,WIDE.C02,Law 29,The ball does not become “Dead” on the call of,unchanged
+1968,WIDE.P20,WIDE.C03,Law 29,or if no runs be made one run shall be so scored,unchanged
+1968,WIDE.P22,WIDE.C03,Law 29,"All runs that are run from a “Wide Ball"" shall be scored",unchanged
+1968,WIDE.P25,WIDE,Law 23 (The Over),Neither a No Ball nor ... Wide Ball shall be reckoned as one of the,unchanged
+1968,WIDE.P26,WIDE,Law 29,"if he breaks Laws ... 38 or 42, and either Bats ... may be run out, or given out if he",unchanged
+1968,WIDE.P31,WIDE.C06,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),"scored from “Wide Balls” are entered as “Extras,” ... inserted in the bowler’s analysis with a cross",unchanged
+1980,WIDE,,,,unchanged
+1980,WIDE.C01,WIDE,,,unchanged
+1980,WIDE.C02,WIDE,,,unchanged
+1980,WIDE.C03,WIDE,,,unchanged
+1980,WIDE.P01,WIDE.C01,Law 25.1 (Judging a Wide),"If the Bowler bowls the ball so high over or so wide of the wicket that, in the opinion of the Umpire it passes out of reach of the Striker",moved
+1980,WIDE.P02,WIDE.P01,Law 25.1,"it passes out of reach of the Striker, standing in a normal guard position",modified
+1980,WIDE.P04,WIDE.P01,Law 25.1(b),The Striker moves and thus brings the ball within his reach,new
+1980,WIDE.P05,WIDE.P01,Law 25.1(a),"The Striker, by moving from his guard position, causes the ball to pass out of his reach",new
+1980,WIDE.P09,WIDE.C01,Law 25.3,"If a ball which the Umpire considers to have been delivered comes to rest in front of the line of the Striker’s wicket, “wide” shall not be called",modified
+1980,WIDE.P10,WIDE.P09,Law 25.3,"The Striker has a right, without interference from the fielding side, to make one attempt to hit the ball",modified
+1980,WIDE.P11,WIDE.P10,Law 25.3,"If the fielding side interfere, the Umpire shall replace the ball where it came to rest",modified
+1980,WIDE.P12,WIDE.P09,Law 25.3,"The Umpire shall call and signal “dead ball” as soon as it is clear that the Striker does not intend to hit the ball, or after the Striker has made one unsuccessful attempt to hit the ball",new
+1980,WIDE.P14,WIDE.C02,Law 25.1,call and signal “wide ball” as soon as it has passed the line of the Striker’s wicket,modified
+1980,WIDE.P16,WIDE.C02,Law 3.13 (Signals),Wide - by extending both arms horizontally,moved
+1980,WIDE.P17,WIDE.P14,Law 25.4,The Umpire shall revoke the call if the Striker hits a ball which has been called “wide”,modified
+1980,WIDE.P19,WIDE.C02,Law 25.5,The ball does not become dead on the call of “wide ball”,moved
+1980,WIDE.P20,WIDE.C03,Law 25.2 (Penalty),A penalty of one run for a wide shall be scored if no runs are made otherwise,moved
+1980,WIDE.P21,WIDE.P20,Law 25.8,"Should a Batsman be given out off a wide, the penalty for bowling it shall stand unless runs are otherwise made",new
+1980,WIDE.P22,WIDE.C03,Law 25.6,All runs which are run or result from a wide ball which is not a no ball shall be scored wide balls,modified
+1980,WIDE.P25,WIDE,Law 25 Note (a) (and Law 22.3),A wide ball shall not be reckoned as one of the over,moved
+1980,WIDE.P26,WIDE,Law 25.7 (Out from a Wide),The Striker shall be out from a wide ball if he breaks Law 35. (Hit Wicket) or Law 39. (Stumped). Either Batsman may be Run Out and shall be out if he breaks Law 33. (Handled the Ball) or Law 37. (Obstructing the Field),moved
+1992,WIDE,,,,unchanged
+1992,WIDE.C01,WIDE,,,unchanged
+1992,WIDE.C02,WIDE,,,unchanged
+1992,WIDE.C03,WIDE,,,unchanged
+1992,WIDE.P01,WIDE.C01,Law 25.1 (Judging a Wide),"If the Bowler bowls the ball so high over or so wide of the wicket that, in the opinion of the Umpire it passes out of reach of the Striker",unchanged
+1992,WIDE.P02,WIDE.P01,Law 25.1,"it passes out of reach of the Striker, standing in a normal guard position",unchanged
+1992,WIDE.P04,WIDE.P01,Law 25.1(b),The Striker moves and thus brings the ball within his reach,unchanged
+1992,WIDE.P05,WIDE.P01,Law 25.1(a),"The Striker, by moving from his guard position, causes the ball to pass out of his reach",unchanged
+1992,WIDE.P09,WIDE.C01,Law 25.3,"If a ball which the Umpire considers to have been delivered comes to rest in front of the line of the Striker’s wicket, “wide” shall not be called",unchanged
+1992,WIDE.P10,WIDE.P09,Law 25.3,"The Striker has a right, without interference from the fielding side, to make one attempt to hit the ball",unchanged
+1992,WIDE.P11,WIDE.P10,Law 25.3,"If the fielding side interfere, the Umpire shall replace the ball where it came to rest",unchanged
+1992,WIDE.P12,WIDE.P09,Law 25.3,"The Umpire shall call and signal “dead ball” as soon as it is clear that the Striker does not intend to hit the ball, or after the Striker has made one unsuccessful attempt to hit the ball",unchanged
+1992,WIDE.P14,WIDE.C02,Law 25.1,call and signal “wide ball” as soon as it has passed the line of the Striker’s wicket,unchanged
+1992,WIDE.P16,WIDE.C02,Law 3.13 (Signals),Wide - by extending both arms horizontally,unchanged
+1992,WIDE.P17,WIDE.P14,Law 25.4,The Umpire shall revoke the call if the Striker hits a ball which has been called “wide”,unchanged
+1992,WIDE.P19,WIDE.C02,Law 25.5,The ball does not become dead on the call of “wide ball”,unchanged
+1992,WIDE.P20,WIDE.C03,Law 25.2 (Penalty),A penalty of one run for a wide shall be scored if no runs are made otherwise,unchanged
+1992,WIDE.P21,WIDE.P20,Law 25.8,"Should a Batsman be given out off a wide, the penalty for bowling it shall stand unless runs are otherwise made",unchanged
+1992,WIDE.P22,WIDE.C03,Law 25.6,All runs which are run or result from a wide ball which is not a no ball shall be scored wide balls,unchanged
+1992,WIDE.P25,WIDE,Law 25 Note (a) (and Law 22.3),A wide ball shall not be reckoned as one of the over,unchanged
+1992,WIDE.P26,WIDE,Law 25.7 (Out from a Wide),The Striker shall be out from a wide ball if he breaks Law 35. (Hit Wicket) or Law 39. (Stumped). Either Batsman may be Run Out and shall be out if he breaks Law 33. (Handled the Ball) or Law 37. (Obstructing the Field),unchanged
+2000,WIDE,,,,unchanged
+2000,WIDE.C01,WIDE,,,unchanged
+2000,WIDE.C02,WIDE,,,unchanged
+2000,WIDE.C03,WIDE,,,unchanged
+2000,WIDE.C06,WIDE,,,new
+2000,WIDE.P01,WIDE.C01,Law 25.1(a),"If the bowler bowls a ball, not being a No ball, the umpire shall adjudge it a Wide if, according to the definition in (b) below, in his opinion the ball passes wide of the striker where he is standing",modified
+2000,WIDE.P02,WIDE.P01,Law 25.1(a),would also have passed wide of him standing in a normal guard position,modified
+2000,WIDE.P04,WIDE.P01,Law 25.2(a)(ii),brings the ball sufficiently within his reach to be able to hit it with his bat by means of a normal cricket stroke,modified
+2000,WIDE.P05,WIDE.P01,Law 25.2(a)(i),"if the striker, by moving, either (i) causes the ball to pass wide of him",moved
+2000,WIDE.P06,WIDE.C01,Law 25.1(b),The ball will be considered as passing wide of the striker unless it is sufficiently within his reach for him to be able to hit it with his bat by means of a normal cricket stroke,new
+2000,WIDE.P07,WIDE.P01,Law 25.2(b),if the ball touches the striker's bat or person,new
+2000,WIDE.P14,WIDE.C02,Law 25.3(a),he shall call and signal Wide ball as soon as the ball passes the striker's wicket,moved
+2000,WIDE.P15,WIDE.P14,Law 25.3(a),"It shall, however, be considered to have been a Wide from the instant of delivery, even though it cannot be called Wide until it passes the striker's wicket",new
+2000,WIDE.P16,WIDE.C02,Law 3.14 (Signals),Wide - by extending both arms horizontally,unchanged
+2000,WIDE.P17,WIDE.P14,Law 25.3(b),The umpire shall revoke the call of Wide ball if there is then any contact between the ball and the striker's bat or person,modified
+2000,WIDE.P18,WIDE.P14,Law 25.3(c),The umpire shall revoke the call of Wide ball if a delivery is called a No ball,new
+2000,WIDE.P19,WIDE.C02,Law 25.4,The ball does not become dead on the call of Wide ball,moved
+2000,WIDE.P20,WIDE.C03,Law 25.5 (Penalty for a Wide),A penalty of one run shall be awarded instantly on the call of Wide ball ... and shall be in addition to any other runs scored,modified
+2000,WIDE.P21,WIDE.P20,Law 25.5,this penalty shall stand even if a batsman is dismissed,modified
+2000,WIDE.P22,WIDE.C03,Law 25.6,"All runs completed by the batsmen or a boundary allowance, together with the penalty for the Wide, shall be scored as Wide balls",modified
+2000,WIDE.P25,WIDE,Law 25.7 (and Law 22.4),A Wide shall not count as one of the over,moved
+2000,WIDE.P26,WIDE,Law 25.8 (Out from a Wide),"neither batsman shall be out under any of the Laws except 33 (Handled the ball), 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out) or 39 (Stumped)",moved
+2000,WIDE.P32,WIDE.C06,Law 25.6,all runs resulting from a Wide shall be debited against the bowler,new
+2008,WIDE,,,,unchanged
+2008,WIDE.C01,WIDE,,,unchanged
+2008,WIDE.C02,WIDE,,,unchanged
+2008,WIDE.C03,WIDE,,,unchanged
+2008,WIDE.C06,WIDE,,,unchanged
+2008,WIDE.P01,WIDE.C01,Law 25.1(a),"If the bowler bowls a ball, not being a No ball, the umpire shall adjudge it a Wide if, according to the definition in (b) below, in his opinion the ball passes wide of the striker where he is standing",unchanged
+2008,WIDE.P02,WIDE.P01,Law 25.1(a),would also have passed wide of him standing in a normal guard position,unchanged
+2008,WIDE.P04,WIDE.P01,Law 25.2(a)(ii),brings the ball sufficiently within his reach to be able to hit it with his bat by means of a normal cricket stroke,unchanged
+2008,WIDE.P05,WIDE.P01,Law 25.2(a)(i),"if the striker, by moving, either (i) causes the ball to pass wide of him",unchanged
+2008,WIDE.P06,WIDE.C01,Law 25.1(b),The ball will be considered as passing wide of the striker unless it is sufficiently within his reach for him to be able to hit it with his bat by means of a normal cricket stroke,unchanged
+2008,WIDE.P07,WIDE.P01,Law 25.2(b),if the ball touches the striker's bat or person,unchanged
+2008,WIDE.P14,WIDE.C02,Law 25.3(a),he shall call and signal Wide ball as soon as the ball passes the striker's wicket,unchanged
+2008,WIDE.P15,WIDE.P14,Law 25.3(a),"It shall, however, be considered to have been a Wide from the instant of delivery, even though it cannot be called Wide until it passes the striker's wicket",unchanged
+2008,WIDE.P16,WIDE.C02,Law 3.14 (Signals),Wide - by extending both arms horizontally,unchanged
+2008,WIDE.P17,WIDE.P14,Law 25.3(b),The umpire shall revoke the call of Wide ball if there is then any contact between the ball and the striker's bat or person,unchanged
+2008,WIDE.P18,WIDE.P14,Law 25.3(c),The umpire shall revoke the call of Wide ball if a delivery is called a No ball,unchanged
+2008,WIDE.P19,WIDE.C02,Law 25.4,The ball does not become dead on the call of Wide ball,unchanged
+2008,WIDE.P20,WIDE.C03,Law 25.5 (Penalty for a Wide),A penalty of one run shall be awarded instantly on the call of Wide ball ... and shall be in addition to any other runs scored,unchanged
+2008,WIDE.P21,WIDE.P20,Law 25.5,this penalty shall stand even if a batsman is dismissed,unchanged
+2008,WIDE.P22,WIDE.C03,Law 25.6,"All runs completed by the batsmen or a boundary allowance, together with the penalty for the Wide, shall be scored as Wide balls",unchanged
+2008,WIDE.P25,WIDE,Law 25.7 (and Law 22.4),A Wide shall not count as one of the over,unchanged
+2008,WIDE.P26,WIDE,Law 25.8 (Out from a Wide),"neither batsman shall be out under any of the Laws except 33 (Handled the ball), 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out) or 39 (Stumped)",unchanged
+2008,WIDE.P32,WIDE.C06,Law 25.6,all runs resulting from a Wide shall be debited against the bowler,unchanged
+2010,WIDE,,,,unchanged
+2010,WIDE.C01,WIDE,,,unchanged
+2010,WIDE.C02,WIDE,,,unchanged
+2010,WIDE.C03,WIDE,,,unchanged
+2010,WIDE.C06,WIDE,,,unchanged
+2010,WIDE.P01,WIDE.C01,Law 25.1(a),"If the bowler bowls a ball, not being a No ball, the umpire shall adjudge it a Wide if, according to the definition in (b) below, in his opinion the ball passes wide of the striker where he is and which also",modified
+2010,WIDE.P02,WIDE.P01,Law 25.1(a),which also would have passed wide of him standing in a normal guard position,modified
+2010,WIDE.P04,WIDE.P01,Law 25.2(a)(ii),brings the ball sufficiently within his reach to be able to hit it by means of a normal cricket stroke,modified
+2010,WIDE.P05,WIDE.P01,Law 25.2(a)(i),"if the striker, by moving, either (i) causes the ball to pass wide of him",unchanged
+2010,WIDE.P06,WIDE.C01,Law 25.1(b),The ball will be considered as passing wide of the striker unless it is sufficiently within his reach for him to be able to hit it with his bat by means of a normal cricket stroke,unchanged
+2010,WIDE.P07,WIDE.P01,Law 25.2(b),if the ball touches the striker's bat or person,unchanged
+2010,WIDE.P14,WIDE.C02,Law 25.3(a),he shall call and signal Wide ball as soon as the ball passes the striker's wicket,unchanged
+2010,WIDE.P15,WIDE.P14,Law 25.3(a),"It shall, however, be considered to have been a Wide from the instant of delivery, even though it cannot be called Wide until it passes the striker's wicket",unchanged
+2010,WIDE.P16,WIDE.C02,Law 3.14 (Signals),Wide - by extending both arms horizontally,unchanged
+2010,WIDE.P17,WIDE.P14,Law 25.3(b),The umpire shall revoke the call of Wide ball if there is then any contact between the ball and the striker's bat or person,unchanged
+2010,WIDE.P18,WIDE.P14,Law 25.3(c),The umpire shall revoke the call of Wide ball if a delivery is called a No ball,unchanged
+2010,WIDE.P19,WIDE.C02,Law 25.4,The ball does not become dead on the call of Wide ball,unchanged
+2010,WIDE.P20,WIDE.C03,Law 25.5 (Penalty for a Wide),A penalty of one run shall be awarded instantly on the call of Wide ball ... and shall be in addition to any other runs scored,unchanged
+2010,WIDE.P21,WIDE.P20,Law 25.5,this penalty shall stand even if a batsman is dismissed,unchanged
+2010,WIDE.P22,WIDE.C03,Law 25.6,"All runs completed by the batsmen or a boundary allowance, together with the penalty for the Wide, shall be scored as Wide balls",unchanged
+2010,WIDE.P25,WIDE,Law 25.7 (and Law 22.4),A Wide shall not count as one of the over,unchanged
+2010,WIDE.P26,WIDE,Law 25.8 (Out from a Wide),"neither batsman shall be out under any of the Laws except 33 (Handled the ball), 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out) or 39 (Stumped)",unchanged
+2010,WIDE.P32,WIDE.C06,Law 25.6,all runs resulting from a Wide shall be debited against the bowler,unchanged
+2017,WIDE,,,,unchanged
+2017,WIDE.C01,WIDE,,,unchanged
+2017,WIDE.C02,WIDE,,,unchanged
+2017,WIDE.C03,WIDE,,,unchanged
+2017,WIDE.C06,WIDE,,,unchanged
+2017,WIDE.P01,WIDE.C01,Law 22.1.1,"If the bowler bowls a ball, not being a No ball, the umpire shall adjudge it a Wide if, according to the definition in 22.1.2, the ball passes wide of where the striker is standing",modified
+2017,WIDE.P02,WIDE.P01,Law 22.1.1,which also would have passed wide of the striker standing in a normal guard position,moved
+2017,WIDE.P04,WIDE.P01,Law 22.4.1,or brings the ball sufficiently within reach to be able to hit it by means of a normal cricket stroke,moved
+2017,WIDE.P05,WIDE.P01,Law 22.4.1,"if the striker, by moving, either causes the ball to pass wide of him/her",moved
+2017,WIDE.P06,WIDE.C01,Law 22.1.2,The ball will be considered as passing wide of the striker unless it is sufficiently within reach for him/her to be able to hit it with the bat by means of a normal cricket stroke,moved
+2017,WIDE.P07,WIDE.P01,Law 22.4.2,"if the ball touches the striker’s bat or person, but only as the ball passes the striker",modified
+2017,WIDE.P14,WIDE.C02,Law 22.2,shall call and signal Wide ball as soon as the ball passes the striker’s wicket,moved
+2017,WIDE.P15,WIDE.P14,Law 22.2,be considered to have been a Wide from the instant that the bowler entered his/her delivery stride,modified
+2017,WIDE.P16,WIDE.C02,Law 2.13 (Signals),Wide - by extending both arms horizontally,moved
+2017,WIDE.P17,WIDE.P14,Law 22.3.1,The umpire shall revoke the call of Wide ball if there is then ... any contact between the ball and the striker’s bat or person before the ball comes into contact with any fielder,modified
+2017,WIDE.P18,WIDE.P14,Law 22.3.2,The umpire shall revoke the call of Wide ball if a delivery is called a No ball,moved
+2017,WIDE.P19,WIDE.C02,Law 22.5,The ball does not become dead on the call of Wide ball,moved
+2017,WIDE.P20,WIDE.C03,Law 22.6,A penalty of one run shall be awarded instantly on the call of Wide ball ... in addition to any other runs scored,moved
+2017,WIDE.P21,WIDE.P20,Law 22.6,this penalty shall stand even if a batsman is dismissed,moved
+2017,WIDE.P22,WIDE.C03,Law 22.7,"All runs completed by the batsmen or a boundary allowance, together with the penalty for the Wide, shall be scored as Wide balls",moved
+2017,WIDE.P25,WIDE,Law 22.8 (and Law 17.3),A Wide shall not count as one of the over,moved
+2017,WIDE.P26,WIDE,Law 22.9 (Out from a Wide),"neither batsman shall be out under any of the Laws except 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out) or 39 (Stumped)",modified
+2017,WIDE.P32,WIDE.C06,Law 22.7 (and Law 18.10.3),all runs resulting from a Wide shall be debited against the bowler,moved
+2019,WIDE,,,,unchanged
+2019,WIDE.C01,WIDE,,,unchanged
+2019,WIDE.C02,WIDE,,,unchanged
+2019,WIDE.C03,WIDE,,,unchanged
+2019,WIDE.C06,WIDE,,,unchanged
+2019,WIDE.P01,WIDE.C01,Law 22.1.1,"If the bowler bowls a ball, not being a No ball, the umpire shall adjudge it a Wide if, according to the definition in 22.1.2, the ball passes wide of where the striker is standing",unchanged
+2019,WIDE.P02,WIDE.P01,Law 22.1.1,which also would have passed wide of the striker standing in a normal guard position,unchanged
+2019,WIDE.P04,WIDE.P01,Law 22.4.1,or brings the ball sufficiently within reach to be able to hit it by means of a normal cricket stroke,unchanged
+2019,WIDE.P05,WIDE.P01,Law 22.4.1,"if the striker, by moving, either causes the ball to pass wide of him/her",unchanged
+2019,WIDE.P06,WIDE.C01,Law 22.1.2,The ball will be considered as passing wide of the striker unless it is sufficiently within reach for him/her to be able to hit it with the bat by means of a normal cricket stroke,unchanged
+2019,WIDE.P07,WIDE.P01,Law 22.4.2,"if the ball touches the striker’s bat or person, but only as the ball passes the striker",unchanged
+2019,WIDE.P14,WIDE.C02,Law 22.2,shall call and signal Wide ball as soon as the ball passes the striker’s wicket,unchanged
+2019,WIDE.P15,WIDE.P14,Law 22.2,be considered to have been a Wide from the instant that the bowler entered his/her delivery stride,unchanged
+2019,WIDE.P16,WIDE.C02,Law 2.13 (Signals),Wide - by extending both arms horizontally,unchanged
+2019,WIDE.P17,WIDE.P14,Law 22.3.1,The umpire shall revoke the call of Wide ball if there is any contact between the ball and the striker’s bat or person before the ball comes into contact with any fielder,unchanged
+2019,WIDE.P18,WIDE.P14,Law 22.3.2,The umpire shall revoke the call of Wide ball if a delivery is called a No ball,unchanged
+2019,WIDE.P19,WIDE.C02,Law 22.5,The ball does not become dead on the call of Wide ball,unchanged
+2019,WIDE.P20,WIDE.C03,Law 22.6,A penalty of one run shall be awarded instantly on the call of Wide ball ... in addition to any other runs scored,unchanged
+2019,WIDE.P21,WIDE.P20,Law 22.6,this penalty shall stand even if a batsman is dismissed,unchanged
+2019,WIDE.P22,WIDE.C03,Law 22.7,"All runs completed by the batsmen or a boundary allowance, together with the penalty for the Wide, shall be scored as Wide balls",unchanged
+2019,WIDE.P25,WIDE,Law 22.8 (and Law 17.3),A Wide shall not count as one of the over,unchanged
+2019,WIDE.P26,WIDE,Law 22.9 (Out from a Wide),"neither batsman shall be out under any of the Laws except 35 (Hit wicket), 37 (Obstructing the field), 38 (Run out) or 39 (Stumped)",unchanged
+2019,WIDE.P32,WIDE.C06,Law 22.7 (and Law 18.10.3),all runs resulting from a Wide shall be debited against the bowler,unchanged

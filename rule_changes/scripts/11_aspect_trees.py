@@ -32,9 +32,10 @@ plt.rcParams.update({"figure.facecolor": SURF, "axes.facecolor": SURF, "savefig.
                      "xtick.color": MUTED, "ytick.color": MUTED, "axes.edgecolor": AXIS, "font.size": 10, "axes.spines.top": False,
                      "axes.spines.right": False, "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.axisbelow": True,
                      "legend.frameon": False, "font.family": "DejaVu Sans"})
-ASPECTS = [("lbw", "L.B.W.", BLUE), ("noball", "No-ball", ORANGE), ("followon", "Follow-on", AQUA)]
+ASPECTS = [("lbw", "L.B.W.", BLUE), ("noball", "No-ball", ORANGE), ("followon", "Follow-on", AQUA), ("wide", "Wide ball", MAGENTA), ("declare", "Declaration", YELLOW)]
 # dataset editions that are unreliable printings (DATA_INTEGRITY_FINDINGS.md) or that the aspect builders flagged: excluded from the 'reliable' pooled statistics
-UNRELIABLE = {"lbw": {1806, 1809, 1830}, "noball": {1806, 1809, 1828, 1830, 1835, 1857}, "followon": {1857, 1884, 1890, 1900}}
+UNRELIABLE = {"lbw": {1806, 1809, 1830}, "noball": {1806, 1809, 1828, 1830, 1835, 1857}, "followon": {1857, 1884, 1890, 1900},
+              "wide": {1806, 1809, 1830, 1828, 1835, 1857}, "declare": {1890, 1900}}
 
 
 def load(a):
@@ -205,14 +206,14 @@ for a, label, color in ASPECTS:
 
 # comparison figures
 fig, axs = plt.subplots(1, 3, figsize=(16, 4.6))
-w = 0.26
+w = 0.8 / len(ASPECTS)
 maxk = max(max(pooled(d[4], skip=UNRELIABLE[a_])) for a_, d in data.items())
 ks = np.arange(1, maxk + 1)
 for j, (key, ttl) in enumerate((("bf", "All nodes"), ("bfc", "single-child concepts removed"))):
     for i, (a_, (label, color, nodes, tree, met)) in enumerate(data.items()):
         pl = pooled(met, key=key, skip=UNRELIABLE[a_])
         tot = sum(pl.values())
-        axs[j].bar(ks + (i - 1) * w, [pl.get(k, 0) / tot for k in ks], w, color=color, edgecolor=SURF, label=f"{label} (n={tot})")
+        axs[j].bar(ks + (i - (len(ASPECTS) - 1) / 2) * w, [pl.get(k, 0) / tot for k in ks], w, color=color, edgecolor=SURF, label=f"{label} (n={tot})")
     axs[j].set_yscale("log")
     axs[j].set_xticks(ks)
     axs[j].set_xlabel("Children of an internal node")
@@ -226,7 +227,7 @@ axs[2].set_xlabel("Edition year")
 axs[2].set_ylabel("Mean children per internal node")
 axs[2].legend(fontsize=8.5)
 axs[2].set_title("Mean branching over time", loc="left", fontsize=10.5, fontweight="bold")
-fig.suptitle("Branching factor of the three aspect trees: reliable editions only, with and without single-child concepts", x=0.01, ha="left", fontsize=13, fontweight="bold")
+fig.suptitle("Branching factor of the five aspect trees: reliable editions only, with and without single-child concepts", x=0.01, ha="left", fontsize=13, fontweight="bold")
 fig.tight_layout(rect=(0, 0, 1, 0.93))
 fig.savefig(FIG / "aspects_branching_compare.png", dpi=150, bbox_inches="tight")
 plt.close(fig)
@@ -247,4 +248,33 @@ fig.suptitle("Growth and scatter of each aspect: how many rules, how deep, and i
 fig.tight_layout(rect=(0, 0, 1, 0.92))
 fig.savefig(FIG / "aspects_growth_dispersion.png", dpi=150, bbox_inches="tight")
 plt.close(fig)
+# branching evolution: for every aspect, the number of internal nodes with each branching factor in every edition (hatched = unreliable printing)
+allys = sorted({y for d in data.values() for y in d[4]})
+fig, axs = plt.subplots(len(data), 1, figsize=(13, 3.3 * len(data)))
+kpal = {1: "#c9d9ee", 2: "#8db4e2", 3: "#2a78d6", 4: "#eda100", 5: "#eb6834", 6: "#e87ba4", 7: "#008300", 8: "#52514e", 9: "#0b0b0b", 10: "#0b0b0b"}
+for ax, (a_, (label, color, nodes, tree, met)) in zip(axs, data.items()):
+    ys = list(met)
+    xs = np.array([allys.index(y) for y in ys])
+    bottom = np.zeros(len(ys))
+    for k in range(1, max(max(m["bf"]) for m in met.values()) + 1):
+        h = np.array([met[y]["bf"].get(k, 0) for y in ys], float)
+        if h.sum() == 0:
+            continue
+        bars = ax.bar(xs, h, 0.8, bottom=bottom, color=kpal.get(k, "#0b0b0b"), edgecolor=SURF, linewidth=0.4, label=f"{k} child" + ("ren" if k > 1 else ""))
+        for b, y in zip(bars, ys):
+            if y in UNRELIABLE[a_]:
+                b.set_hatch("///")
+        bottom += h
+    ax.set_xticks(range(len(allys)))
+    ax.set_xticklabels([str(y) for y in allys], rotation=90, fontsize=7)
+    ax.set_xlim(-0.7, len(allys) - 0.3)
+    ax.set_ylabel("Internal nodes")
+    ax.set_title(label, loc="left", fontsize=11, fontweight="bold")
+    ax.legend(ncol=10, fontsize=7.5, loc="lower left", bbox_to_anchor=(0.12, 1.0), frameon=False, handlelength=1)
+    ax.grid(axis="x", visible=False)
+fig.suptitle("Branching evolution: internal nodes by number of children, in every edition (hatched = unreliable printing)", x=0.01, ha="left", fontsize=13, fontweight="bold")
+fig.tight_layout(rect=(0, 0, 1, 0.97), h_pad=2.2)
+fig.savefig(FIG / "aspects_branching_evolution.png", dpi=130, bbox_inches="tight")
+plt.close(fig)
+
 print("done")

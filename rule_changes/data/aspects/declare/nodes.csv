@@ -1,0 +1,37 @@
+node_id,label,kind,first_edition,last_edition,description
+DECLARE,Declaration and forfeiture,root,1890,,"The batting side's right to close its innings before it is all out (declaration) and, from 1968, to give up an innings without batting (forfeiture), with the rules on when, by whom and with what consequences."
+DECLARE.C01,Time of declaration,concept,1890,,"When in a match a declaration may be made: by day of the match and match length until 1957, then at any time (from 2000 only when the ball is dead)."
+DECLARE.C02,Who declares and notification,concept,1890,,"Who holds the right to declare (the in-side, later the batting captain) and how a declaration or forfeiture is communicated."
+DECLARE.C03,Start delayed or days lost,concept,1914,1952,Rules that apply the declaration provisions of a shorter match when the first day (or days) produce no play or the start is delayed by weather.
+DECLARE.C04,Status of a declared innings,concept,1902,,"What a declared innings counts as: a completed innings, with a second innings still to come, and the form in which a result is stated."
+DECLARE.C05,Forfeiture of an innings,concept,1968,,"A captain giving up a whole innings without batting: which innings, by when, how notified and what it counts as."
+DECLARE.C06,Late declarations: rolling and interval time,concept,1902,,Consequences of declaring (or forfeiting) during or just before an interval or interruption: the opponents' rolling and the 10 minutes between innings.
+DECLARE.P01,Declaration on the last day of a match,provision,1890,1900,1889 rule: in a match of more than one day the in-side may declare only on the last day.
+DECLARE.P02,Three-day (3+ day) match: from the second day,provision,1902,1952,"In a three-day match a declaration is allowed from the luncheon interval on the second day (1900), at any time on the second day (1910), in matches of three days or more (1927), 'on the second and succeeding days' (1947)."
+DECLARE.P03,Two-day match: when declaration allowed,provision,1902,1952,"In a two-day match a declaration is allowed on the second day (1900), then at any time subject to the first-day cut-off (1906)."
+DECLARE.P04,Two-day match first-day cut-off (1h40),provision,1906,1952,In a two-day match a first-day declaration may not be made later than 1 hour 40 minutes before the agreed time for drawing stumps.
+DECLARE.P05,One-day match: declaration at any time,provision,1890,1952,In a one-day match the in-side may declare at any time.
+DECLARE.P06,Declaration at any time (any match),provision,1962,,From 1957 a captain may declare at any time during a match irrespective of its duration; from 2010 'at any time during the innings'.
+DECLARE.P07,Only when the ball is dead,provision,2000,,A declaration may be made only when the ball is dead (from the 2000 Code).
+DECLARE.P08,Holder of the right to declare,provision,1890,,"Who may declare: 'the in-side' (1889-1939), 'the Captain of the batting side' (1947 on)."
+DECLARE.P09,Notify opposing captain and umpires,provision,2000,,A captain must notify the opposing captain and the umpires of a decision to declare or forfeit (from 2000).
+DECLARE.P10,Notified decision cannot be changed,provision,2017,,Once a declaration or forfeiture is notified it cannot be withdrawn (from 2017).
+DECLARE.P11,"Three-day match, first day lost",provision,1914,1939,If there is no play on the first day of a three-day match the declaration Law applies as for a two-day match.
+DECLARE.P12,"Three-day match, two days lost",provision,1914,1939,If there is no play on the first two days of a three-day match the declaration Law applies as for a one-day match.
+DECLARE.P13,"Two-day match, first day lost",provision,1923,1939,If there is no play on the first day of a two-day match the declaration Law applies as for a one-day match (printed with 'Law 54' from 1923).
+DECLARE.P14,Declaration by days remaining after delayed start,provision,1947,1952,1947 general rule: when the start is delayed by weather the declaration Law applies according to the number of days' play remaining.
+DECLARE.P15,First-innings declaration keeps second innings,provision,1902,1939,A declaration of a first innings does not preclude a second innings.
+DECLARE.P16,Declared innings counts as completed,provision,1902,,An innings declared closed is regarded as a completed innings (1902-1939 Note; 2000 on in the completed-innings definition; 2019 also in the declaration Law).
+DECLARE.P17,"Win stated in runs, not wickets",provision,1902,1939,For stating the result a victory after a declared innings is in runs and not by wickets (1902-1939 Note).
+DECLARE.P18,Right to forfeit an innings,provision,1968,,"A captain may forfeit his second innings (1968 Note; 1980 Law), either of his side's innings (2000 on)."
+DECLARE.P19,Forfeit before the innings starts,provision,2010,,A forfeiture must be made before the commencement of that innings (from 2010).
+DECLARE.P20,Forfeited innings counts as completed,provision,2000,,A forfeited innings is considered a completed innings (from 2000).
+DECLARE.P21,Forfeit notified in time for rolling,provision,1968,1992,A forfeiture of the second innings must be notified to the opposing captain and umpires in time to allow seven minutes' rolling (1968-1992).
+DECLARE.P22,Ten-minute interval after forfeiture,provision,1968,1992,When the second innings is forfeited the (normal) interval between innings is 10 minutes (1968-1992).
+DECLARE.P23,Declaration in the luncheon interval,provision,1902,1968,"A declaration during the luncheon interval must be made within 15 minutes of its start, otherwise extra rolling time is allowed (1902-1968)."
+DECLARE.P24,Morning declaration before play,provision,1902,1968,"A declaration before play in the morning must be made in time for the other side to choose its roller (exercise its rolling option), otherwise extra rolling time is allowed (1902-1968)."
+DECLARE.P25,Late declaration: rolling time out of play,provision,1980,2010,"General rule (1980): if a late declaration (2000: or forfeiture or follow-on) prevents the other captain's rolling, the rolling time comes out of playing time; 2010: the rolling is still allowed."
+DECLARE.P26,Declaration during an interruption,provision,2000,,A declaration during an interruption of more than 10 minutes: the 10 minutes between innings are included in the interruption (from 2000).
+DECLARE.P27,Under 10 minutes of interruption left,provision,2017,,"If less than 10 minutes of the interruption remain when the captain declares or forfeits, the next innings starts 10 minutes after the declaration or forfeiture (from 2017)."
+DECLARE.P28,Declaration during an interval,provision,2000,,A declaration during an interval other than drinks: the interval keeps its agreed length and includes the 10 minutes between innings (from 2000).
+DECLARE.P29,Under 10 minutes of interval left,provision,2017,,"If less than 10 minutes of the interval remain when the captain declares or forfeits, the interval is extended and the next innings starts 10 minutes after (from 2017)."

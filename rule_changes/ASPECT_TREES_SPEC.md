@@ -73,6 +73,14 @@ Output folder: `rule_changes/data/aspects/<aspect>/` with four CSV files. Valida
   batsman's options). The **wide ball** is a separate aspect: record it only as a link.
 - **Follow-on (`FOLLOWON`)**: the rule on making the side batting second follow its innings: the required lead by match length, optional vs compulsory, one-day match
   provisions, special cases (no play on the first day; weather), notes. **Declaration and forfeiture** are separate aspects: record only links.
+- **Wide ball (`WIDE`)**: the wide-ball rule: what makes a delivery a wide (out of reach of the batsman / above head / down leg, 'standing in the normal guard position',
+  wide-line markings, umpire's judgement, differences by match type), the call and signal, the penalty (runs, how scored, whether they count to the bowler), what
+  the batsman and fielders may do (stumping, run out, hit wicket, runs off a wide, ball not counting in the over), notes, instructions and one-day provisions.
+  The **no-ball** is a separate (done) aspect: record only links, e.g. delivery both wide and no-ball.
+- **Declaration and forfeiture (`DECLARE`)**: the closure of an innings by the batting side's captain before ten wickets fall or time is up: the right to declare,
+  when it may be done (any time / restricted by match length or day), who decides, how communicated, effect on the over/ball in progress, **forfeiture of an
+  innings** (a whole innings given up), the 'closure' wording, and one-day/limited-overs provisions about declaring. **Follow-on** is a separate (done) aspect: record
+  only links.
 
 ## Quality expectations
 Cover **every** edition in the dataset (44 editions, 1752-2019; editions.csv) where the aspect exists, including provisions printed in Notes, Instructions to Umpires

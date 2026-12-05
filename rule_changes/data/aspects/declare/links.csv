@@ -1,0 +1,75 @@
+edition,node_id,relation,target,quote
+1902,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1906,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1908,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1910,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1911,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1913,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1914,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1918,DECLARE.C06,cross_reference,Notes on Law 54 -> Instructions to Umpires ('Declaring'),(See also Instructions to Umpires as to “declaring.”
+1920,DECLARE.C06,cross_reference,Notes on Law 54 -> umpires' section ('declaring'),(See also under Umpires as to “declaring.”)
+1923,DECLARE.C06,cross_reference,Notes on Law 54 -> umpires' section ('declaring'),(See also under Umpires as to “declaring.”)
+1902,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1906,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1908,DECLARE.P23,cross_reference,Law 54 (Declarations),(Sec Law 54.)
+1910,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1911,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1913,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1914,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1918,DECLARE.P23,cross_reference,Law 54 (Declarations),(See Law 54.)
+1914,DECLARE.C03,interacts,Follow-on: FOLLOWON.P12-P14 (same Law 55 sentences apply Law 53 and Law 54 together),
+1918,DECLARE.C03,interacts,Follow-on: FOLLOWON.P12-P14 (same Law 55 sentences apply Law 53 and Law 54 together),
+1920,DECLARE.C03,interacts,Follow-on: FOLLOWON.P12-P14 (same Law 55 sentences apply Law 53 and Law 54 together),
+1923,DECLARE.C03,interacts,Follow-on: FOLLOWON.P12-P14 (same Law 55 sentences apply Law 53 and Law 54 together),
+1932,DECLARE.C03,interacts,Follow-on: FOLLOWON.P12-P14 (same Law 55 sentences apply Law 53 and Law 54 together),
+1939,DECLARE.C03,interacts,Follow-on: FOLLOWON.P12-P14 (same Law 55 sentences apply Law 53 and Law 54 together),
+1947,DECLARE.P14,interacts,Follow-on: FOLLOWON.P15 (Law 16 applies Laws 14 and 15 together),Laws 14 and 15 shall apply
+1952,DECLARE.P14,interacts,Follow-on: FOLLOWON.P15 (Law 16 applies Laws 14 and 15 together),Laws 14 and 15 shall apply
+1939,DECLARE.P05,cross_reference,One-day Matches Law 2 Note (c),"For ""Declaration"" in one-day matches, see Law of Cricket No. 54."
+1947,DECLARE.P17,interacts,"Law 22 Note 3 (The Result: win by runs, or by wickets for the side batting last)",The result of a finished match is stated as a win by runs
+1952,DECLARE.P17,interacts,"Law 22 Note 3 (The Result: win by runs, or by wickets for the side batting last)",The result of a finished match is stated as a win by runs
+1947,DECLARE.P24,depends_on,Law 10 (rolling at the election of the Captain of the batting side),if the Captain of the batting side so elect
+1952,DECLARE.P24,depends_on,Law 10 (rolling at the election of the Captain of the batting side),if the Captain of the batting side so elect
+1962,DECLARE.P24,depends_on,Law 10 (rolling at the election of the Captain of the batting side),if the Captain of the batting side so elect
+1968,DECLARE.P24,depends_on,Law 10 (rolling at the election of the Captain of the batting side),if the Captain of the batting side so elect
+1980,DECLARE.P21,cross_reference,"Law 10 (Rolling, Sweeping, Mowing, Watering the Pitch and Re-Marking of Creases)",See Law 10.
+1992,DECLARE.P21,cross_reference,"Law 10 (Rolling, Sweeping, Mowing, Watering the Pitch and Re-Marking of Creases)",See Law 10.
+1980,DECLARE.P25,interacts,Law 14.2 forfeiture (7 minutes' rolling),
+1992,DECLARE.P25,interacts,Law 14.2 forfeiture (7 minutes' rolling),
+2000,DECLARE.P09,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2008,DECLARE.P09,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2010,DECLARE.P09,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2000,DECLARE.P26,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2008,DECLARE.P26,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2010,DECLARE.P26,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2000,DECLARE.P28,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2008,DECLARE.P28,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2010,DECLARE.P28,cross_reference,Law 10.1(e) (Insufficient time to complete rolling): DECLARE.P25,Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2000,DECLARE.P25,interacts,Follow-on: FOLLOWON.P11 (same Law 10.1(e) applies when the follow-on is enforced),or enforces the follow-on
+2008,DECLARE.P25,interacts,Follow-on: FOLLOWON.P11 (same Law 10.1(e) applies when the follow-on is enforced),or enforces the follow-on
+2010,DECLARE.P25,interacts,Follow-on: FOLLOWON.P11 (same Law 10.1(e) applies when the follow-on is enforced),or enforces the follow-on
+2000,DECLARE.P18,exception_to,Law 12.2 (Alternate innings),except in the cases provided for in Law 13 (The follow-on) or Law 14.2 (Forfeiture of an innings).
+2008,DECLARE.P18,exception_to,Law 12.2 (Alternate innings),except in the cases provided for in Law 13 (The follow-on) or Law 14.2 (Forfeiture of an innings).
+2010,DECLARE.P18,exception_to,Law 12.2 (Alternate innings),except in the cases provided for in Law 13 (The follow-on) or in Law 14.2 (Forfeiture of an innings).
+2017,DECLARE.P18,exception_to,Law 13.2 (Alternate innings),except in the cases provided for in Law 14 (The follow-on) or in Law 15.2 (Forfeiture of an innings).
+2019,DECLARE.P18,exception_to,Law 13.2 (Alternate innings),except in the cases provided for in Law 14 (The follow-on) or in Law 15.2 (Forfeiture of an innings).
+2000,DECLARE.P18,interacts,Law 2 (Substitutes and runners): fielding restriction carried into a second consecutive fielding innings,"If, in the case of a follow-on or forfeiture, a side fields for two consecutive innings"
+2008,DECLARE.P18,interacts,Law 2 (Substitutes and runners): fielding restriction carried into a second consecutive fielding innings,"If, in the case of a follow-on or forfeiture, a side fields for two consecutive innings"
+2010,DECLARE.P18,interacts,Law 2 (Substitutes and runners): fielding restriction carried into a second consecutive fielding innings,"If, in the case of a follow-on or forfeiture, a side fields for two consecutive innings"
+2000,DECLARE.P20,cross_reference,Law 3.12 (Umpires changing ends),See Law 14.2 (Forfeiture of an innings).
+2008,DECLARE.P20,cross_reference,Law 3.12 (Umpires changing ends),See Law 14.2 (Forfeiture of an innings).
+2000,DECLARE.P20,cross_reference,Law 21.1 (A win - two innings match): restatement,A forfeited inninas is to count as a completed innings. See Law 14 (Declaration and forfeiture)
+2008,DECLARE.P20,cross_reference,Law 21.1 (A win - two innings match): restatement,A forfeited innings is to count as a completed innings.
+2000,DECLARE.P20,depends_on,Law 12.3(d) (Completed innings: the captain forfeits the innings),or (d) the captain forfeits the innings
+2008,DECLARE.P20,depends_on,Law 12.3(d) (Completed innings: the captain forfeits the innings),or (d) the captain forfeits the innings
+2010,DECLARE.P20,depends_on,Law 12.3(d) (Completed innings: the captain forfeits the innings),or (d) the captain forfeits the innings
+2017,DECLARE.P20,depends_on,Law 13.3.4 (Completed innings),the captain forfeits the innings.
+2019,DECLARE.P20,depends_on,Law 13.3.4 (Completed innings),the captain forfeits the innings.
+2010,DECLARE.P16,cross_reference,Law 21.1 (A win - two innings match),See Law 12.3 (Completed innings).
+2017,DECLARE.P16,cross_reference,Law 16.1 (A win - two-innings match),See Law 13.3 (Completed innings).
+2019,DECLARE.P16,cross_reference,Law 16.1 (A win - two-innings match),See Law 13.3 (Completed innings).
+2000,DECLARE.P07,depends_on,Law 23 (Dead ball),when the ball is dead
+2008,DECLARE.P07,depends_on,Law 23 (Dead ball),when the ball is dead
+2010,DECLARE.P07,depends_on,Law 23 (Dead ball),when the ball is dead
+2017,DECLARE.P07,depends_on,Law 20 (Dead ball) from 2017,when the ball is dead
+2019,DECLARE.P07,depends_on,Law 20 (Dead ball) from 2017,when the ball is dead

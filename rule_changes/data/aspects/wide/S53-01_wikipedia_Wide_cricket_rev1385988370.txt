@@ -1,0 +1,65 @@
+{{Short description|Type of illegal delivery to a batter}}
+{{Other uses|Wide (disambiguation)}}
+[[File:Umpire signalling a wide.jpg|thumb|An [[umpire (cricket)|umpire]] signals a wide in a junior cricket match.]]
+In [[cricket]], a '''wide''' is a type of [[Illegal delivery (cricket)|illegal delivery]] to a [[Batting (cricket)|batter]] (the other type being a [[no-ball]]) that is judged by the [[umpire (cricket)|umpire]] to be too wide or too high to be hit by the batsman by means of a normal cricket shot. It is also a type of [[Extra (cricket)|extra]], being the [[Run (cricket)|run]] awarded to the batting team as a consequence of such an illegal delivery.
+
+==Definition==
+
+Wide balls are covered by Law 22 of the [[Laws of Cricket]].<ref>{{cite web |url=https://www.lords.org/mcc/laws-of-cricket/laws/law-22-wide-ball/ |title=Law 22 – Wide ball |publisher=MCC |access-date=29 September 2017}}</ref>
+
+A delivery is a wide if it is not sufficiently within reach for the batter to be able to hit it with the bat by means of a normal cricket stroke from where the batter is standing, and also would not have been sufficiently within reach for the batter to be able to hit it with the bat by means of a normal cricket stroke if the batter were standing in a normal [[Batting (cricket)#Stance|guard position]]. Therefore a delivery is not a wide if the ball hits the bat or batsman, or if the batsman, by moving, causes the ball to be out of reach.{{cn|date=July 2023}}
+
+If a ball qualifies as a [[no-ball]] as well as a wide, the umpire will call it a no-ball, and not a wide.<ref>{{cite web |url=https://www.lords.org/mcc/laws/no-ball |title=Law 21.13 No ball to over-ride Wide |publisher=MCC |access-date=14 June 2019 |archive-date=8 June 2019 |archive-url=https://web.archive.org/web/20190608183225/https://www.lords.org/mcc/laws/no-ball |url-status=dead }}</ref>
+
+==Effects==
+
+===Runs===
+
+When a wide is bowled, one [[extra (cricket)|extra]] run is added to the team's total, but not added to a batter's total.
+
+If the [[wicket-keeper]] fumbles or misses the ball, the batters may attempt additional runs. Any runs scored thus are recorded as wides, not [[bye (cricket)|bye]]s. If the wicket-keeper misses the ball and it travels all the way to the [[Boundary (cricket)|boundary]], the batting team is awarded five wides. If a wide ball crosses the boundary without touching the ground, only five wides (not seven) are scored - according to Law 19.7, a boundary [[six (cricket)|six]] can only be scored if the ball has touched the bat.
+
+===Additional delivery===
+
+A wide does not count as one of the six [[Delivery (cricket)|deliveries]] in an [[over (cricket)|over]], nor as a ball faced by the batters, and so an additional delivery must be bowled.
+
+===Bowlers' statistics===
+
+Wide balls are considered to be the fault of the bowler, and all wide runs conceded are recorded against the bowler in the bowler's [[bowling analysis]]. However, this has only been the case since the early 1980s - the first [[Test cricket|Test]] to record wides (and no-balls) against the bowler's analyses was [[Indian cricket team|India]] vs [[Pakistani cricket team|Pakistan]] in September 1983.
+
+==Umpire signal==
+[[File:Epping Foresters CC v Abridge CC at Epping, Essex, England 017.jpg|thumb|An umpire signals a wide]]
+{{see also|Umpire (cricket)#Wide}}
+An umpire straightens both arms to form a horizontal straight line to signal a wide.
+
+==Scoring notation==
+
+[[File:Wides E.jpg|thumb|Cricket Scorers' wides notation]]
+
+The conventional scoring notation for a wide is an equal cross (likened to the umpire standing with arms outstretched signalling a wide).
+
+If the batters run byes on a wide ball or the ball runs to the boundary for 4, a dot is added in each corner for each bye that is run, typically top left, then top right, then bottom left and finally all 4 corners.
+
+If the batter hits the stumps with the bat, or the wicket-keeper stumps the batter, the batter would be out and a ‘W’ is added to the WIDE ‘cross’ symbol.
+
+If a batter is run out while taking byes on a wide delivery then the number of completed runs are shown as dots and an 'R' is added in the corner for the incomplete run.
+
+==Interpretation with batter switching sides==
+If the batsman does a [[switch hit]], then the ball may be bowled to either side of them within the standard distance without being called a wide.<ref>{{cite web| url = https://www.sportskeeda.com/cricket/some-weird-uncommon-cricket-rules/6| title = Page 6 - Some weird and uncommon cricket rules}} </ref>
+
+== See also ==
+
+* [[No-ball|No ball]]
+* [[Free hit]]
+* [[Overthrow (cricket)|Overthrow]]
+* [[Ball (baseball statistics)|Ball]]: the analogous concept in baseball
+
+==References==
+{{Reflist}}
+
+{{Cricket statistics}}
+
+[[Category:Cricket laws and regulations]]
+[[Category:Cricket terminology]]
+[[Category:Bowling (cricket)]]
+[[Category:Scoring (cricket)]]

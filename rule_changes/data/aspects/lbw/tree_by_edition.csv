@@ -1,0 +1,569 @@
+edition,node_id,parent_id,printed_location,quote,status
+1774,LBW,,,,new
+1774,LBW.C01,LBW,,,new
+1774,LBW.P01,LBW,Law 8 (The Striker is out) [dataset 1774 = probably Blake's c.1786 Maidstone printing],Or if the striker puts his leg be- fore the wicket,new
+1774,LBW.P23,LBW,Law 8 (The Striker is out) [dataset 1774 = probably Blake's c.1786 Maidstone printing],with a design to stop the ball,new
+1774,LBW.P02,LBW.C01,Law 8 (The Striker is out) [dataset 1774 = probably Blake's c.1786 Maidstone printing],puts his leg be- fore the wicket,new
+1774,LBW.P16,LBW,Law 8 (The Striker is out) [dataset 1774 = probably Blake's c.1786 Maidstone printing],and actually pre- vents the ball from hitting his wicket by it,new
+1785,LBW,,,,unchanged
+1785,LBW.C01,LBW,,,unchanged
+1785,LBW.P01,LBW,pseudo-Law 10 'Party' (strikers' block) [dataset 1785 printing],Or if the Striker puts his Legs before the Wicket,unchanged
+1785,LBW.P23,LBW,pseudo-Law 10 'Party' (strikers' block) [dataset 1785 printing],with a Design to stop the Ball,unchanged
+1785,LBW.P02,LBW.C01,pseudo-Law 10 'Party' (strikers' block) [dataset 1785 printing],puts his Legs before the Wicket,unchanged
+1785,LBW.P16,LBW,pseudo-Law 10 'Party' (strikers' block) [dataset 1785 printing],and actually prevents the Ball from hitting the Wicket by it,unchanged
+1786,LBW,,,,unchanged
+1786,LBW.C01,LBW,,,unchanged
+1786,LBW.P01,LBW,"Law 8 (Striker) [Turpin 1786 booklet, in effect the true 1774 code]",Or if the Striker puts his Leg before the Wicket,unchanged
+1786,LBW.P23,LBW,"Law 8 (Striker) [Turpin 1786 booklet, in effect the true 1774 code]",with a Design to stop the Ball,unchanged
+1786,LBW.P02,LBW.C01,"Law 8 (Striker) [Turpin 1786 booklet, in effect the true 1774 code]",puts his Leg before the Wicket,unchanged
+1786,LBW.P16,LBW,"Law 8 (Striker) [Turpin 1786 booklet, in effect the true 1774 code]",and actually prevents the Ball from hitting his Wicket by it,unchanged
+1788,LBW,,,,unchanged
+1788,LBW.C01,LBW,,,unchanged
+1788,LBW.C02,LBW,,,new
+1788,LBW.C06,LBW,,,new
+1788,LBW.P01,LBW,The Striker is out (pseudo-Law 10 'Wickets') [1788 MCC code],If with his foot or leg he stops the Ball,unchanged
+1788,LBW.P02,LBW.C01,The Striker is out (pseudo-Law 10 'Wickets') [1788 MCC code],with his foot or leg he stops the Ball,modified
+1788,LBW.P07,LBW.C02,The Striker is out (pseudo-Law 10 'Wickets') [1788 MCC code],shall have pitched in straight line to the Wicket,new
+1788,LBW.P16,LBW,The Striker is out (pseudo-Law 10 'Wickets') [1788 MCC code],and would have hit it,modified
+1788,LBW.P21,LBW.C06,The Striker is out (pseudo-Law 10 'Wickets') [1788 MCC code],in the opinion of the Umpire at the Bowler’s Wicket,new
+1803,LBW,,,,unchanged
+1803,LBW.C01,LBW,,,unchanged
+1803,LBW.C02,LBW,,,unchanged
+1803,LBW.C06,LBW,,,unchanged
+1803,LBW.P01,LBW,Law 10 (The Striker is out),If with his foot or leg he stops the ball,unchanged
+1803,LBW.P02,LBW.C01,Law 10 (The Striker is out),with his foot or leg he stops the ball,unchanged
+1803,LBW.P07,LBW.C02,Law 10 (The Striker is out),shall have pitched in a straight line to the wicket,unchanged
+1803,LBW.P16,LBW,Law 10 (The Striker is out),and would have hit it,unchanged
+1803,LBW.P21,LBW.C06,Law 10 (The Striker is out),in the opinion of the umpire at the bowler’s wicket,unchanged
+1806,LBW,,,,unchanged
+1806,LBW.C01,LBW,,,unchanged
+1806,LBW.C02,LBW,,,unchanged
+1806,LBW.C06,LBW,,,unchanged
+1806,LBW.P01,LBW,"Law 9 (The Striker is out) [Bailey printing, c.1809-11 in content]",If with his foot or leg he stops the Ball,unchanged
+1806,LBW.P02,LBW.C01,"Law 9 (The Striker is out) [Bailey printing, c.1809-11 in content]",with his foot or leg he stops the Ball,unchanged
+1806,LBW.P07,LBW.C02,"Law 9 (The Striker is out) [Bailey printing, c.1809-11 in content]",shall have pitched in a straight line to the Wicket,unchanged
+1806,LBW.P16,LBW,"Law 9 (The Striker is out) [Bailey printing, c.1809-11 in content]",and would have hit it,unchanged
+1806,LBW.P21,LBW.C06,"Law 9 (The Striker is out) [Bailey printing, c.1809-11 in content]",in the opinion of the Umpire at the Bowler’s Wicket,unchanged
+1809,LBW,,,,unchanged
+1809,LBW.C01,LBW,,,unchanged
+1809,LBW.C02,LBW,,,unchanged
+1809,LBW.C06,LBW,,,unchanged
+1809,LBW.P01,LBW,"Law 10 (The Striker is out) [Baxter's Lewes booklet, unreliable per Rait Kerr]",If with his foot or leg he stops the ball,unchanged
+1809,LBW.P02,LBW.C01,"Law 10 (The Striker is out) [Baxter's Lewes booklet, unreliable per Rait Kerr]",with his foot or leg he stops the ball,unchanged
+1809,LBW.P07,LBW.C02,"Law 10 (The Striker is out) [Baxter's Lewes booklet, unreliable per Rait Kerr]",shall have pitched in a straight line to the wicket,unchanged
+1809,LBW.P16,LBW,"Law 10 (The Striker is out) [Baxter's Lewes booklet, unreliable per Rait Kerr]",and would have hit it,unchanged
+1809,LBW.P21,LBW.C06,"Law 10 (The Striker is out) [Baxter's Lewes booklet, unreliable per Rait Kerr]",in the opinion of the umpire at the bowler’s wicket,unchanged
+1816,LBW,,,,unchanged
+1816,LBW.C01,LBW,,,unchanged
+1816,LBW.C02,LBW,,,unchanged
+1816,LBW.C06,LBW,,,unchanged
+1816,LBW.P01,LBW,Law 9 (The Striker is out),if with his foot or leg he stops the ball,unchanged
+1816,LBW.P02,LBW.C01,Law 9 (The Striker is out),with his foot or leg he stops the ball,unchanged
+1816,LBW.P07,LBW.C02,Law 9 (The Striker is out),has pitched in a straight line to the wicket,unchanged
+1816,LBW.P16,LBW,Law 9 (The Striker is out),and would have hit it,unchanged
+1816,LBW.P21,LBW.C06,Law 9 (The Striker is out),in the opinion of the Umpire at the Bowler’s wicket,unchanged
+1820,LBW,,,,unchanged
+1820,LBW.C01,LBW,,,unchanged
+1820,LBW.C02,LBW,,,unchanged
+1820,LBW.C06,LBW,,,unchanged
+1820,LBW.P01,LBW,The Striker is out (pseudo-Law 6) [processed text: AI clean-up 'shall pitch' for 'shall have pitched'],If with his foot or leg he stops the Ball,unchanged
+1820,LBW.P02,LBW.C01,The Striker is out (pseudo-Law 6) [processed text: AI clean-up 'shall pitch' for 'shall have pitched'],with his foot or leg he stops the Ball,unchanged
+1820,LBW.P07,LBW.C02,The Striker is out (pseudo-Law 6) [processed text: AI clean-up 'shall pitch' for 'shall have pitched'],shall pitch in a straight line to the Wicket,unchanged
+1820,LBW.P16,LBW,The Striker is out (pseudo-Law 6) [processed text: AI clean-up 'shall pitch' for 'shall have pitched'],and would have hit it,unchanged
+1820,LBW.P21,LBW.C06,The Striker is out (pseudo-Law 6) [processed text: AI clean-up 'shall pitch' for 'shall have pitched'],in the opinion of the Umpire at the Bowler’s Wicket,unchanged
+1823,LBW,,,,unchanged
+1823,LBW.C01,LBW,,,unchanged
+1823,LBW.C02,LBW,,,unchanged
+1823,LBW.C06,LBW,,,unchanged
+1823,LBW.P01,LBW,Law 10 (block 'Wicket') [1823 broadsheet; serial numbers lost in clean-up],"Or, if with any Part of his Person he stop the Ball",unchanged
+1823,LBW.P02,LBW.C01,Law 10 (block 'Wicket') [1823 broadsheet; serial numbers lost in clean-up],with any Part of his Person he stop the Ball,modified
+1823,LBW.P07,LBW.C02,Law 10 (block 'Wicket') [1823 broadsheet; serial numbers lost in clean-up],shall have been delivered in a straight line to the Striker's Wicket,modified
+1823,LBW.P16,LBW,Law 10 (block 'Wicket') [1823 broadsheet; serial numbers lost in clean-up],and would have hit it,unchanged
+1823,LBW.P21,LBW.C06,Law 10 (block 'Wicket') [1823 broadsheet; serial numbers lost in clean-up],in the opinion of the Umpire at the Bowler's Wicket,unchanged
+1828,LBW,,,,unchanged
+1828,LBW.C01,LBW,,,unchanged
+1828,LBW.C02,LBW,,,unchanged
+1828,LBW.C06,LBW,,,unchanged
+1828,LBW.P01,LBW,Law 25 [1828 reprint],"Or, if with any part of his person he stops the ball",unchanged
+1828,LBW.P02,LBW.C01,Law 25 [1828 reprint],with any part of his person he stops the ball,unchanged
+1828,LBW.P07,LBW.C02,Law 25 [1828 reprint],shall have been delivered in a straight line to the striker's wicket,unchanged
+1828,LBW.P16,LBW,Law 25 [1828 reprint],and would have hit it,unchanged
+1828,LBW.P21,LBW.C06,Law 25 [1828 reprint],in the opinion of the umpire at the bowler's wicket,unchanged
+1830,LBW,,,,unchanged
+1830,LBW.C01,LBW,,,unchanged
+1830,LBW.C02,LBW,,,unchanged
+1830,LBW.C06,LBW,,,unchanged
+1830,LBW.P01,LBW,Law 13 (The Striker is out) [unofficial 1830 booklet reprinting 1819/1820 wording],If with his foot or leg he stops the ball,unchanged
+1830,LBW.P02,LBW.C01,Law 13 (The Striker is out) [unofficial 1830 booklet reprinting 1819/1820 wording],with his foot or leg he stops the ball,modified
+1830,LBW.P07,LBW.C02,Law 13 (The Striker is out) [unofficial 1830 booklet reprinting 1819/1820 wording],shall have pitched in a straight line to the wicket,modified
+1830,LBW.P16,LBW,Law 13 (The Striker is out) [unofficial 1830 booklet reprinting 1819/1820 wording],and would have hit it,unchanged
+1830,LBW.P21,LBW.C06,Law 13 (The Striker is out) [unofficial 1830 booklet reprinting 1819/1820 wording],in the opinion of the umpire at the bowler's wicket,unchanged
+1835,LBW,,,,unchanged
+1835,LBW.C01,LBW,,,unchanged
+1835,LBW.C02,LBW,,,unchanged
+1835,LBW.C06,LBW,,,unchanged
+1835,LBW.P01,LBW,Law 24 [1835 Code as amended to c.1845],"Or, if with any part of his person he stop the ball",unchanged
+1835,LBW.P02,LBW.C01,Law 24 [1835 Code as amended to c.1845],with any part of his person he stop the ball,modified
+1835,LBW.P07,LBW.C02,Law 24 [1835 Code as amended to c.1845],shall have been pitched in a straight line from it to the striker's wicket,modified
+1835,LBW.P16,LBW,Law 24 [1835 Code as amended to c.1845],and would have hit it,unchanged
+1835,LBW.P21,LBW.C06,Law 24 [1835 Code as amended to c.1845],in the opinion of the umpire at the bowler’s wicket,unchanged
+1857,LBW,,,,unchanged
+1857,LBW.C01,LBW,,,unchanged
+1857,LBW.C02,LBW,,,unchanged
+1857,LBW.C06,LBW,,,unchanged
+1857,LBW.P01,LBW,Law 24 [1857 Toronto reprint],"Or, if with any part of his person he stop the ball",unchanged
+1857,LBW.P02,LBW.C01,Law 24 [1857 Toronto reprint],with any part of his person he stop the ball,unchanged
+1857,LBW.P07,LBW.C02,Law 24 [1857 Toronto reprint],shall have been pitched in a straight line from it to the striker’s wicket,unchanged
+1857,LBW.P16,LBW,Law 24 [1857 Toronto reprint],and would have hit it,unchanged
+1857,LBW.P21,LBW.C06,Law 24 [1857 Toronto reprint],in the opinion of the umpire at the bowler’s wicket,unchanged
+1884,LBW,,,,unchanged
+1884,LBW.C01,LBW,,,unchanged
+1884,LBW.C02,LBW,,,unchanged
+1884,LBW.C06,LBW,,,unchanged
+1884,LBW.P01,LBW,Law 24,"Or, if with any part of his person he stop the ball ... “Leg before Wicket",unchanged
+1884,LBW.P02,LBW.C01,Law 24,with any part of his person he stop the ball,unchanged
+1884,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the striker’s wicket,unchanged
+1884,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1884,LBW.P21,LBW.C06,Law 24,in the opinion of the umpire at the bowler’s wicket,unchanged
+1890,LBW,,,,unchanged
+1890,LBW.C01,LBW,,,unchanged
+1890,LBW.C02,LBW,,,unchanged
+1890,LBW.C06,LBW,,,unchanged
+1890,LBW.P01,LBW,Law 24,"Or, if with any part of his person he stop the ball ... “Leg before wicket",unchanged
+1890,LBW.P02,LBW.C01,Law 24,with any part of his person he stop the ball,unchanged
+1890,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the striker’s wicket,unchanged
+1890,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1890,LBW.P21,LBW.C06,Law 24,in the opinion of the umpire at the bowler’s wicket,unchanged
+1892,LBW,,,,unchanged
+1892,LBW.C01,LBW,,,unchanged
+1892,LBW.C02,LBW,,,unchanged
+1892,LBW.C06,LBW,,,unchanged
+1892,LBW.P01,LBW,Law 24,"Or, if with any part of his person he stop the ball ... “Leg before Wicket",unchanged
+1892,LBW.P02,LBW.C01,Law 24,with any part of his person he stop the ball,unchanged
+1892,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the striker’s wicket,unchanged
+1892,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1892,LBW.P21,LBW.C06,Law 24,in the opinion of the umpire at the bowler’s wicket,unchanged
+1896,LBW,,,,unchanged
+1896,LBW.C01,LBW,,,unchanged
+1896,LBW.C02,LBW,,,unchanged
+1896,LBW.C06,LBW,,,unchanged
+1896,LBW.P01,LBW,Law 24,"Or, if with any part of his person he stop the ball ... “Leg before wicket",unchanged
+1896,LBW.P02,LBW.C01,Law 24,with any part of his person he stop the ball,unchanged
+1896,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the striker’s wicket,unchanged
+1896,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1896,LBW.P21,LBW.C06,Law 24,in the opinion of the umpire at the bowler’s wicket,unchanged
+1900,LBW,,,,unchanged
+1900,LBW.C01,LBW,,,unchanged
+1900,LBW.C02,LBW,,,unchanged
+1900,LBW.C06,LBW,,,unchanged
+1900,LBW.P01,LBW,Law 24 [1900 Wright & Co. pamphlet],"Or, if with any part of his person he stop the ball ... “Leg before wicket",unchanged
+1900,LBW.P02,LBW.C01,Law 24 [1900 Wright & Co. pamphlet],with any part of his person he stop the ball,unchanged
+1900,LBW.P07,LBW.C02,Law 24 [1900 Wright & Co. pamphlet],shall have been pitched in a straight line from it to the striker's wicket,unchanged
+1900,LBW.P16,LBW,Law 24 [1900 Wright & Co. pamphlet],and would have hit it,unchanged
+1900,LBW.P21,LBW.C06,Law 24 [1900 Wright & Co. pamphlet],in the opinion of the umpire at the bowler's wicket,unchanged
+1902,LBW,,,,unchanged
+1902,LBW.C01,LBW,,,unchanged
+1902,LBW.C02,LBW,,,unchanged
+1902,LBW.C06,LBW,,,unchanged
+1902,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1902,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1902,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1902,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",new
+1902,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,new
+1902,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1902,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1902,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... Was it part of the batsman’s person which intercepted the ball,new
+1906,LBW,,,,unchanged
+1906,LBW.C01,LBW,,,unchanged
+1906,LBW.C02,LBW,,,unchanged
+1906,LBW.C06,LBW,,,unchanged
+1906,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1906,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1906,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1906,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1906,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1906,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1906,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1906,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... Was it part of the batsman’s person which intercepted the ball,unchanged
+1908,LBW,,,,unchanged
+1908,LBW.C01,LBW,,,unchanged
+1908,LBW.C02,LBW,,,unchanged
+1908,LBW.C06,LBW,,,unchanged
+1908,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1908,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1908,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",new
+1908,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1908,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1908,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1908,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1908,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1908,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,modified
+1910,LBW,,,,unchanged
+1910,LBW.C01,LBW,,,unchanged
+1910,LBW.C02,LBW,,,unchanged
+1910,LBW.C06,LBW,,,unchanged
+1910,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1910,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1910,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1910,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1910,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1910,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1910,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1910,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1910,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1911,LBW,,,,unchanged
+1911,LBW.C01,LBW,,,unchanged
+1911,LBW.C02,LBW,,,unchanged
+1911,LBW.C06,LBW,,,unchanged
+1911,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1911,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1911,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1911,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1911,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1911,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1911,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1911,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1911,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1913,LBW,,,,unchanged
+1913,LBW.C01,LBW,,,unchanged
+1913,LBW.C02,LBW,,,unchanged
+1913,LBW.C06,LBW,,,unchanged
+1913,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket”",unchanged
+1913,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1913,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1913,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1913,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1913,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1913,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1913,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1913,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1914,LBW,,,,unchanged
+1914,LBW.C01,LBW,,,unchanged
+1914,LBW.C02,LBW,,,unchanged
+1914,LBW.C06,LBW,,,unchanged
+1914,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1914,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1914,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1914,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1914,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1914,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1914,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1914,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1914,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1918,LBW,,,,unchanged
+1918,LBW.C01,LBW,,,unchanged
+1918,LBW.C02,LBW,,,unchanged
+1918,LBW.C06,LBW,,,unchanged
+1918,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1918,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1918,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1918,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker's wicket,unchanged
+1918,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1918,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1918,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1918,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1918,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1920,LBW,,,,unchanged
+1920,LBW.C01,LBW,,,unchanged
+1920,LBW.C02,LBW,,,unchanged
+1920,LBW.C06,LBW,,,unchanged
+1920,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1920,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1920,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1920,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1920,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1920,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1920,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1920,LBW.P21,LBW.C06,Law 24,In the opinion of the Umpire at the bowler’s wicket,unchanged
+1920,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1923,LBW,,,,unchanged
+1923,LBW.C01,LBW,,,unchanged
+1923,LBW.C02,LBW,,,unchanged
+1923,LBW.C06,LBW,,,unchanged
+1923,LBW.P01,LBW,Law 24,"Or, If with part of his person he stops the ball ... “Leg before wicket",unchanged
+1923,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1923,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1923,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker's wicket,unchanged
+1923,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1923,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1923,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1923,LBW.P21,LBW.C06,Law 24,In the opinion of the Umpire at the bowler’s wicket,unchanged
+1923,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1932,LBW,,,,unchanged
+1932,LBW.C01,LBW,,,unchanged
+1932,LBW.C02,LBW,,,unchanged
+1932,LBW.C06,LBW,,,unchanged
+1932,LBW.P01,LBW,Law 24,"Or, if with part of his person he stops the ball ... “Leg before wicket",unchanged
+1932,LBW.P02,LBW.C01,Law 24,with part of his person he stops the ball,unchanged
+1932,LBW.P03,LBW.P02,Notes on Law 24 (third consideration),"Was it part of the batsman’s person, other than the hand, which intercepted the ball",unchanged
+1932,LBW.P06,LBW.P02,Notes on Law 24,The Umpire would be justified in giving the batsman out l b w if in playing at the ball the striker’s hat blew off and deflected the course of the ball,new
+1932,LBW.P07,LBW.C02,Law 24,shall have been pitched in a straight line from it to the Striker’s wicket,unchanged
+1932,LBW.P11,LBW.P07,Notes on Law 24,"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1932,LBW.P12,LBW.P07,Notes on Law 24,It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1932,LBW.P16,LBW,Law 24,and would have hit it,unchanged
+1932,LBW.P21,LBW.C06,Law 24,in the opinion of the Umpire at the bowler’s wicket,unchanged
+1932,LBW.P22,LBW.C06,Notes on Law 24,There are three considerations which an Umpire must bear in mind ... Would the ball have hit the wicket ... Did it pitch in a straight line between wicket and wicket ... If these questions are answered in the affirmative the batsman would be out,unchanged
+1939,LBW,,,,unchanged
+1939,LBW.C01,LBW,,,unchanged
+1939,LBW.C02,LBW,,,unchanged
+1939,LBW.C05,LBW,,,new
+1939,LBW.C06,LBW,,,unchanged
+1939,LBW.P01,LBW,Law 24 (L.B.W.),"Or, if with any part of his person ... he intercept a ball ... “Leg before wicket",unchanged
+1939,LBW.P02,LBW.C01,Law 24 (L.B.W.),if with any part of his person,unchanged
+1939,LBW.P03,LBW.P02,Law 24 (L.B.W.),any part of his person (except his hand),moved
+1939,LBW.P05,LBW.C01,Law 24 Note (f),The word “person” in the Law includes the striker’s dress,new
+1939,LBW.P06,LBW.P02,Law 24 Note (e),"The umpire is justified in giving the batsman out L.B.W., if in playing at the ball the striker’s hat blew off and deflected the course of the ball",unchanged
+1939,LBW.P07,LBW.C02,Law 24 (L.B.W.),shall have been pitched in a straight line from the Bowler’s wicket to the Striker’s wicket,unchanged
+1939,LBW.P08,LBW.P07,Law 24 (L.B.W.),or shall have been pitched on the off side of the Striker’s wicket,new
+1939,LBW.P11,LBW.P07,Law 24 Note (b),"although the bowler is bowling round the wicket, if the case comes within this Law",unchanged
+1939,LBW.P12,LBW.P07,Law 24 Note (c),It is immaterial whether the ball breaks or not ... It is sometimes only possible for a bowler bowling round the wicket to obtain an,unchanged
+1939,LBW.P13,LBW,Law 24 (L.B.W.),which is between wicket and wicket he intercept a ball,new
+1939,LBW.P16,LBW,Law 24 (L.B.W.),and would have hit it,unchanged
+1939,LBW.P18,LBW.C05,Law 24 Note (d),The striker shall not be given out L.B.W. if the ball has touched his bat or hand before hitting his person,new
+1939,LBW.P21,LBW.C06,Law 24 (L.B.W.),in the opinion of the Umpire at the Bowler’s wicket,unchanged
+1939,LBW.P22,LBW.C06,Law 24 Note (a),There are four considerations which an umpire must bear in mind ... Was that part of the batsman’s person between wicket and wicket at the moment of impact ... If all these questions are answered in the affirmative the batsman is out,modified
+1947,LBW,,,,unchanged
+1947,LBW.C01,LBW,,,unchanged
+1947,LBW.C02,LBW,,,unchanged
+1947,LBW.C05,LBW,,,unchanged
+1947,LBW.C06,LBW,,,unchanged
+1947,LBW.P01,LBW,Law 39 (L.B.W.),The Striker is out “Leg before wicket”,moved
+1947,LBW.P02,LBW.C01,Law 39 (L.B.W.),If with any part of his person,moved
+1947,LBW.P03,LBW.P02,Law 39 (L.B.W.),any part of his person except his hand,moved
+1947,LBW.P05,LBW.C01,Law 31 (Wicket down) Note 5,"For the purpose of this and other Laws, the term “person” includes a player’s dress and equipment as normally worn",modified
+1947,LBW.P07,LBW.C02,Law 39 (L.B.W.),pitched on a straight line from the Bowler's wicket to the Striker’s wicket,moved
+1947,LBW.P08,LBW.P07,Law 39 (L.B.W.),or shall have pitched on the off- side of the Striker’s wicket,moved
+1947,LBW.P09,LBW.P07,Law 39 and Note 1(ii),"shall have, or would have, pitched ... includes a ball intercepted full pitch by the striker)",new
+1947,LBW.P13,LBW,Law 39 (L.B.W.),which is in a straight line between wicket and wicket,moved
+1947,LBW.P14,LBW.P13,Law 39 (L.B.W.),even though the point of impact be above the level of the bails,new
+1947,LBW.P16,LBW,Law 39 (L.B.W.),provided always that the ball would have hit the wicket,moved
+1947,LBW.P18,LBW.C05,Law 39 (L.B.W.),he intercept a ball which has not first touched his bat or hand,moved
+1947,LBW.P21,LBW.C06,Law 39 (L.B.W.),"in the opinion of the Umpire, shall have, or would have",unchanged
+1947,LBW.P22,LBW.C06,Law 39 Note 1,A batsman is only “Out” under this Law if all the four following questions are answered in the affirmative ... irrespec- tive of the height of the point of impact,modified
+1947,LBW.P26,LBW.P18,Law 36 (Handled the ball) Note 1,"A hand holding the bat is regarded as part of it for the purposes of Laws 36, 37 and 39",new
+1952,LBW,,,,unchanged
+1952,LBW.C01,LBW,,,unchanged
+1952,LBW.C02,LBW,,,unchanged
+1952,LBW.C05,LBW,,,unchanged
+1952,LBW.C06,LBW,,,unchanged
+1952,LBW.C07,LBW,,,new
+1952,LBW.P01,LBW,Law 39 (L.B.W.),The Striker is out “Leg before wicket,unchanged
+1952,LBW.P02,LBW.C01,Law 39 (L.B.W.),If with any part of his person,unchanged
+1952,LBW.P03,LBW.P02,Law 39 (L.B.W.),any part of his person except his hand,unchanged
+1952,LBW.P05,LBW.C01,Law 31 (Wicket down) Note 5,"For the purpose of this and other Laws the term “person” includes a player’s dress as defined in Law 25, Note 4",unchanged
+1952,LBW.P07,LBW.C02,Law 39 (L.B.W.),pitched on a straight line from the Bowler’s wicket to the Striker’s wicket,unchanged
+1952,LBW.P08,LBW.P07,Law 39 (L.B.W.),or shall have pitched on the off-side of the Striker’s wicket,unchanged
+1952,LBW.P09,LBW.P07,Law 39 and Note 1(ii),"shall have, or would have, pitched ... includes a ball intercepted full pitch by the striker)",unchanged
+1952,LBW.P13,LBW,Law 39 (L.B.W.),which is in a straight line between wicket and wicket,unchanged
+1952,LBW.P14,LBW.P13,Law 39 (L.B.W.),even though the point of impact be above the level of the bails,unchanged
+1952,LBW.P16,LBW,Law 39 (L.B.W.),provided always that the ball would have hit the wicket,unchanged
+1952,LBW.P18,LBW.C05,Law 39 (L.B.W.),he intercept a ball which has not first touched his bat or hand,unchanged
+1952,LBW.P21,LBW.C06,Law 39 (L.B.W.),"in the opinion of the Umpire, shall have, or would have",unchanged
+1952,LBW.P22,LBW.C06,Law 39 Note 1,A batsman is only “Out” under this Law if al! the four following questions arc answered in the affirmative ... irrespective of the height of the point of impact,unchanged
+1952,LBW.P26,LBW.P18,Law 36 (Handled the ball) Note 1,"A hand holding the bat is regarded as part of it for the purposes of Laws 36, 37, and 39",unchanged
+1952,LBW.P25,LBW.C07,Law 34 (Bowled) Note 2,"The striker is out “Bowled” under this Law when the ball is deflected on to his wicket off his person, even though a decision against him might be justified under Law 39 L.B.W",new
+1962,LBW,,,,unchanged
+1962,LBW.C01,LBW,,,unchanged
+1962,LBW.C02,LBW,,,unchanged
+1962,LBW.C05,LBW,,,unchanged
+1962,LBW.C06,LBW,,,unchanged
+1962,LBW.C07,LBW,,,unchanged
+1962,LBW.P01,LBW,Law 39 (L.B.W.),The Striker is out “Leg before wicket”,unchanged
+1962,LBW.P02,LBW.C01,Law 39 (L.B.W.),If with any part of his person,unchanged
+1962,LBW.P03,LBW.P02,Law 39 (L.B.W.),any part of his person except his hand,unchanged
+1962,LBW.P04,LBW.P03,Law 39 Note 1,The word “hand” used in this Law should be interpreted as the hand holding the bat,new
+1962,LBW.P05,LBW.C01,Law 31 (Wicket down) Note 5,"For the purpose of this and other Laws the term “person” includes a player’s dress as defined in Law 25, Note 4",unchanged
+1962,LBW.P07,LBW.C02,Law 39 (L.B.W.),pitched on a straight line from the Bowler’s wicket to the Striker’s wicket,unchanged
+1962,LBW.P08,LBW.P07,Law 39 (L.B.W.),or shall have pitched on the off-side of the Striker’s wicket,unchanged
+1962,LBW.P09,LBW.P07,Law 39 and Note 2(ii),"shall have, or would have, pitched ... includes a ball intercepted full pitch by the striker)",unchanged
+1962,LBW.P13,LBW,Law 39 (L.B.W.),which is in a straight line between wicket and wicket,unchanged
+1962,LBW.P14,LBW.P13,Law 39 (L.B.W.),even though the point of impact be above the level of the bails,unchanged
+1962,LBW.P16,LBW,Law 39 (L.B.W.),provided always that the ball would have hit the wicket,unchanged
+1962,LBW.P18,LBW.C05,Law 39 (L.B.W.),he intercept a ball which has not first touched his bat or hand,unchanged
+1962,LBW.P21,LBW.C06,Law 39 (L.B.W.),"in the opinion of the Umpire, shall have, or would have",unchanged
+1962,LBW.P22,LBW.C06,Law 39 Note 2,A batsman is only “Out” under this Law if all the four following questions are answered in the affirmative ... irrespective of the height of the point of impact,unchanged
+1962,LBW.P26,LBW.P18,Law 36 (Handled the ball) Note 1,"A hand holding the bat is regarded as part of it for the purposes of Laws 36, 37, and 39",unchanged
+1962,LBW.P25,LBW.C07,Law 34 (Bowled) Note 2,"The striker is out “Bowled” under this Law when the ball is deflected on to his wicket off his person, even though a decision against him might be justified under Law 39 L.B.W",unchanged
+1968,LBW,,,,unchanged
+1968,LBW.C01,LBW,,,unchanged
+1968,LBW.C02,LBW,,,unchanged
+1968,LBW.C05,LBW,,,unchanged
+1968,LBW.C06,LBW,,,unchanged
+1968,LBW.C07,LBW,,,unchanged
+1968,LBW.P01,LBW,Law 39 (L.B.W.),The Striker is out “ Leg before wicket,unchanged
+1968,LBW.P02,LBW.C01,Law 39 (L.B.W.),If with any part of his person,unchanged
+1968,LBW.P03,LBW.P02,Law 39 (L.B.W.),any part of his person except his hand,unchanged
+1968,LBW.P04,LBW.P03,Law 39 Note 1,The word “ hand ” used in this Law should be in- terpreted as the hand holding the bat,unchanged
+1968,LBW.P05,LBW.C01,Law 31 (Wicket down) Note 5,"For the purpose of this and other Laws the term “ person ” includes a player’s dress as defined in Law 25, Note 4",unchanged
+1968,LBW.P07,LBW.C02,Law 39 (L.B.W.),pitched on a straight line from the Bowler’s wicket to the Striker’s wicket,unchanged
+1968,LBW.P08,LBW.P07,Law 39 (L.B.W.),or shall have pitched on the off-side of the Striker’s wicket,unchanged
+1968,LBW.P09,LBW.P07,Law 39 and Note 2(ii),"shall have, or would have, pitched ... includes a ball intercepted full pitch by the striker)",unchanged
+1968,LBW.P13,LBW,Law 39 (L.B.W.),which is in a straight line between wicket and wicket,unchanged
+1968,LBW.P14,LBW.P13,Law 39 (L.B.W.),even though the point of impact be above the level of the bails,unchanged
+1968,LBW.P16,LBW,Law 39 (L.B.W.),provided always that the ball would have hit the wicket,unchanged
+1968,LBW.P18,LBW.C05,Law 39 (L.B.W.),he intercept a ball which has not first touched his bat or hand,unchanged
+1968,LBW.P21,LBW.C06,Law 39 (L.B.W.),"in the opinion of the Umpire, shall have, or would have",unchanged
+1968,LBW.P22,LBW.C06,Law 39 Note 2,A batsman is only “ Out ” under this Law if all the four following questions are answered in the affirmative ... irrespective of the height of the point of impact,unchanged
+1968,LBW.P26,LBW.P18,Law 36 (Handled the ball) Note 1,"A hand holding the bat is regarded as part of it for the purposes of Laws 36, 37, and 39",unchanged
+1968,LBW.P25,LBW.C07,Law 34 (Bowled) Note 2,"The striker is out “Bowled” under this Law when the ball is deflected on to his wicket off his person, even though a decision against him might be justified under Law 39 L.B.W",unchanged
+1980,LBW,,,,unchanged
+1980,LBW.C01,LBW,,,unchanged
+1980,LBW.C02,LBW,,,unchanged
+1980,LBW.C05,LBW,,,unchanged
+1980,LBW.C06,LBW,,,unchanged
+1980,LBW.C07,LBW,,,unchanged
+1980,LBW.P01,LBW,Law 36.1 (Out L.B.W.),The Striker shall be out L.B.W. in the circumstances set out below,modified
+1980,LBW.P02,LBW.C01,Law 36.1(a),first intercepts with any part of his person,moved
+1980,LBW.P03,LBW.P18,Law 36.1(a),touched his bat or a hand holding the bat,reparented
+1980,LBW.P05,LBW.C01,Law 36.1(a),"any part of his person, dress, or equipment",moved
+1980,LBW.P07,LBW.C02,Law 36.1(a)(i),"The ball pitched, in a straight line between wicket and wicket",moved
+1980,LBW.P08,LBW.P07,Law 36.1(a)(i),or on the off side of the Striker’s wicket,moved
+1980,LBW.P09,LBW.P07,Law 36.1(a)(i),or in the case of a ball intercepted full pitch would have pitched in a straight line between wicket and wicket,moved
+1980,LBW.P13,LBW,Law 36.1(a)(ii),the point of impact is in a straight line between wicket and wicket,moved
+1980,LBW.P14,LBW.P13,Law 36.1(a)(ii),even if above the level of the bails,moved
+1980,LBW.P15,LBW.P13,Law 36.1(b) (Striker making no attempt to play the ball),even if the ball is intercepted outside the line of the off-stump ... he has made no genuine attempt to play the ball with his bat,new
+1980,LBW.P16,LBW,Law 36.1(a),a fair ball which would have hit the wicket,moved
+1980,LBW.P18,LBW.C05,Law 36.1(a),which has not previously touched his bat,moved
+1980,LBW.P19,LBW.C05,Law 36.1(a),The Striker shall be out L.B.W. if he first intercepts,new
+1980,LBW.P21,LBW.C06,Law 36.1(b),"in the opinion of the Umpire, he has made no genuine attempt to play the ball",unchanged
+1980,LBW.P24,LBW.C07,Law 36.1(a),"intercepts with any part of his person, dress or equipment a fair ball",new
+1980,LBW.P25,LBW.C07,Law 30 (Bowled) Note (a),The Striker is out Bowled if the ball is deflected on to his wicket even though a decision against him would be justified under Law 36 (Leg Before Wicket),moved
+1992,LBW,,,,unchanged
+1992,LBW.C01,LBW,,,unchanged
+1992,LBW.C02,LBW,,,unchanged
+1992,LBW.C05,LBW,,,unchanged
+1992,LBW.C06,LBW,,,unchanged
+1992,LBW.C07,LBW,,,unchanged
+1992,LBW.P01,LBW,Law 36.1 (Out L.B.W.),The Striker shall be out L.B.W. in the circumstances set out below,unchanged
+1992,LBW.P02,LBW.C01,Law 36.1(a),first intercepts with any part of his person,unchanged
+1992,LBW.P03,LBW.P18,Law 36.1(a),touched his bat or a hand holding the bat,unchanged
+1992,LBW.P05,LBW.C01,Law 36.1(a),"any part of his person, dress, or equipment",unchanged
+1992,LBW.P07,LBW.C02,Law 36.1(a)(i),"The ball pitched, in a straight line between wicket and wicket",unchanged
+1992,LBW.P08,LBW.P07,Law 36.1(a)(i),or on the off side of the Striker’s wicket,unchanged
+1992,LBW.P09,LBW.P07,Law 36.1(a)(i),or was intercepted full pitch,modified
+1992,LBW.P13,LBW,Law 36.1(a)(ii),the point of impact is in a straight line between wicket and wicket,unchanged
+1992,LBW.P14,LBW.P13,Law 36.1(a)(ii),even if above the level of the bails,unchanged
+1992,LBW.P15,LBW.P13,Law 36.1(b) (Striker making no attempt to play the ball),even if the ball is intercepted outside the line of the off-stump ... he has made no genuine attempt to play the ball with his bat,unchanged
+1992,LBW.P16,LBW,Law 36.1(a),a fair ball which would have hit the wicket,unchanged
+1992,LBW.P18,LBW.C05,Law 36.1(a),which has not previously touched his bat,unchanged
+1992,LBW.P19,LBW.C05,Law 36.1(a),The Striker shall be out L.B.W. if he first intercepts,unchanged
+1992,LBW.P21,LBW.C06,Law 36.1(b),"in the opinion of the Umpire, he has made no genuine attempt to play the ball",unchanged
+1992,LBW.P24,LBW.C07,Law 36.1(a),"intercepts with any part of his person, dress or equipment a fair ball",unchanged
+1992,LBW.P25,LBW.C07,Law 30 (Bowled) Note (a),The Striker is out Bowled if the ball is deflected on to his wicket even though a decision against him would be justified under Law 36 (Leg Before Wicket),unchanged
+2000,LBW,,,,unchanged
+2000,LBW.C01,LBW,,,unchanged
+2000,LBW.C02,LBW,,,unchanged
+2000,LBW.C05,LBW,,,unchanged
+2000,LBW.C07,LBW,,,unchanged
+2000,LBW.P01,LBW,Law 36.1 (Out LBW),The striker is out LBW in the circumstances set out below,unchanged
+2000,LBW.P02,LBW.C01,Law 36.1(c),"intercepts the ball, either full-pitch or after pitching, with any part of his person",unchanged
+2000,LBW.P03,LBW.P18,Law 6.3 (Hand or glove to count as part of bat),contact between the ball and ... the striker's hand holding the bat ... shall be regarded as the ball striking or touching the bat,modified
+2000,LBW.P04,LBW.P05,Appendix D (Definitions: Person),"A hand, whether gloved or not, that is not holding the bat is part of the batsman's person",new
+2000,LBW.P05,LBW.C01,Appendix D (Definitions: Person),a player's person is his physical person (flesh and blood) together with any clothing or legitimate external protective equipment that he is wearing ... No item of clothing or equipment is part of the player's person unless it is attached to him,modified
+2000,LBW.P07,LBW.C02,Law 36.1(b),pitches in line between wicket and wicket,unchanged
+2000,LBW.P08,LBW.P07,Law 36.1(b),or on the off side of the striker's wicket,unchanged
+2000,LBW.P09,LBW.P07,Law 36.1(b),"the ball, if it is not intercepted full pitch",unchanged
+2000,LBW.P10,LBW.C02,Law 36.3 (Off side of wicket),The off side of the striker’s wicket shall be determined by the striker's stance at the moment the ball comes into play for that delivery,new
+2000,LBW.P13,LBW,Law 36.1(d)(i),either (i) is between wicket and wicket,unchanged
+2000,LBW.P14,LBW.P13,Law 36.1(d),"the point of impact, even if above the level of the bails",unchanged
+2000,LBW.P15,LBW.P13,Law 36.1(d)(ii),"outside the line of the off stump, if the striker has made no genuine attempt to play the ball with his bat",unchanged
+2000,LBW.P16,LBW,Law 36.1(e),"but for the interception, the ball would have hit the wicket",unchanged
+2000,LBW.P17,LBW.P16,Law 36.2(b),"it is to be assumed that the path of the ball before interception would have continued after interception, irrespective of whether the ball might have pitched subsequently or not",new
+2000,LBW.P18,LBW.C05,Law 36.1(c),the ball not having previously touched his bat,unchanged
+2000,LBW.P19,LBW.C05,Law 36.2(a) (Interception of the ball),only the first interception is to be considered,unchanged
+2000,LBW.P24,LBW.C07,Law 36.1(a),"The bowler delivers a ball, not being a No ball",unchanged
+2000,LBW.P25,LBW.C07,Law 30.2 (Bowled to take precedence),"The striker is out Bowled if his wicket is put down as in 1 above, even though a decision against him for any other method of dismissal would be justified",moved
+2008,LBW,,,,unchanged
+2008,LBW.C01,LBW,,,unchanged
+2008,LBW.C02,LBW,,,unchanged
+2008,LBW.C05,LBW,,,unchanged
+2008,LBW.C07,LBW,,,unchanged
+2008,LBW.P01,LBW,Law 36.1 (Out LBW),The striker is out LBW in the circumstances set out below,unchanged
+2008,LBW.P02,LBW.C01,Law 36.1(c),"intercepts the ball, either full pitch or after pitching, with any part of his person",unchanged
+2008,LBW.P03,LBW.P18,Law 6.3 (Hand or glove to count as part of bat),contact between the ball and ... the batsman’s hand holding the bat ... shall be regarded as the ball striking or touching the bat,unchanged
+2008,LBW.P04,LBW.P05,Appendix D (Definitions: Person),"A hand, whether gloved or not, that is not holding the bat is part of the batsman's person",unchanged
+2008,LBW.P05,LBW.C01,Appendix D (Definitions: Person),a player’s person is his physical person (flesh and blood) together with any clothing or legitimate external protective equipment that he is wearing ... No item of clothing or equipment is part of the player's person unless it is attached to him,unchanged
+2008,LBW.P07,LBW.C02,Law 36.1(b),pitches in line between wicket and wicket,unchanged
+2008,LBW.P08,LBW.P07,Law 36.1(b),or on the off side of the striker’s wicket,unchanged
+2008,LBW.P09,LBW.P07,Law 36.1(b),"the ball, if it is not intercepted full pitch",unchanged
+2008,LBW.P10,LBW.C02,Law 36.3 (Off side of wicket),The off side of the striker’s wicket shall be determined by the striker’s stance at the moment the ball comes into play for that delivery,unchanged
+2008,LBW.P13,LBW,Law 36.1(d)(i),either (i) is between wicket and wicket,unchanged
+2008,LBW.P14,LBW.P13,Law 36.1(d),"the point of impact, even if above the level of the bails",unchanged
+2008,LBW.P15,LBW.P13,Law 36.1(d)(ii),"outside the line of the off stump, if the striker has made no genuine attempt to play the ball with his bat",unchanged
+2008,LBW.P16,LBW,Law 36.1(e),"but for the interception, the ball would have hit the wicket",unchanged
+2008,LBW.P17,LBW.P16,Law 36.2(b),"it is to be assumed that the path of the ball before interception would have continued after interception, irrespective of whether the ball might have pitched subsequently or not",unchanged
+2008,LBW.P18,LBW.C05,Law 36.1(c),the ball not having previously touched his bat,unchanged
+2008,LBW.P19,LBW.C05,Law 36.2(a) (Interception of the ball),only the first interception is to be considered,unchanged
+2008,LBW.P24,LBW.C07,Law 36.1(a),"The bowler delivers a ball, not being a No ball",unchanged
+2008,LBW.P25,LBW.C07,Law 30.2 (Bowled to take precedence),"The striker is out Bowled if his wicket is put down as in 1 above, even though a decision against him for any other method of dismissal would be justified",unchanged
+2010,LBW,,,,unchanged
+2010,LBW.C01,LBW,,,unchanged
+2010,LBW.C02,LBW,,,unchanged
+2010,LBW.C05,LBW,,,unchanged
+2010,LBW.C07,LBW,,,unchanged
+2010,LBW.P01,LBW,Law 36.1 (Out LBW),The striker is out LBW in the circumstances set out below,unchanged
+2010,LBW.P02,LBW.C01,Law 36.1(c),"intercepts the ball, either full pitch or after pitching, with any part of his person",unchanged
+2010,LBW.P03,LBW.P18,Law 6.3 (Hand or glove to count as part of bat),contact between the ball and ... the batsman's hand holding the bat ... shall be regarded as the ball striking or touching the bat,unchanged
+2010,LBW.P04,LBW.P05,Appendix D (Definitions: Person),"A hand, whether gloved or not, that is not holding the bat is part of the batsman’s person",unchanged
+2010,LBW.P05,LBW.C01,Appendix D (Definitions: Person),a player's person is his physical person (flesh and blood) together with any clothing or legitimate external protective equipment that he is wearing ... No item of clothing or equipment is part of the player’s person unless it is attached to him,unchanged
+2010,LBW.P07,LBW.C02,Law 36.1(b),pitches in line between wicket and wicket,unchanged
+2010,LBW.P08,LBW.P07,Law 36.1(b),or on the off side of the striker’s wicket,unchanged
+2010,LBW.P09,LBW.P07,Law 36.1(b),"the ball, if it is not intercepted full pitch",unchanged
+2010,LBW.P10,LBW.C02,Law 36.3 (Off side of wicket),The off side of the striker’s wicket shall be determined by the striker's stance at the moment the ball comes into play for that delivery,unchanged
+2010,LBW.P13,LBW,Law 36.1(d)(i),either (i) is between wicket and wicket,unchanged
+2010,LBW.P14,LBW.P13,Law 36.1(d),"the point of impact, even if above the level of the bails",unchanged
+2010,LBW.P15,LBW.P13,Law 36.1(d)(ii),"if the striker has made no genuine attempt to play the ball with his bat, is either between wicket and wicket or outside the line of the off stump",unchanged
+2010,LBW.P16,LBW,Law 36.1(e),"but for the interception, the ball would have hit the wicket",unchanged
+2010,LBW.P17,LBW.P16,Law 36.2(b),"it is to be assumed that the path of the ball before interception would have continued after interception, irrespective of whether the ball might have pitched subsequently or not",unchanged
+2010,LBW.P18,LBW.C05,Law 36.1(c),the ball not having previously touched his bat,unchanged
+2010,LBW.P19,LBW.C05,Law 36.2(a) (Interception of the ball),only the first interception is to be considered,unchanged
+2010,LBW.P24,LBW.C07,Law 36.1(a),"The bowler delivers a ball, not being a No ball",unchanged
+2010,LBW.P25,LBW.C07,Law 30.2 (Bowled to take precedence),"The striker is out Bowled if his wicket is put down as in 1 above, even though a decision against him for any other method of dismissal would be justified",unchanged
+2017,LBW,,,,unchanged
+2017,LBW.C01,LBW,,,unchanged
+2017,LBW.C02,LBW,,,unchanged
+2017,LBW.C05,LBW,,,unchanged
+2017,LBW.C07,LBW,,,unchanged
+2017,LBW.P01,LBW,Law 36.1 (Out LBW),The striker is out LBW if all the circumstances set out in 36.1.1 to 36.1.5 apply,unchanged
+2017,LBW.P02,LBW.C01,Law 36.1.3,"intercepts the ball, either full-pitch or after pitching, with any part of his/her person",unchanged
+2017,LBW.P03,LBW.P18,Law 5.6 (Hand or glove to count as part of bat),contact between the ball and any of 5.6.2.1 to 5.6.2.4 ... the batsman’s hand holding the bat ... shall be regarded as the ball striking or touching the bat,moved
+2017,LBW.P04,LBW.P05,Appendix A.12.1 (Person),"A hand, whether gloved or not, that is not holding the bat is part of the batsman's person",moved
+2017,LBW.P05,LBW.C01,Appendix A.12.1 (Person),A player's person is his/her physical person (flesh and blood) together with any clothing or legitimate external protective equipment that he/she is wearing ... No item of clothing or equipment is part of the player's person unless it is attached to him,moved
+2017,LBW.P07,LBW.C02,Law 36.1.2,pitches in line between wicket and wicket,unchanged
+2017,LBW.P08,LBW.P07,Law 36.1.2,or on the off side of the striker's wicket,unchanged
+2017,LBW.P09,LBW.P07,Law 36.1.2,"the ball, if it is not intercepted full-pitch",unchanged
+2017,LBW.P10,LBW.C02,Law 36.3 (Off side of wicket),The off side of the striker’s wicket shall be determined by the striker’s stance at the moment the ball comes into play for that delivery,unchanged
+2017,LBW.P13,LBW,Law 36.1.4,either is between wicket and wicket,unchanged
+2017,LBW.P14,LBW.P13,Law 36.1.4,"the point of impact, even if above the level of the bails",unchanged
+2017,LBW.P15,LBW.P13,Law 36.1.4,"or if the striker has made no genuine attempt to play the ball with the bat, is between wicket and wicket or outside the line of the off stump",unchanged
+2017,LBW.P16,LBW,Law 36.1.5,"but for the interception, the ball would have hit the wicket",unchanged
+2017,LBW.P17,LBW.P16,Law 36.2.3,"it is to be assumed that the path of the ball before interception would have continued after interception, irrespective of whether the ball might have pitched subsequently or not",unchanged
+2017,LBW.P18,LBW.C05,Law 36.1.3,the ball not having previously touched his/her bat,unchanged
+2017,LBW.P19,LBW.C05,Law 36.2.1,only the first interception is to be considered,unchanged
+2017,LBW.P20,LBW.P18,Law 36.2.2,"if the ball makes contact with the striker’s person and bat simultaneously, this shall be considered as the ball having first touched the bat",new
+2017,LBW.P24,LBW.C07,Law 36.1.1,"The bowler delivers a ball, not being a No ball",unchanged
+2017,LBW.P25,LBW.C07,Law 32.2 (Bowled to take precedence),"The striker is out Bowled if his/her wicket is put down as in 32.1, even though a decision against him/her for any other method of dismissal would be justified",moved
+2019,LBW,,,,unchanged
+2019,LBW.C01,LBW,,,unchanged
+2019,LBW.C02,LBW,,,unchanged
+2019,LBW.C05,LBW,,,unchanged
+2019,LBW.C07,LBW,,,unchanged
+2019,LBW.P01,LBW,Law 36.1 (Out LBW),The striker is out LBW if all the circumstances set out in 36.1.1 to 36.1.5 apply,unchanged
+2019,LBW.P02,LBW.C01,Law 36.1.3,"intercepts the ball, either full-pitch or after pitching, with any part of his/her person",unchanged
+2019,LBW.P03,LBW.P18,Law 5.6 (Hand or glove to count as part of bat),contact between the ball and any of 5.6.2.1 to 5.6.2.4 ... the batsman’s hand holding the bat ... shall be regarded as the ball striking or touching the bat,unchanged
+2019,LBW.P04,LBW.P05,Appendix A.12.1 (Person),"A hand, whether gloved or not, that is not holding the bat is part of the batsman’s person",unchanged
+2019,LBW.P05,LBW.C01,Appendix A.12.1 (Person),A player’s person is his/her physical person (flesh and blood) together with any clothing or legitimate external protective equipment that he/she is wearing ... No item of clothing or equipment is part of the player's person unless it is attached to him,unchanged
+2019,LBW.P07,LBW.C02,Law 36.1.2,pitches in line between wicket and wicket,unchanged
+2019,LBW.P08,LBW.P07,Law 36.1.2,or on the off side of the striker's wicket,unchanged
+2019,LBW.P09,LBW.P07,Law 36.1.2,"the ball, if it is not intercepted full-pitch",unchanged
+2019,LBW.P10,LBW.C02,Law 36.3 (Off side of wicket),The off side of the striker's wicket shall be determined by the striker's stance at the moment the ball comes into play for that delivery,unchanged
+2019,LBW.P13,LBW,Law 36.1.4,either is between wicket and wicket,unchanged
+2019,LBW.P14,LBW.P13,Law 36.1.4,"the point of impact, even if above the level of the bails",unchanged
+2019,LBW.P15,LBW.P13,Law 36.1.4,"or if the striker has made no genuine attempt to play the ball with the bat, is between wicket and wicket or outside the line of the off stump",unchanged
+2019,LBW.P16,LBW,Law 36.1.5,"but for the interception, the ball would have hit the wicket",unchanged
+2019,LBW.P17,LBW.P16,Law 36.2.3,"it is to be assumed that the path of the ball before interception would have continued after interception, irrespective of whether the ball might have pitched subsequently or not",unchanged
+2019,LBW.P18,LBW.C05,Law 36.1.3,the ball not having previously touched his/her bat,unchanged
+2019,LBW.P19,LBW.C05,Law 36.2.1,only the first interception is to be considered,unchanged
+2019,LBW.P20,LBW.P18,Law 36.2.2,"if the ball makes contact with the striker's person and bat simultaneously, this shall be considered as the ball having first touched the bat",unchanged
+2019,LBW.P24,LBW.C07,Law 36.1.1,"The bowler delivers a ball, not being a No ball",unchanged
+2019,LBW.P25,LBW.C07,Law 32.2 (Bowled to take precedence),"The striker is out Bowled if his/her wicket is put down as in 32.1, even though a decision against him/her for any other method of dismissal would be justified",unchanged

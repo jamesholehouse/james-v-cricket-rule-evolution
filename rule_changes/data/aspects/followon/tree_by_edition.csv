@@ -1,0 +1,284 @@
+edition,node_id,parent_id,printed_location,quote,status
+1835,FOLLOWON,,,,new
+1835,FOLLOWON.C01,FOLLOWON,,,new
+1835,FOLLOWON.C02,FOLLOWON,,,new
+1835,FOLLOWON.P01,FOLLOWON.C01,Law 46,if they have obtained one hundred runs less than their antagonist,new
+1835,FOLLOWON.P07,FOLLOWON.C02,Law 46,The players who go in second shall follow their innings,new
+1857,FOLLOWON,,,,unchanged
+1857,FOLLOWON.C01,FOLLOWON,,,unchanged
+1857,FOLLOWON.C02,FOLLOWON,,,unchanged
+1857,FOLLOWON.P01,FOLLOWON.C01,Law 46 (pages 10-11 missing in the Toronto reprint; text filled from 1835 by the dataset),if they have obtained one hundred runs less than their antagonist,unchanged
+1857,FOLLOWON.P07,FOLLOWON.C02,Law 46 (text filled from 1835 by the dataset),The players who go in second shall follow their innings,unchanged
+1884,FOLLOWON,,,,unchanged
+1884,FOLLOWON.C01,FOLLOWON,,,unchanged
+1884,FOLLOWON.C02,FOLLOWON,,,unchanged
+1884,FOLLOWON.P01,FOLLOWON.C01,Law 54 (Pile printing; official numbering Law 53),if they have scored eighty runs less than the opposite side,modified
+1884,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,if they have scored 60 runs less than the opposite side,new
+1884,FOLLOWON.P07,FOLLOWON.C02,Law 54 (Pile printing; official Law 53); also One Day Matches Law 1,The side which goes in second shall follow their innings,moved
+1890,FOLLOWON,,,,unchanged
+1890,FOLLOWON.C01,FOLLOWON,,,unchanged
+1890,FOLLOWON.C02,FOLLOWON,,,unchanged
+1890,FOLLOWON.P01,FOLLOWON.C01,Law 53 (Following Innings),if they have scored eighty runs less than the opposite side,moved
+1890,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,if they have scored 60 runs less than the opposite side,unchanged
+1890,FOLLOWON.P07,FOLLOWON.C02,Law 53 (Following Innings); also One Day Matches Law 1,The side which goes in second shall follow their innings,moved
+1892,FOLLOWON,,,,unchanged
+1892,FOLLOWON.C01,FOLLOWON,,,unchanged
+1892,FOLLOWON.C02,FOLLOWON,,,unchanged
+1892,FOLLOWON.P01,FOLLOWON.C01,Law 53,if they have scored eighty runs less than the opposite side,unchanged
+1892,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,if they have scored 60 runs less than the opposite side,unchanged
+1892,FOLLOWON.P07,FOLLOWON.C02,Law 53; also One Day Matches Law 1,The side which goes in second shall follow their innings,unchanged
+1896,FOLLOWON,,,,unchanged
+1896,FOLLOWON.C01,FOLLOWON,,,unchanged
+1896,FOLLOWON.C02,FOLLOWON,,,unchanged
+1896,FOLLOWON.P02,FOLLOWON.C01,Law 53,if they have scored 120 runs less than the opposite side in a three-days match,new
+1896,FOLLOWON.P03,FOLLOWON.C01,Law 53,or 80 runs in a two-days match,new
+1896,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,if they have scored 60 runs less than the opposite side,unchanged
+1896,FOLLOWON.P07,FOLLOWON.C02,Law 53; also One Day Matches Law 1,The side which goes in second shall follow their innings,unchanged
+1900,FOLLOWON,,,,unchanged
+1900,FOLLOWON.C01,FOLLOWON,,,unchanged
+1900,FOLLOWON.C02,FOLLOWON,,,unchanged
+1900,FOLLOWON.P01,FOLLOWON.C01,"Law 53 (Following Innings; Wright & Co. pamphlet prints one figure with no match length; official May 1900 text: 150 three-day / 100 two-day, optional)",if they have scored 150 runs less than the opposite side,new
+1900,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1 (Wright & Co. printing; official 1900 one-day text makes it optional),if they have scored 75 runs less than the opposite side,modified
+1900,FOLLOWON.P07,FOLLOWON.C02,Law 53 (Following Innings); also One Day Matches Law 1 (Wright & Co. printing; the official May 1900 text is already optional),The side which goes in second shall follow their innings,unchanged
+1902,FOLLOWON,,,,unchanged
+1902,FOLLOWON.C01,FOLLOWON,,,unchanged
+1902,FOLLOWON.C02,FOLLOWON,,,unchanged
+1902,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,new
+1902,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,new
+1902,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,modified
+1902,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,new
+1906,FOLLOWON,,,,unchanged
+1906,FOLLOWON.C01,FOLLOWON,,,unchanged
+1906,FOLLOWON.C02,FOLLOWON,,,unchanged
+1906,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1906,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1906,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1906,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1908,FOLLOWON,,,,unchanged
+1908,FOLLOWON.C01,FOLLOWON,,,unchanged
+1908,FOLLOWON.C02,FOLLOWON,,,unchanged
+1908,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1908,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1908,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1908,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1910,FOLLOWON,,,,unchanged
+1910,FOLLOWON.C01,FOLLOWON,,,unchanged
+1910,FOLLOWON.C02,FOLLOWON,,,unchanged
+1910,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1910,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1910,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1910,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1911,FOLLOWON,,,,unchanged
+1911,FOLLOWON.C01,FOLLOWON,,,unchanged
+1911,FOLLOWON.C02,FOLLOWON,,,unchanged
+1911,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1911,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1911,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1911,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1913,FOLLOWON,,,,unchanged
+1913,FOLLOWON.C01,FOLLOWON,,,unchanged
+1913,FOLLOWON.C02,FOLLOWON,,,unchanged
+1913,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1913,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1913,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1913,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1914,FOLLOWON,,,,unchanged
+1914,FOLLOWON.C01,FOLLOWON,,,unchanged
+1914,FOLLOWON.C02,FOLLOWON,,,unchanged
+1914,FOLLOWON.C03,FOLLOWON,,,new
+1914,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1914,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1914,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1914,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1914,FOLLOWON.P12,FOLLOWON.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,new
+1914,FOLLOWON.P13,FOLLOWON.C03,Law 55,"if in a three day match there is no play on the first two days, Laws 53, 54 and Law 1 ' one day matches' shall apply as if the match were a one day match",new
+1918,FOLLOWON,,,,unchanged
+1918,FOLLOWON.C01,FOLLOWON,,,unchanged
+1918,FOLLOWON.C02,FOLLOWON,,,unchanged
+1918,FOLLOWON.C03,FOLLOWON,,,unchanged
+1918,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1918,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1918,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1918,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1918,FOLLOWON.P12,FOLLOWON.C03,Law 55,Where there in no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1918,FOLLOWON.P13,FOLLOWON.C03,Law 55,"if in a three day match there is no play on the first two days, Laws 53, 54 and Law 1 ' one day matches ' shall apply as if the match were a one day match",unchanged
+1920,FOLLOWON,,,,unchanged
+1920,FOLLOWON.C01,FOLLOWON,,,unchanged
+1920,FOLLOWON.C02,FOLLOWON,,,unchanged
+1920,FOLLOWON.C03,FOLLOWON,,,unchanged
+1920,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a three days' match,unchanged
+1920,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1920,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1920,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1920,FOLLOWON.P12,FOLLOWON.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1920,FOLLOWON.P13,FOLLOWON.C03,"Law 55 (MCC editions 1920-1939 print this shorter form; the ACS 1919 transcription keeps 'Laws 53, 54 and Law 1')","if in a three day match there is no play on the first two days, Law 54 and Law 'one day matches' shall apply as if the match were a one day match",modified
+1920,FOLLOWON.P14,FOLLOWON.C03,Law 55,"Where there is no play on the first day of a two-day match, Law 'one day matches' shall apply as if the match were a one-day match.",new
+1923,FOLLOWON,,,,unchanged
+1923,FOLLOWON.C01,FOLLOWON,,,unchanged
+1923,FOLLOWON.C02,FOLLOWON,,,unchanged
+1923,FOLLOWON.C03,FOLLOWON,,,unchanged
+1923,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs in a threedays' match,unchanged
+1923,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1923,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1923,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1923,FOLLOWON.P12,FOLLOWON.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1923,FOLLOWON.P13,FOLLOWON.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 1 ' one day matches ' shall apply as if the match were a one day match",unchanged
+1923,FOLLOWON.P14,FOLLOWON.C03,Law 55 (MCC editions 1923-1939 print 'Law 54 and Law 1'; the ACS 1922-1927 transcriptions give 'Law 1' only),"Where there is no play on the first day of a two-day match, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one-day match.",modified
+1932,FOLLOWON,,,,unchanged
+1932,FOLLOWON.C01,FOLLOWON,,,unchanged
+1932,FOLLOWON.C02,FOLLOWON,,,unchanged
+1932,FOLLOWON.C03,FOLLOWON,,,unchanged
+1932,FOLLOWON.P02,FOLLOWON.C01,Law 53,leads by 150 runs ... in a match of three days or more,modified
+1932,FOLLOWON.P03,FOLLOWON.C01,Law 53,or by 100 runs in a two days' match,unchanged
+1932,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1932,FOLLOWON.P06,FOLLOWON.P02,Law 53 (inline parenthesis; also in the unsegmented 'Alterations ... for matches overseas' section),(in Australia 200 runs),new
+1932,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1932,FOLLOWON.P12,FOLLOWON.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1932,FOLLOWON.P13,FOLLOWON.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one day match",unchanged
+1932,FOLLOWON.P14,FOLLOWON.C03,Law 55,"Where there is no play on the first day of a two-day match, Law 54 and Law 1 ' one day matches' shall apply as if the match were a one-day match.",unchanged
+1939,FOLLOWON,,,,unchanged
+1939,FOLLOWON.C01,FOLLOWON,,,unchanged
+1939,FOLLOWON.C02,FOLLOWON,,,unchanged
+1939,FOLLOWON.C03,FOLLOWON,,,unchanged
+1939,FOLLOWON.P02,FOLLOWON.C01,Law 53 (Following Innings),leads by 150 runs ... in a match of three days or more,unchanged
+1939,FOLLOWON.P03,FOLLOWON.C01,Law 53 (Following Innings),or by 100 runs in a two days' match,unchanged
+1939,FOLLOWON.P04,FOLLOWON.C01,One Day Matches Law 1,leads by 75 runs shall have the option of requiring the other side to follow their,unchanged
+1939,FOLLOWON.P06,FOLLOWON.P02,"Law 53 (Following Innings), inline parenthesis",(in Australia 200 runs),unchanged
+1939,FOLLOWON.P08,FOLLOWON.C02,Law 53 (and the same words in One Day Matches Law 1),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1939,FOLLOWON.P12,FOLLOWON.C03,Law 55,Where there is no play on the first day of a three day match Laws 53 and 54 shall apply as if the match were a two day match,unchanged
+1939,FOLLOWON.P13,FOLLOWON.C03,Law 55,"if in a three day match there is no play on the first two days, Law 54 and Law 1 ""one day matches"" shall apply as if the match were a one day match",unchanged
+1939,FOLLOWON.P14,FOLLOWON.C03,Law 55,"Where there is no play on the first day of a two day match, Law 54 and Law 1 ""one day matches"" shall apply as if the match were a one day match.",unchanged
+1947,FOLLOWON,,,,unchanged
+1947,FOLLOWON.C01,FOLLOWON,,,unchanged
+1947,FOLLOWON.C02,FOLLOWON,,,unchanged
+1947,FOLLOWON.C03,FOLLOWON,,,unchanged
+1947,FOLLOWON.P02,FOLLOWON.C01,Law 14 (Following Innings),leads by 150 runs in a match of three days or more,moved
+1947,FOLLOWON.P03,FOLLOWON.C01,Law 14 (Following Innings),by 100 runs in a two-day match,moved
+1947,FOLLOWON.P04,FOLLOWON.C01,Law 14 (Following Innings),or by 75 runs in a one-day match,moved
+1947,FOLLOWON.P06,FOLLOWON.P02,Note 1 to Law 14,In Australia the lead necessary to enforce a follow-on in a match lasting three days or more is 200 runs.,moved
+1947,FOLLOWON.P08,FOLLOWON.C02,Law 14 (Following Innings),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,moved
+1947,FOLLOWON.P15,FOLLOWON.C03,Law 16,When the start of play is delayed by weather Laws 14 and 15 shall apply in accordance with the number of days' play remaining from the actual start of the match.,new
+1952,FOLLOWON,,,,unchanged
+1952,FOLLOWON.C01,FOLLOWON,,,unchanged
+1952,FOLLOWON.C02,FOLLOWON,,,unchanged
+1952,FOLLOWON.C03,FOLLOWON,,,unchanged
+1952,FOLLOWON.P02,FOLLOWON.C01,Law 14 (Following Innings),leads by 150 runs in a match of three days or more,unchanged
+1952,FOLLOWON.P03,FOLLOWON.C01,Law 14 (Following Innings),by 100 runs in a two-day match,unchanged
+1952,FOLLOWON.P04,FOLLOWON.C01,Law 14 (Following Innings),or by 75 runs in a one-day match,unchanged
+1952,FOLLOWON.P08,FOLLOWON.C02,Law 14 (Following Innings),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1952,FOLLOWON.P15,FOLLOWON.C03,Law 16,When the start of play is delayed by weather Laws 14 and 15 shall apply in accordance with the number of days' play remaining from the actual start of the match.,unchanged
+1962,FOLLOWON,,,,unchanged
+1962,FOLLOWON.C01,FOLLOWON,,,unchanged
+1962,FOLLOWON.C02,FOLLOWON,,,unchanged
+1962,FOLLOWON.C03,FOLLOWON,,,unchanged
+1962,FOLLOWON.P02,FOLLOWON.C01,Law 14 (Following Innings),leads by 150 runs in a match of three days or more,unchanged
+1962,FOLLOWON.P03,FOLLOWON.C01,Law 14 (Following Innings),by 100 runs in a two-day match,unchanged
+1962,FOLLOWON.P04,FOLLOWON.C01,Law 14 (Following Innings),or by 75 runs in a one-day match,unchanged
+1962,FOLLOWON.P08,FOLLOWON.C02,Law 14 (Following Innings),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1962,FOLLOWON.P15,FOLLOWON.C03,Law 16,When the start of play is delayed by weather Law 14 shall apply in accordance with the number of days' play remaining from the actual start of the match.,modified
+1968,FOLLOWON,,,,unchanged
+1968,FOLLOWON.C01,FOLLOWON,,,unchanged
+1968,FOLLOWON.C02,FOLLOWON,,,unchanged
+1968,FOLLOWON.C03,FOLLOWON,,,unchanged
+1968,FOLLOWON.P02,FOLLOWON.C01,Law 14 (Following Innings),leads by 150 runs in a match of three days or more,unchanged
+1968,FOLLOWON.P03,FOLLOWON.C01,Law 14 (Following Innings),by 100 runs in a two-day match,unchanged
+1968,FOLLOWON.P04,FOLLOWON.C01,Law 14 (Following Innings),or by 75 runs in a one-day match,unchanged
+1968,FOLLOWON.P08,FOLLOWON.C02,Law 14 (Following Innings),The side which bats first and leads by 150 runs ... shall have the option of requiring the other side to follow their innings,unchanged
+1968,FOLLOWON.P15,FOLLOWON.C03,Law 16,When the start of play is delayed by weather Law 14 shall apply in accordance with the number of days' play remaining from the actual start of the match.,unchanged
+1980,FOLLOWON,,,,unchanged
+1980,FOLLOWON.C01,FOLLOWON,,,unchanged
+1980,FOLLOWON.C02,FOLLOWON,,,unchanged
+1980,FOLLOWON.C03,FOLLOWON,,,unchanged
+1980,FOLLOWON.P02,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),by 150 runs in a three-day or four-day match,modified
+1980,FOLLOWON.P03,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),by 100 runs in a two-day match,moved
+1980,FOLLOWON.P04,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),or by 75 runs in a one-day match,moved
+1980,FOLLOWON.P05,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),leads by 200 runs in a match of five days or more,new
+1980,FOLLOWON.P08,FOLLOWON.C02,Law 13.1 (The Follow-On: Lead on First Innings),the side which bats first and leads by ... shall have the option of requiring the other side to follow their innings,moved
+1980,FOLLOWON.P15,FOLLOWON.C03,Law 13.2 (Day's Play Lost),"If no play takes place on the first day of a match of 2 or more days' duration, 1. above shall apply in accordance with the number of days' play remaining from the actual start of the match.",modified
+1980,FOLLOWON.P18,FOLLOWON.P08,Law 13.1 (The Follow-On: Lead on First Innings),In a two innings match the side which bats first,new
+1992,FOLLOWON,,,,unchanged
+1992,FOLLOWON.C01,FOLLOWON,,,unchanged
+1992,FOLLOWON.C02,FOLLOWON,,,unchanged
+1992,FOLLOWON.C03,FOLLOWON,,,unchanged
+1992,FOLLOWON.P02,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),by 150 runs in a three-day or four-day match,unchanged
+1992,FOLLOWON.P03,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),by 100 runs in a two-day match,unchanged
+1992,FOLLOWON.P04,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),or by 75 runs in a one-day match,unchanged
+1992,FOLLOWON.P05,FOLLOWON.C01,Law 13.1 (The Follow-On: Lead on First Innings),leads by 200 runs in a match of five days or more,unchanged
+1992,FOLLOWON.P08,FOLLOWON.C02,Law 13.1 (The Follow-On: Lead on First Innings),the side which bats first and leads by ... shall have the option of requiring the other side to follow their innings,unchanged
+1992,FOLLOWON.P15,FOLLOWON.C03,Law 13.2 (Day's Play Lost),"If no play takes place on the first day of a match of 2 or more days' duration, 1. above shall apply in accordance with the number of days' play remaining from the actual start of the match.",unchanged
+1992,FOLLOWON.P18,FOLLOWON.P08,Law 13.1 (The Follow-On: Lead on First Innings),In a two innings match the side which bats first,unchanged
+2000,FOLLOWON,,,,unchanged
+2000,FOLLOWON.C01,FOLLOWON,,,unchanged
+2000,FOLLOWON.C02,FOLLOWON,,,unchanged
+2000,FOLLOWON.C03,FOLLOWON,,,unchanged
+2000,FOLLOWON.P02,FOLLOWON.C01,Law 13.1(b)(i) (The follow-on: Lead on first innings),150 runs in a match of 3 or 4 days,modified
+2000,FOLLOWON.P03,FOLLOWON.C01,Law 13.1(b)(ii),100 runs in a 2-day match,modified
+2000,FOLLOWON.P04,FOLLOWON.C01,Law 13.1(b)(iii),75 runs in a 1-day match,modified
+2000,FOLLOWON.P05,FOLLOWON.C01,Law 13.1(a),"In a two innings match of 5 days or more, the side which bats first and leads by at least 200 runs",modified
+2000,FOLLOWON.P08,FOLLOWON.C02,Law 13.1(a),the side which bats first and leads by at least 200 runs shall have the option of requiring the other side to follow their innings,unchanged
+2000,FOLLOWON.P09,FOLLOWON.P08,Law 13.2 (Notification),A captain shall notify the opposing captain and the umpires of his intention to take up this option.,new
+2000,FOLLOWON.P11,FOLLOWON.P09,Law 13.2 (Notification),Law 10.1(e) (Insufficient time to complete rolling) shall apply.,new
+2000,FOLLOWON.P15,FOLLOWON.C03,Law 13.3 (First day's play lost),"If no play takes place on the first day of a match of more than one day's duration, 1 above shall apply in accordance with the number of days remaining from the actual start of the match",moved
+2000,FOLLOWON.P16,FOLLOWON.P15,Law 13.3 (First day's play lost),"The day on which play first commences shall count as a whole day for this purpose, irrespective of the time at which play starts.",new
+2000,FOLLOWON.P17,FOLLOWON.P15,Law 13.3 (First day's play lost),"Play will have taken place as soon as, after the call of Play, the first over has started. See Law 22.2 (Start of an over).",new
+2000,FOLLOWON.P18,FOLLOWON.P08,Law 13.1(a) and (b),In a two innings match of 5 days or more,unchanged
+2008,FOLLOWON,,,,unchanged
+2008,FOLLOWON.C01,FOLLOWON,,,unchanged
+2008,FOLLOWON.C02,FOLLOWON,,,unchanged
+2008,FOLLOWON.C03,FOLLOWON,,,unchanged
+2008,FOLLOWON.P02,FOLLOWON.C01,Law 13.1(b)(i) (The follow-on: Lead on first innings),150 runs in a match of 3 or 4 days,unchanged
+2008,FOLLOWON.P03,FOLLOWON.C01,Law 13.1(b)(ii),100 runs in a 2-day match,unchanged
+2008,FOLLOWON.P04,FOLLOWON.C01,Law 13.1(b)(iii),75 runs in a 1-day match,unchanged
+2008,FOLLOWON.P05,FOLLOWON.C01,Law 13.1(a),"In a two innings match of 5 days or more, the side which bats first and leads by at least 200 runs",unchanged
+2008,FOLLOWON.P08,FOLLOWON.C02,Law 13.1(a),the side which bats first and leads by at least 200 runs shall have the option of requiring the other side to follow their innings,unchanged
+2008,FOLLOWON.P09,FOLLOWON.P08,Law 13.2 (Notification),A captain shall notify the opposing captain and the umpires of his intention to take up this option.,unchanged
+2008,FOLLOWON.P11,FOLLOWON.P09,Law 13.2 (Notification),Law 10.1(e) (Insufficient time to complete rolling) shall apply.,unchanged
+2008,FOLLOWON.P15,FOLLOWON.C03,Law 13.3 (First day's play lost),"If no play takes place on the first day of a match of more than one day's duration, 1 above shall apply in accordance with the number of days remaining from the actual start of the match",unchanged
+2008,FOLLOWON.P16,FOLLOWON.P15,Law 13.3 (First day's play lost),"The day on which play first commences shall count as a whole day for this purpose, irrespective of the time at which play starts.",unchanged
+2008,FOLLOWON.P17,FOLLOWON.P15,Law 13.3 (First day's play lost),"Play will have taken place as soon as, after the call of Play, the first over has started. See Law 22.2 (Start of an over).",unchanged
+2008,FOLLOWON.P18,FOLLOWON.P08,Law 13.1(a) and (b),In a two innings match of 5 days or more,unchanged
+2010,FOLLOWON,,,,unchanged
+2010,FOLLOWON.C01,FOLLOWON,,,unchanged
+2010,FOLLOWON.C02,FOLLOWON,,,unchanged
+2010,FOLLOWON.C03,FOLLOWON,,,unchanged
+2010,FOLLOWON.P02,FOLLOWON.C01,Law 13.1(b)(i) (The follow-on: Lead on first innings),150 runs in a match of 3 or 4 days,unchanged
+2010,FOLLOWON.P03,FOLLOWON.C01,Law 13.1(b)(ii),100 runs in a 2-day match,unchanged
+2010,FOLLOWON.P04,FOLLOWON.C01,Law 13.1(b)(iii),75 runs in a 1-day match,unchanged
+2010,FOLLOWON.P05,FOLLOWON.C01,Law 13.1(a),"In a two innings match of 5 days or more, the side which bats first and leads by at least 200 runs",unchanged
+2010,FOLLOWON.P08,FOLLOWON.C02,Law 13.1(a),the side which bats first and leads by at least 200 runs shall have the option of requiring the other side to follow their innings,unchanged
+2010,FOLLOWON.P09,FOLLOWON.P08,Law 13.2 (Notification),A captain shall notify the opposing captain and the umpires of his intention to take up this option.,unchanged
+2010,FOLLOWON.P11,FOLLOWON.P09,Law 13.2 (Notification),Law 10.1(e) (Insufficient time to complete rolling) shall apply.,unchanged
+2010,FOLLOWON.P15,FOLLOWON.C03,Law 13.3 (First day's play lost),"If no play takes place on the first day of a match of more than one days duration, 1 above shall apply in accordance with the number of days remaining from the actual start of the match",unchanged
+2010,FOLLOWON.P16,FOLLOWON.P15,Law 13.3 (First day's play lost),"The day on which play first commences shall count as a whole day for this purpose, irrespective of the time at which play starts.",unchanged
+2010,FOLLOWON.P17,FOLLOWON.P15,Law 13.3 (First day's play lost),"Play will have taken place as soon as, after the call of Play, the first over has started. See Law 22.2 (Start of an over).",unchanged
+2010,FOLLOWON.P18,FOLLOWON.P08,Law 13.1(a) and (b),In a two innings match of 5 days or more,unchanged
+2017,FOLLOWON,,,,unchanged
+2017,FOLLOWON.C01,FOLLOWON,,,unchanged
+2017,FOLLOWON.C02,FOLLOWON,,,unchanged
+2017,FOLLOWON.C03,FOLLOWON,,,unchanged
+2017,FOLLOWON.P02,FOLLOWON.C01,Law 14.1.2 (The follow-on: Lead on first innings),150 runs in a match of 3 or 4 days,moved
+2017,FOLLOWON.P03,FOLLOWON.C01,Law 14.1.2,100 runs in a 2-day match,moved
+2017,FOLLOWON.P04,FOLLOWON.C01,Law 14.1.2,75 runs in a 1-day match,moved
+2017,FOLLOWON.P05,FOLLOWON.C01,Law 14.1.1,"In a two-innings match of 5 days or more, the side which bats first and leads by at least 200 runs",moved
+2017,FOLLOWON.P08,FOLLOWON.C02,Law 14.1.1,the side which bats first and leads by at least 200 runs shall have the option of requiring the other side to follow their innings,moved
+2017,FOLLOWON.P09,FOLLOWON.P08,Law 14.2 (Notification),A captain shall notify the opposing captain and the umpires of his/her intention to take up this option.,moved
+2017,FOLLOWON.P10,FOLLOWON.P09,Law 14.2 (Notification),"Once notified, the decision cannot be changed.",new
+2017,FOLLOWON.P15,FOLLOWON.C03,Law 14.3 (First day's play lost),"If no play takes place on the first day of a match of more than one day's duration, 14.1 shall apply in accordance with the number of days remaining from the start of play.",moved
+2017,FOLLOWON.P16,FOLLOWON.P15,Law 14.3 (First day's play lost),"The day on which play first commences shall count as a whole day for this purpose, irrespective of the time at which play starts.",moved
+2017,FOLLOWON.P17,FOLLOWON.P15,Law 14.3 (First day's play lost),"Play will have taken place as soon as, after the call of Play, the first over has started. See Law 17.2 (Start of an over).",moved
+2017,FOLLOWON.P18,FOLLOWON.P08,Law 14.1.1 and 14.1.2,In a two-innings match of 5 days or more,moved
+2019,FOLLOWON,,,,unchanged
+2019,FOLLOWON.C01,FOLLOWON,,,unchanged
+2019,FOLLOWON.C02,FOLLOWON,,,unchanged
+2019,FOLLOWON.C03,FOLLOWON,,,unchanged
+2019,FOLLOWON.P02,FOLLOWON.C01,Law 14.1.2 (The follow-on: Lead on first innings),150 runs in a match of 3 or 4 days,unchanged
+2019,FOLLOWON.P03,FOLLOWON.C01,Law 14.1.2,100 runs in a 2-day match,unchanged
+2019,FOLLOWON.P04,FOLLOWON.C01,Law 14.1.2,75 runs in a 1-day match,unchanged
+2019,FOLLOWON.P05,FOLLOWON.C01,Law 14.1.1,"In a two-innings match of 5 days or more, the side which bats first and leads by at least 200 runs",unchanged
+2019,FOLLOWON.P08,FOLLOWON.C02,Law 14.1.1,the side which bats first and leads by at least 200 runs shall have the option of requiring the other side to follow their innings,unchanged
+2019,FOLLOWON.P09,FOLLOWON.P08,Law 14.2 (Notification),A captain shall notify the opposing captain and the umpires of his/her intention to take up this option.,unchanged
+2019,FOLLOWON.P10,FOLLOWON.P09,Law 14.2 (Notification),"Once notified, the decision cannot be changed.",unchanged
+2019,FOLLOWON.P15,FOLLOWON.C03,Law 14.3 (First day's play lost),"If no play takes place on the first day of a match of more than one day's duration, 14.1 shall apply in accordance with the number of days remaining from the start of play.",unchanged
+2019,FOLLOWON.P16,FOLLOWON.P15,Law 14.3 (First day's play lost),"The day on which play first commences shall count as a whole day for this purpose, irrespective of the time at which play starts.",unchanged
+2019,FOLLOWON.P17,FOLLOWON.P15,Law 14.3 (First day's play lost),"Play will have taken place as soon as, after the call of Play, the first over has started. See Law 17.2 (Start of an over).",unchanged
+2019,FOLLOWON.P18,FOLLOWON.P08,Law 14.1.1 and 14.1.2,In a two-innings match of 5 days or more,unchanged

@@ -1,0 +1,23 @@
+node_id,label,kind,first_edition,last_edition,description
+FOLLOWON,Follow-on,root,1835,,"The rule by which the side batting second can be made (or, before 1900, is obliged) to bat again immediately after its first innings when far enough behind."
+FOLLOWON.C01,Required margin by match length,concept,1835,,"How far behind on first innings the side batting second must be for the follow-on to apply, and how that margin depends on the scheduled length (and type) of the match."
+FOLLOWON.C02,Enforcement: compulsory or optional,concept,1835,,"Whether the follow-on happens automatically or at the choice of the side in the lead, and how that choice is exercised."
+FOLLOWON.C03,Days lost at the start of the match,concept,1914,,Rules that apply the margin for a shorter match when the first day (or days) of a match produce no play.
+FOLLOWON.P01,"Single deficit margin (100, later 80 runs)",provision,1835,1900,"One run-deficit figure for every match under the main Laws (100 runs from 1835, 80 from 1854; the 1900 Wright pamphlet prints a single 150); from 1884 one-day matches have their own figure."
+FOLLOWON.P02,Margin in three-day (3+ / 3-4 day) matches,provision,1896,,"The margin for the longest ordinary match: 120 runs in a three-day match (1894), 150 (1900), extended to matches of three days or more (1927), restricted to three- or four-day matches when a five-day figure was added (1980)."
+FOLLOWON.P03,Margin in two-day matches,provision,1896,,"The margin in a two-day match: 80 runs (1894 printing), 100 runs from 1900."
+FOLLOWON.P04,Margin in one-day matches,provision,1884,,"The margin in a one-day match: 60 runs (1854), 75 runs (1900); printed in the separate One Day Matches Laws until 1939, in the main Law from 1947."
+FOLLOWON.P05,Margin in five-day-plus matches (200),provision,1980,,"A lead of 200 runs in matches of five days or more (Test matches), from the 1980 Code."
+FOLLOWON.P06,Australian 200-run margin,provision,1932,1947,"In Australia the lead needed in matches of three days or more was 200 runs instead of 150 (MCC alteration of 1922, dropped after the Australian Board adopted 150 in 1951)."
+FOLLOWON.P07,Follow-on compulsory for the trailing side,provision,1835,1900,The side batting second 'shall follow their innings' automatically once it is the stated number of runs behind; neither side can decline it.
+FOLLOWON.P08,Leading side's option to enforce,provision,1902,,The side batting first and leading by the margin 'shall have the option' of requiring the other side to follow on; it may instead bat again itself.
+FOLLOWON.P09,Captain must notify enforcement,provision,2000,,The captain taking up the option must notify the opposing captain and the umpires.
+FOLLOWON.P10,Notified decision is irrevocable,provision,2017,,"Once notified, the decision to enforce (or not) cannot be changed."
+FOLLOWON.P11,Rolling-time rule applies on enforcement,provision,2000,2010,Pointer applying the Law on insufficient time to complete rolling when the follow-on is enforced (2000-2010).
+FOLLOWON.P12,"Three-day match, first day lost",provision,1914,1939,"If there is no play on the first day of a three-day match, the follow-on (and declaration) Laws apply as for a two-day match."
+FOLLOWON.P13,"Three-day match, two days lost",provision,1914,1939,"If there is no play on the first two days of a three-day match, the one-day-match follow-on (and declaration) rules apply."
+FOLLOWON.P14,"Two-day match, first day lost",provision,1920,1939,"If there is no play on the first day of a two-day match, the one-day-match follow-on rule applies (added 1919)."
+FOLLOWON.P15,Margin by days remaining after lost start,provision,1947,,"General rule: when the start is delayed by weather (1947) / when no play takes place on the first day (1980 on), the margin is that for a match of the number of days remaining."
+FOLLOWON.P16,First day of play counts as whole day,provision,2000,,"For the lost-day rule the day on which play first starts counts as a whole day, whatever the starting time."
+FOLLOWON.P17,Play has taken place once first over starts,provision,2000,,For the lost-day rule play has taken place as soon as the first over has started after the call of Play.
+FOLLOWON.P18,Applies only in two-innings matches,provision,1980,,The follow-on (the leading side's option) is stated to apply in a two-innings match (explicit from the 1980 Code).

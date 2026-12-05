@@ -1,0 +1,113 @@
+edition,node_id,relation,target,quote
+1884,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 54
+1884,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1890,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1890,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1890,FOLLOWON.P07,interacts,"Law 54 (Declaration, separate aspect: first allowed 1889)",
+1892,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1892,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1892,FOLLOWON.P07,interacts,"Law 54 (Declaration, separate aspect: first allowed 1889)",
+1896,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1896,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1896,FOLLOWON.P07,interacts,"Law 54 (Declaration, separate aspect: first allowed 1889)",
+1900,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1900,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1900,FOLLOWON.P07,interacts,"Law 54 (Declaration, separate aspect: first allowed 1889)",
+1902,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1902,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1902,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1906,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1906,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1906,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1908,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1908,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1908,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1910,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1910,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1910,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1911,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1911,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1911,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1913,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1913,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1913,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1914,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1914,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1914,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1914,FOLLOWON.P12,cross_reference,Laws 53 (follow-on) and 54 (declarations),Laws 53 and 54 shall apply as if the match were a two day match
+1914,FOLLOWON.P13,cross_reference,"Laws 53, 54 and One Day Matches Law 1","Laws 53, 54 and Law 1"
+1918,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1918,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1918,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1918,FOLLOWON.P12,cross_reference,Laws 53 (follow-on) and 54 (declarations),Laws 53 and 54 shall apply as if the match were a two day match
+1918,FOLLOWON.P13,cross_reference,"Laws 53, 54 and One Day Matches Law 1","Laws 53, 54 and Law 1"
+1920,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1920,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1920,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1920,FOLLOWON.P12,cross_reference,Laws 53 (follow-on) and 54 (declarations),Laws 53 and 54 shall apply as if the match were a two day match
+1920,FOLLOWON.P13,cross_reference,Law 54 (declarations) and One Day Matches Law 1,
+1920,FOLLOWON.P14,cross_reference,One Day Matches Law 1 (and Law 54 from 1923),
+1923,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1923,FOLLOWON,cross_reference,Alterations and additions to the Laws for matches overseas (For Australia only),(See special alterations which apply to cricket in Australia only.)
+1923,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1923,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1923,FOLLOWON.P12,cross_reference,Laws 53 (follow-on) and 54 (declarations),Laws 53 and 54 shall apply as if the match were a two day match
+1923,FOLLOWON.P13,cross_reference,Law 54 (declarations) and One Day Matches Law 1,
+1923,FOLLOWON.P14,cross_reference,One Day Matches Law 1 (and Law 54 from 1923),
+1932,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1932,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1932,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1932,FOLLOWON.P12,cross_reference,Laws 53 (follow-on) and 54 (declarations),Laws 53 and 54 shall apply as if the match were a two day match
+1932,FOLLOWON.P13,cross_reference,Law 54 (declarations) and One Day Matches Law 1,
+1932,FOLLOWON.P14,cross_reference,One Day Matches Law 1 (and Law 54 from 1923),
+1939,FOLLOWON,exception_to,Law 1 (The game: innings taken alternately),except in the case provided for in Law 53
+1939,FOLLOWON.P04,interacts,One Day Matches Law 2 (match decided on first innings unless played out),
+1939,FOLLOWON.P08,interacts,"Law 54 (Declarations, separate aspect)",
+1939,FOLLOWON.P12,cross_reference,Laws 53 (follow-on) and 54 (declarations),Laws 53 and 54 shall apply as if the match were a two day match
+1939,FOLLOWON.P13,cross_reference,Law 54 (declarations) and One Day Matches Law 1,
+1939,FOLLOWON.P14,cross_reference,One Day Matches Law 1 (and Law 54 from 1923),
+1947,FOLLOWON,exception_to,Law 13 (Innings: alternate innings),except in the case provided for in Law 14
+1947,FOLLOWON,interacts,Law 22 (The Result: unfinished match is a Draw),
+1947,FOLLOWON.P15,cross_reference,Laws 14 (Following Innings) and 15 (Declarations),Laws 14 and 15 shall apply
+1952,FOLLOWON,exception_to,Law 13 (Innings: alternate innings),except in the case provided for in Law 14
+1952,FOLLOWON,interacts,Law 22 (The Result: unfinished match is a Draw),
+1952,FOLLOWON.P15,cross_reference,Laws 14 (Following Innings) and 15 (Declarations),Laws 14 and 15 shall apply
+1962,FOLLOWON,exception_to,Law 13 (Innings: alternate innings),except in the case provided for in Law 14
+1962,FOLLOWON,interacts,Law 22 (The Result: unfinished match is a Draw),
+1962,FOLLOWON.P15,cross_reference,Law 14 (Following Innings),Law 14 shall apply
+1968,FOLLOWON,exception_to,Law 13 (Innings: alternate innings),except the case provided for in Law 14
+1968,FOLLOWON,interacts,Law 22 (The Result: unfinished match is a Draw),
+1968,FOLLOWON.P15,cross_reference,Law 14 (Following Innings),Law 14 shall apply
+1980,FOLLOWON,exception_to,Law 12 (Innings: alternate innings),except in the case provided for in Law 13
+1980,FOLLOWON,interacts,Law 21 (The Result),
+1992,FOLLOWON,exception_to,Law 12 (Innings: alternate innings),except in the case provided for in Law 13
+1992,FOLLOWON,interacts,Law 21 (The Result),
+2000,FOLLOWON,exception_to,Law 12 (Innings: alternate innings),except in the cases provided for in Law 13 (The followon) or Law 14.2 (Forfeiture of an innings)
+2000,FOLLOWON,interacts,Forfeiture of an innings (Law 14.2 / 15.2; separate aspect),
+2000,FOLLOWON,interacts,Law 21 (The Result),
+2000,FOLLOWON.P08,interacts,Law 10.1(e) (Insufficient time to complete rolling),"If a captain declares an innings closed, or forfeits an innings, or enforces the follow-on"
+2000,FOLLOWON.P08,interacts,Law 2.5 (Fielder absent or leaving the field: restriction carried into consecutive innings),"If, in the case of a follow-on or forfeiture, a side fields for two consecutive innings"
+2000,FOLLOWON.P11,cross_reference,Law 10.1(e) (Insufficient time to complete rolling),Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2000,FOLLOWON.P17,depends_on,Law 22.2 (Start of an over),See Law 22.2 (Start of an over).
+2008,FOLLOWON,exception_to,Law 12 (Innings: alternate innings),except in the cases provided for in Law 13 (The follow-on) or Law 14.2 (Forfeiture of an innings)
+2008,FOLLOWON,interacts,Forfeiture of an innings (Law 14.2 / 15.2; separate aspect),
+2008,FOLLOWON,interacts,Law 21 (The Result),
+2008,FOLLOWON.P08,interacts,Law 10.1(e) (Insufficient time to complete rolling),"If a captain declares an innings closed, or forfeits an innings, or enforces the follow-on"
+2008,FOLLOWON.P08,interacts,Law 2.5 (Fielder absent or leaving the field: restriction carried into consecutive innings),"If, in the case of a follow-on or forfeiture, a side fields for two consecutive innings"
+2008,FOLLOWON.P11,cross_reference,Law 10.1(e) (Insufficient time to complete rolling),Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2008,FOLLOWON.P17,depends_on,Law 22.2 (Start of an over),See Law 22.2 (Start of an over).
+2010,FOLLOWON,exception_to,Law 12 (Innings: alternate innings),except in the cases provided for in Law 13 (The follow-on) or in Law 14.2 (Forfeiture of an innings)
+2010,FOLLOWON,interacts,Forfeiture of an innings (Law 14.2 / 15.2; separate aspect),
+2010,FOLLOWON,interacts,Law 21 (The Result),
+2010,FOLLOWON.P08,interacts,Law 10.1(e) (Insufficient time to complete rolling),"If, when a captain declares an innings closed, or forfeits an innings, or enforces the follow-on"
+2010,FOLLOWON.P08,interacts,Law 2.5 (Fielder absent or leaving the field: restriction carried into consecutive innings),"If, in the case of a follow-on or forfeiture, a side fields for two consecutive innings"
+2010,FOLLOWON.P11,cross_reference,Law 10.1(e) (Insufficient time to complete rolling),Law 10.1(e) (Insufficient time to complete rolling) shall apply.
+2010,FOLLOWON.P17,depends_on,Law 22.2 (Start of an over),See Law 22.2 (Start of an over).
+2017,FOLLOWON,exception_to,Law 13 (Innings: alternate innings),except in the cases provided for in Law 14 (The follow-on) or in Law 15.2 (Forfeiture of an innings)
+2017,FOLLOWON,interacts,Forfeiture of an innings (Law 14.2 / 15.2; separate aspect),
+2017,FOLLOWON,interacts,Law 16 (The Result),
+2017,FOLLOWON.P17,depends_on,Law 17.2 (Start of an over),See Law 17.2 (Start of an over).
+2019,FOLLOWON,exception_to,Law 13 (Innings: alternate innings),except in the cases provided for in Law 14 (The follow-on) or in Law 15.2 (Forfeiture of an innings)
+2019,FOLLOWON,interacts,Forfeiture of an innings (Law 14.2 / 15.2; separate aspect),
+2019,FOLLOWON,interacts,Law 16 (The Result),
+2019,FOLLOWON.P17,depends_on,Law 17.2 (Start of an over),See Law 17.2 (Start of an over).

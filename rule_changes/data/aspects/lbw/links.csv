@@ -1,0 +1,179 @@
+edition,node_id,relation,target,quote
+1788,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1803,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1806,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)","shall not be put out, except by running out"
+1806,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1809,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1816,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)",shall not be put out except by running out
+1816,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1820,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)","shall not be put out, except by running out"
+1820,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1823,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)","shall not be put out, except by running out"
+1823,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1828,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)","shall not be put out, except by running out"
+1828,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1830,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)",shall not be put out except by running out
+1830,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1835,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)",shall not be put out except by running out
+1835,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1857,LBW.P01,interacts,"No-ball Law: a striker may play at a no-ball 'and shall not be put out, except by running out' (so no L.B.W. off a no-ball)",shall not be put out except by running out
+1857,LBW.P02,interacts,Leg-bye rule: ball first touching the striker's dress or person (except his hands) gives a leg bye,any part of the striker’s dress or person (except his hands)
+1857,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1884,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “no-ball,” unless he be"
+1884,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the striker shall not be out, excepting under laws 26, 27, 28, 29, and 30"
+1884,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the striker’s person (hand excepted)
+1884,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1890,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a ""no- ball,” unless he be"
+1890,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the striker shall not be out, excepting under Laws 26, 27, 28, 29, and 30"
+1890,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the striker’s person (hand excepted)
+1890,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1892,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “no-ball,” unless he be"
+1892,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the striker shall not be out, excepting under laws 26, 27, 28, 29, and 30"
+1892,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the striker’s person (hand excepted)
+1892,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1896,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “no-ball,” unless he be"
+1896,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the striker shall not be out, excepting under laws 26, 27, 28, 29, and 30"
+1896,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the striker’s person (hand excepted)
+1896,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1900,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30",not be out from a “no ball” unless he be
+1900,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1900,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the striker’s person (hand excepted)
+1900,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1902,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1902,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29, and 30"
+1902,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1902,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1906,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1906,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29, and 30"
+1906,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1906,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1908,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1908,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29, and 30"
+1908,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1908,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1910,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1910,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29, and 30"
+1910,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1910,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1911,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1911,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29, and 30"
+1911,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1911,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1913,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1913,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1913,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1913,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1914,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1914,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1914,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1914,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1918,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1918,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1918,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1918,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1920,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1920,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1920,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1920,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1923,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1923,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1923,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker’s person (hand excepted)
+1923,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1932,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Ball,” unless he be"
+1932,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1932,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker's person (hand excepted)
+1932,LBW.P06,interacts,Law 25 (Hit wicket): hat falling on the wicket while playing at the ball is out Hit wicket,"If while playing at the ball, but not otherwise, the Striker’s hat or cap fell on the wicket"
+1932,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1939,LBW.P01,interacts,"Law 16 (No ball): striker not out from a no-ball except run out or Laws 26, 27, 29, 30","not be out from a “No Bail,” unless he be"
+1939,LBW.P01,exception_to,"Law 42 (Wicket-keeper): if the keeper takes the ball before it passes the wicket, incommodes the striker or is before the wicket, the striker shall not be out except under Laws 26-30 (no L.B.W.)","the Striker shall not be out, excepting under Laws 26, 27, 28, 29 and 30"
+1939,LBW.P02,interacts,Law 17 (Bye and leg-bye): leg-bye when the ball touches the striker's person (hand excepted),any part of the Striker's person (hand excepted)
+1939,LBW.P02,depends_on,definition of 'person' includes dress: LBW.P05 (Law 24 Note (f)),
+1939,LBW.P18,cross_reference,Law 27 (Hit the ball twice),(See Law 27
+1939,LBW.P21,interacts,Laws on umpires: each umpire decides at his own wicket; L.B.W. is the bowler's-end umpire's decision,
+1947,LBW.P01,interacts,Law 27 (ball not dead on No ball): striker out from a no-ball only under Law 37 (hit twice); either batsman run out or out under Laws 36 (handled) or 40 (obstructing) - not L.B.W.,Striker shall be out from a “No Ball” if he break Law 37
+1947,LBW.P01,exception_to,"Law 43 (Wicket-keeper): if he contravenes the Law the striker shall not be out except under Laws 36, 37, 40 and 41 (no L.B.W.)","Should the Wicket-keeper contravene this Law, the Striker shall not be out except under Laws 36, 37, 40"
+1947,LBW.P02,interacts,Law 30 (Bye and leg bye): leg bye when the ball touches the striker's dress or person except his hand,any part of the Striker’s dress or person except his hand
+1947,LBW.P02,depends_on,Law 31 Note 5 ('person' includes dress/equipment): LBW.P05,
+1947,LBW.P18,depends_on,"Law 36 Note 1 (hand holding the bat is part of the bat for Laws 36, 37, 39): LBW.P26",
+1947,LBW.P26,cross_reference,"Law 39 (L.B.W.), with Laws 36 (Handled the ball) and 37 (Hit the ball twice)","for the purposes of Laws 36, 37 and 39"
+1952,LBW.P01,interacts,Law 27 (ball not dead on No ball): striker out from a no-ball only under Law 37 (hit twice); either batsman run out or out under Laws 36 (handled) or 40 (obstructing) - not L.B.W.,Striker shall be out from a “No Ball” if he break Law 37
+1952,LBW.P01,exception_to,"Law 43 (Wicket-keeper): if he contravenes the Law the striker shall not be out except under Laws 36, 37, 40 and 41 (no L.B.W.)","Should the Wicket-keeper contravene this Law, the Striker shall not be out except under Laws 36, 37, 40"
+1952,LBW.P02,interacts,Law 30 (Bye and leg bye): leg bye when the ball touches the striker's dress or person except his hand,any part of the Striker's dress or person except his hand
+1952,LBW.P02,depends_on,Law 31 Note 5 ('person' includes dress/equipment): LBW.P05,
+1952,LBW.P05,depends_on,Law 25 Note 4 (definition of 'dress'),"as defined in Law 25, Note 4"
+1952,LBW.P18,depends_on,"Law 36 Note 1 (hand holding the bat is part of the bat for Laws 36, 37, 39): LBW.P26",
+1952,LBW.P25,exception_to,Law 34 (Bowled) takes precedence over Law 39 (L.B.W.),might be justified under Law 39 L.B.W
+1952,LBW.P26,cross_reference,"Law 39 (L.B.W.), with Laws 36 (Handled the ball) and 37 (Hit the ball twice)","for the purposes of Laws 36, 37, and 39"
+1962,LBW.P01,interacts,Law 27 (ball not dead on No ball): striker out from a no-ball only under Law 37 (hit twice); either batsman run out or out under Laws 36 (handled) or 40 (obstructing) - not L.B.W.,Striker shall be out from a “No Ball” if he break Law 37
+1962,LBW.P01,exception_to,"Law 43 (Wicket-keeper): if he contravenes the Law the striker shall not be out except under Laws 36, 37, 40 and 41 (no L.B.W.)","Should the Wicket-keeper contravene this Law, the Striker shall not be out except under Laws 36, 37, 40"
+1962,LBW.P02,interacts,Law 30 (Bye and leg bye): leg bye when the ball touches the striker's dress or person except his hand holding the bat,dress or person except his hand holding the bat
+1962,LBW.P02,depends_on,Law 31 Note 5 ('person' includes dress/equipment): LBW.P05,
+1962,LBW.P05,depends_on,Law 25 Note 4 (definition of 'dress'),"as defined in Law 25, Note 4"
+1962,LBW.P18,depends_on,"Law 36 Note 1 (hand holding the bat is part of the bat for Laws 36, 37, 39): LBW.P26",
+1962,LBW.P25,exception_to,Law 34 (Bowled) takes precedence over Law 39 (L.B.W.),might be justified under Law 39 L.B.W
+1962,LBW.P26,cross_reference,"Law 39 (L.B.W.), with Laws 36 (Handled the ball) and 37 (Hit the ball twice)","for the purposes of Laws 36, 37, and 39"
+1968,LBW.P01,interacts,Law 27 (ball not dead on No ball): striker out from a no-ball only under Law 37 (hit twice); either batsman run out or out under Laws 36 (handled) or 40 (obstructing) - not L.B.W.,Striker shall be out from a “ No Ball ” if he break Law 37
+1968,LBW.P01,exception_to,"Law 43 (Wicket-keeper): if he contravenes the Law the striker shall not be out except under Laws 36, 37, 40 and 41 (no L.B.W.)","Should the Wicket-keeper contravene this Law, the Striker shall not be out except under Laws 36, 37, 40"
+1968,LBW.P02,interacts,Law 30 (Bye and leg bye): leg bye when the ball touches the striker's dress or person except his hand holding the bat,dress or person except his hand holding the bat
+1968,LBW.P02,depends_on,Law 31 Note 5 ('person' includes dress/equipment): LBW.P05,
+1968,LBW.P05,depends_on,Law 25 Note 4 (definition of 'dress'),"as defined in Law 25, Note 4"
+1968,LBW.P18,depends_on,"Law 36 Note 1 (hand holding the bat is part of the bat for Laws 36, 37, 39): LBW.P26",
+1968,LBW.P25,exception_to,Law 34 (Bowled) takes precedence over Law 39 (L.B.W.),might be justified under Law 39 L.B.W
+1968,LBW.P26,cross_reference,"Law 39 (L.B.W.), with Laws 36 (Handled the ball) and 37 (Hit the ball twice)","for the purposes of Laws 36, 37, and 39"
+1980,LBW.P01,exception_to,"Law 40.2 (Restriction on actions of the wicket-keeper): if the keeper interferes with the striker's right to play the ball, the striker shall not be out except under Laws 33, 34, 37, 38 (no L.B.W.)","the Striker shall not be out, except under Laws 33"
+1980,LBW.P02,interacts,"Law 26 (Bye and leg bye): leg bye when the ball is deflected by the striker's dress or person, except a hand holding the bat","deflected by the Striker’s dress or person, except a hand holding the bat"
+1980,LBW.P24,interacts,"Law 24.10 (Out from a No ball): striker out only for hitting the ball twice (Law 34); run out, handled, obstructing for either batsman",The Striker shall be out from a no ball if he breaks Law 34
+1980,LBW.P24,depends_on,Law 24 (No ball),
+1980,LBW.P24,interacts,"Law 25.7 (Out from a Wide): only Hit wicket, Stumped, Run out, Handled, Obstructing",out from a wide ball if he breaks Law 35
+1980,LBW.P25,exception_to,Law 30 (Bowled) takes precedence over Law 36,would be justified under Law 36 (Leg Before Wicket)
+1992,LBW.P01,exception_to,"Law 40.2 (Restriction on actions of the wicket-keeper): if the keeper interferes with the striker's right to play the ball, the striker shall not be out except under Laws 33, 34, 37, 38 (no L.B.W.)","the Striker shall not be out, except under Laws 33"
+1992,LBW.P02,interacts,"Law 26 (Bye and leg bye): leg bye when the ball is deflected by the striker's dress or person, except a hand holding the bat","deflected by the Striker’s dress or person, except a hand holding the bat"
+1992,LBW.P24,interacts,"Law 24.10 (Out from a No ball): striker out only for hitting the ball twice (Law 34); run out, handled, obstructing for either batsman",The Striker shall be out from a no ball if he breaks Law 34
+1992,LBW.P24,depends_on,Law 24 (No ball),
+1992,LBW.P24,interacts,"Law 25.7 (Out from a Wide): only Hit wicket, Stumped, Run out, Handled, Obstructing",out from a wide ball if he breaks Law 35
+1992,LBW.P25,exception_to,Law 30 (Bowled) takes precedence over Law 36,would be justified under Law 36 (Leg Before Wicket)
+2000,LBW.P01,exception_to,"Law 40.2 (Restriction on actions of the wicket-keeper): if the keeper interferes with the striker's right to play the ball, the striker shall not be out except under Laws 33, 34, 37, 38 (no L.B.W.)","the striker shall not be out, except under Laws 33"
+2000,LBW.P02,interacts,Law 26 (Bye and leg bye): leg bye when the ball strikes the striker's person (not his bat),"If the ball, not having previously touched the striker’s bat, strikes his person"
+2000,LBW.P02,depends_on,Appendix D (definition of Person): LBW.P05,
+2000,LBW.P04,interacts,Law 33 (Handled the ball): wilful use of a hand not holding the bat,
+2000,LBW.P18,depends_on,Law 6.3 (hand or glove holding the bat counts as bat): LBW.P03,
+2000,LBW.P24,depends_on,Law 24 (No ball),
+2000,LBW.P24,interacts,Law 24.15 (Out from a No ball) / Law 25.8 (Out from a Wide): L.B.W. impossible off a No ball or Wide,
+2000,LBW.P25,exception_to,Law 30.2 (Bowled to take precedence),
+2008,LBW.P02,interacts,Law 26 (Bye and leg bye): leg bye when the ball strikes the striker's person (not his bat),If a ball delivered by the bowler first strikes the person of the striker
+2008,LBW.P02,depends_on,Appendix D (definition of Person): LBW.P05,
+2008,LBW.P04,interacts,Law 33 (Handled the ball): wilful use of a hand not holding the bat,
+2008,LBW.P18,depends_on,Law 6.3 (hand or glove holding the bat counts as bat): LBW.P03,
+2008,LBW.P24,depends_on,Law 24 (No ball),
+2008,LBW.P24,interacts,Law 24.15 (Out from a No ball) / Law 25.8 (Out from a Wide): L.B.W. impossible off a No ball or Wide,
+2008,LBW.P24,interacts,"Law 40 (Wicket-keeper): a keeper's contravention is called No ball (also so in Law 40.1 since 1980), so L.B.W. is excluded through LBW.P24; the separate not-out clause of 1980-2000 is gone",In the event of the wicket-keeper contravening this Law
+2008,LBW.P25,exception_to,Law 30.2 (Bowled to take precedence),
+2010,LBW.P02,interacts,Law 26 (Bye and leg bye): leg bye when the ball strikes the striker's person (not his bat),If a ball delivered by the bowler first strikes the person of the striker
+2010,LBW.P02,depends_on,Appendix D (definition of Person): LBW.P05,
+2010,LBW.P04,interacts,Law 33 (Handled the ball): wilful use of a hand not holding the bat,
+2010,LBW.P10,cross_reference,Appendix D (definitions: off side),delivery. See Appendix D
+2010,LBW.P18,depends_on,Law 6.3 (hand or glove holding the bat counts as bat): LBW.P03,
+2010,LBW.P24,depends_on,Law 24 (No ball),
+2010,LBW.P24,interacts,Law 24.15 (Out from a No ball) / Law 25.8 (Out from a Wide): L.B.W. impossible off a No ball or Wide,
+2010,LBW.P24,interacts,"Law 40 (Wicket-keeper): a keeper's contravention is called No ball (also so in Law 40.1 since 1980), so L.B.W. is excluded through LBW.P24; the separate not-out clause of 1980-2000 is gone",In the event of the wicket-keeper contravening this Law
+2010,LBW.P25,exception_to,Law 30.2 (Bowled to take precedence),
+2017,LBW.P01,interacts,Law 18.11 (Batsman returning to original end): not-out batsman returns after an LBW dismissal,18.11.1.5 LBW
+2017,LBW.P02,interacts,Law 23 (Bye and leg bye): leg bye when the ball first strikes the person of the striker,If a ball delivered by the bowler first strikes the person of the striker
+2017,LBW.P02,depends_on,Appendix A.12 (The person): LBW.P05,
+2017,LBW.P04,interacts,"Law 37 (Obstructing the field), incl. handling the ball with a hand not holding the bat",
+2017,LBW.P10,cross_reference,Appendix A.13 (off side / leg side),for that delivery. See Appendix A.13
+2017,LBW.P18,depends_on,Law 5.6 (hand or glove counts as part of bat): LBW.P03,
+2017,LBW.P24,depends_on,Law 21 (No ball),
+2017,LBW.P24,interacts,Law 21.18 (Out from a No ball) / Law 22.9 (Out from a Wide),
+2017,LBW.P24,interacts,"Law 27 (Wicket-keeper): a keeper's contravention is called No ball (Law 27.3), excluding L.B.W. through LBW.P24",In the event of the wicket-keeper contravening this Law
+2017,LBW.P25,exception_to,Law 32.2 (Bowled to take precedence),
+2019,LBW.P01,interacts,Law 18.11 (Batsman returning to original end): not-out batsman returns after an LBW dismissal,18.11.1.5 LBW
+2019,LBW.P02,interacts,Law 23 (Bye and leg bye): leg bye when the ball first strikes the person of the striker,If a ball delivered by the bowler first strikes the person of the striker
+2019,LBW.P02,depends_on,Appendix A.12 (The person): LBW.P05,
+2019,LBW.P04,interacts,"Law 37 (Obstructing the field), incl. handling the ball with a hand not holding the bat",
+2019,LBW.P10,cross_reference,Appendix A.13 (off side / leg side),for that delivery. See Appendix A.13
+2019,LBW.P18,depends_on,Law 5.6 (hand or glove counts as part of bat): LBW.P03,
+2019,LBW.P24,depends_on,Law 21 (No ball),
+2019,LBW.P24,interacts,Law 21.18 (Out from a No ball) / Law 22.9 (Out from a Wide),
+2019,LBW.P24,interacts,"Law 27 (Wicket-keeper): a keeper's contravention is called No ball (Law 27.3), excluding L.B.W. through LBW.P24",In the event of the wicket-keeper contravening this Law
+2019,LBW.P25,exception_to,Law 32.2 (Bowled to take precedence),

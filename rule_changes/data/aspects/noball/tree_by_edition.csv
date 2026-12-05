@@ -1,0 +1,1164 @@
+edition,node_id,parent_id,printed_location,quote,status
+1752,NOBALL,,,,new
+1752,NOBALL.C02,NOBALL,,,new
+1752,NOBALL.P13,NOBALL.C02,The Laws for the Bowlers,"The bowler must deliver the ball, with one foot behind the crease, even with the wicket",new
+1752,NOBALL.P14,NOBALL.P13,The Laws for the Bowlers,"If he delivers the ball with his hinder foot over the bowling-crease, the umpire shall call no ball",new
+1752,NOBALL.P15,NOBALL.P14,The Laws for the Bowlers,"which he shall do without being ask'd, and no person shall have the right to ask him",new
+1752,NOBALL.P62,NOBALL.P14,The Laws for the Bowlers,"though she be struck, or the player is bowled out",new
+1755,NOBALL,,,,unchanged
+1755,NOBALL.C02,NOBALL,,,unchanged
+1755,NOBALL.P13,NOBALL.C02,Laws for the Bowlers,"The Bowler must deliver the Ball, with one Foot behind the Crease, even with the Wicket",unchanged
+1755,NOBALL.P14,NOBALL.P13,Laws for the Bowlers,"If he delivers the Ball, with his hinder Foot over the Bowling-Crease, the Umpire shall call no Ball",unchanged
+1755,NOBALL.P15,NOBALL.P14,Laws for the Bowlers,"which he shall do without being ask'd, and no Person shall have any Right to question him",modified
+1755,NOBALL.P62,NOBALL.P14,Laws for the Bowlers,"tho' it be struck, or the Player be bowl'd out",modified
+1774,NOBALL,,,,unchanged
+1774,NOBALL.C02,NOBALL,,,unchanged
+1774,NOBALL.P13,NOBALL.C02,The Bowler,"Must deliver the ball with one foot behind the bowling-crease, and within the return-crease",modified
+1774,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"But if the bowler's foot is not behind the bowling-crease, and within the return-crease, when he delivers the ball",modified
+1774,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"the umpire, un-asked, must call no ball",modified
+1785,NOBALL,,,,unchanged
+1785,NOBALL.C02,NOBALL,,,unchanged
+1785,NOBALL.P13,NOBALL.C02,The Bowler,"deliver the Ball with one Foot behind the Bowling Crease, and within the Return Crease",unchanged
+1785,NOBALL.P14,NOBALL.P13,Laws for the Umpires,foot is not behind the Bowling Crease and within the Return Crease when he delivers the Ball,unchanged
+1785,NOBALL.P15,NOBALL.P14,Laws for the Umpires,the Umpires unasked must call No Ball,unchanged
+1786,NOBALL,,,,unchanged
+1786,NOBALL.C02,NOBALL,,,unchanged
+1786,NOBALL.P13,NOBALL.C02,The Bowler,"deliver the Ball with one Foot behind the Bowling Crease, and within the Return Crease",unchanged
+1786,NOBALL.P14,NOBALL.P13,Laws for the Umpires,foot is not behind the Bowling Crease and within the Return Crease when he delivers the Ball,unchanged
+1786,NOBALL.P15,NOBALL.P14,Laws for the Umpires,the Umpire unasked must call No Ball,unchanged
+1788,NOBALL,,,,unchanged
+1788,NOBALL.C02,NOBALL,,,unchanged
+1788,NOBALL.P13,NOBALL.C02,The Bowler,deliver the ball with one foot behind the bowling crease,unchanged
+1788,NOBALL.P14,NOBALL.P13,Laws for the Umpires,foot is not behind the Bowling Crease and within the Return Crease when he delivers the Ball,unchanged
+1788,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call No Ball",unchanged
+1803,NOBALL,,,,unchanged
+1803,NOBALL.C02,NOBALL,,,unchanged
+1803,NOBALL.P13,NOBALL.C02,The Bowler,"deliver the ball with one foot be-hind the bowling-crease, and within the",unchanged
+1803,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"foot is not be-hind the bowling-crease, and within the return-crease, when he delivers the ball",unchanged
+1803,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call 'no ball.'",unchanged
+1806,NOBALL,,,,unchanged
+1806,NOBALL.C01,NOBALL,,,new
+1806,NOBALL.C02,NOBALL,,,unchanged
+1806,NOBALL.C10,NOBALL,,,new
+1806,NOBALL.P01,NOBALL.C01,The Bowler,"The Ball must be bowled underhand, and delivered with the hand below the elbow.",new
+1806,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1806,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"foot is not behind the bowling-crease, and within the return-crease, when he delivers the",unchanged
+1806,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call no ball",unchanged
+1806,NOBALL.P48,NOBALL.C10,The Bowler,"If the Bowler bowls a No Ball, the Striker may play at it, and be allowed all the runs he can get",new
+1806,NOBALL.P63,NOBALL,The Bowler,"and shall not be put out, except by running out",new
+1809,NOBALL,,,,unchanged
+1809,NOBALL.C02,NOBALL,,,unchanged
+1809,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1809,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"foot is not behind the bowling-crease, and within the return-crease, when he delivers the",unchanged
+1809,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked call no ball",unchanged
+1816,NOBALL,,,,unchanged
+1816,NOBALL.C01,NOBALL,,,new
+1816,NOBALL.C02,NOBALL,,,unchanged
+1816,NOBALL.C10,NOBALL,,,new
+1816,NOBALL.P01,NOBALL.C01,The Bowler,"delivered underhand, with the hand below the elbow",new
+1816,NOBALL.P02,NOBALL.C01,The Bowler,The ball must be bowled (not thrown or jerked),new
+1816,NOBALL.P03,NOBALL.P02,The Bowler,"But if the ball be jerked, or the arm extended from the body horizontally, and any part of the hand be uppermost",new
+1816,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1816,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"foot is not behind the bowling-crease, and within the return-crease, when he delivers the",unchanged
+1816,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked call no ball",unchanged
+1816,NOBALL.P48,NOBALL.C10,The Bowler (1828: Law 13),"the Striker may play at it, and be allowed all the runs he can get",new
+1816,NOBALL.P63,NOBALL,The Bowler (1828: Law 13),shall not be put out except by running out,new
+1820,NOBALL,,,,unchanged
+1820,NOBALL.C01,NOBALL,,,unchanged
+1820,NOBALL.C02,NOBALL,,,unchanged
+1820,NOBALL.C10,NOBALL,,,unchanged
+1820,NOBALL.P01,NOBALL.C01,The Bowler,"delivered, underhand, with the Hand below the Elbow",unchanged
+1820,NOBALL.P02,NOBALL.C01,The Bowler,The ball must be bowled (not thrown or jerked),unchanged
+1820,NOBALL.P03,NOBALL.P02,The Bowler,"But if the Ball be jerked, or the arm extended from the body Horizontally, and any part of the back of the hand be uppermost",modified
+1820,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1820,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"foot is not behind the bowling-crease, and within the return-crease, when he delivers the",unchanged
+1820,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call",unchanged
+1820,NOBALL.P48,NOBALL.C10,The Bowler (1828: Law 13),"the Striker may play at it, and be allowed all the runs he can get",unchanged
+1820,NOBALL.P63,NOBALL,The Bowler (1828: Law 13),shall not be put out except by running out,unchanged
+1823,NOBALL,,,,unchanged
+1823,NOBALL.C01,NOBALL,,,unchanged
+1823,NOBALL.C02,NOBALL,,,unchanged
+1823,NOBALL.C10,NOBALL,,,unchanged
+1823,NOBALL.P01,NOBALL.C01,The Bowler,"delivered, underhand, with the Hand below the Elbow",unchanged
+1823,NOBALL.P02,NOBALL.C01,The Bowler,"The Ball must be bowled (not thrown, nor jerked)",unchanged
+1823,NOBALL.P03,NOBALL.P02,The Bowler,"But if the Ball be jerked, or the arm extended from the body Horizontally, and any part of the back of the hand be uppermost",unchanged
+1823,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1823,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"But if the Bowler's Foot be not behind the Bowling crease, (within the return crease) when he shall deliver the Ball",modified
+1823,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call",unchanged
+1823,NOBALL.P48,NOBALL.C10,The Bowler (1828: Law 13),"the Striker may play at it, and be allowed all the runs he can get",unchanged
+1823,NOBALL.P63,NOBALL,The Bowler (1828: Law 13),shall not be put out except by running out,unchanged
+1828,NOBALL,,,,unchanged
+1828,NOBALL.C01,NOBALL,,,unchanged
+1828,NOBALL.C02,NOBALL,,,unchanged
+1828,NOBALL.C10,NOBALL,,,unchanged
+1828,NOBALL.P01,NOBALL.C01,Law 10,delivered underhand with the hand below the elbow,unchanged
+1828,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled (not thrown nor jerked),unchanged
+1828,NOBALL.P03,NOBALL.P02,Law 10,"But if the ball be jerked or the arm extended from the body horizontally, and any part of the back of the hand be uppermost",unchanged
+1828,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1828,NOBALL.P14,NOBALL.P13,Law 41 (Umpires),"if the bowler's foot be not behind the bowling-crease, and within the return-crease, when he shall deliver the ball",modified
+1828,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call",unchanged
+1828,NOBALL.P48,NOBALL.C10,The Bowler (1828: Law 13),"the Striker may play at it, and be allowed all the runs he can get",unchanged
+1828,NOBALL.P63,NOBALL,The Bowler (1828: Law 13),shall not be put out except by running out,unchanged
+1830,NOBALL,,,,unchanged
+1830,NOBALL.C01,NOBALL,,,unchanged
+1830,NOBALL.C02,NOBALL,,,unchanged
+1830,NOBALL.C10,NOBALL,,,unchanged
+1830,NOBALL.P01,NOBALL.C01,The Bowler,"The ball must be bowled under-hand, and delivered with the hand below the elbow.",modified
+1830,NOBALL.P13,NOBALL.C02,The Bowler (1828: Law 9),deliver the ball with one foot behind the bowling crease,unchanged
+1830,NOBALL.P14,NOBALL.P13,Laws for the Umpires,"foot is not be-hind the bowling-crease, and within the return-crease, when he delivers the ball",modified
+1830,NOBALL.P15,NOBALL.P14,Laws for the Umpires,"they must, unasked, call no ball",unchanged
+1830,NOBALL.P48,NOBALL.C10,The Bowler (1828: Law 13),"the Striker may play at it, and be allowed all the runs he can get",unchanged
+1830,NOBALL.P63,NOBALL,The Bowler (1828: Law 13),shall not be put out except by running out,unchanged
+1835,NOBALL,,,,unchanged
+1835,NOBALL.C01,NOBALL,,,unchanged
+1835,NOBALL.C02,NOBALL,,,unchanged
+1835,NOBALL.C09,NOBALL,,,new
+1835,NOBALL.C10,NOBALL,,,unchanged
+1835,NOBALL.C12,NOBALL,,,new
+1835,NOBALL.P01,NOBALL.C01,Law 10,and the hand must not be above the shoulder in delivery,modified
+1835,NOBALL.P02,NOBALL.C01,Law 10,"The ball must be bowled, not thrown or jerked",new
+1835,NOBALL.P03,NOBALL.P02,Law 10,whenever the bowler shall so closely infringe on this rule in either of the above particulars as to make it difficult for the umpire at the bowler's wicket to judge,new
+1835,NOBALL.P13,NOBALL.C02,Law 9 (The Bowler),"Shall deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",modified
+1835,NOBALL.P14,NOBALL.P13,Law 40 (Umpires),"if one of the bowler's feet be not on the ground behind the bowling crease, and within the return crease when he shall deliver the ball, the umpire at his wicket",modified
+1835,NOBALL.P15,NOBALL.P14,Law 40 (Umpires),the umpire at his wicket unasked must call No Ball,modified
+1835,NOBALL.P43,NOBALL.C09,Law 45,The umpire must take especial care to call No Ball instantly upon delivery,new
+1835,NOBALL.P48,NOBALL.C10,Law 13,"If the bowler deliver a No Ball or a Wide Ball, the striker shall be allowed as many runs as he can get",modified
+1835,NOBALL.P50,NOBALL.C10,Law 13,"In the event of no run being obtained by any other means, then one run shall be added to the score",new
+1835,NOBALL.P59,NOBALL.C12,Law 13,"The names of the bowlers who bowl Wide Balls, or No Balls, in future to be placed on the score",new
+1835,NOBALL.P63,NOBALL,Law 13,he shall not be put out except by running out,unchanged
+1857,NOBALL,,,,unchanged
+1857,NOBALL.C01,NOBALL,,,unchanged
+1857,NOBALL.C02,NOBALL,,,unchanged
+1857,NOBALL.C09,NOBALL,,,unchanged
+1857,NOBALL.C10,NOBALL,,,unchanged
+1857,NOBALL.C12,NOBALL,,,unchanged
+1857,NOBALL.P01,NOBALL.C01,Law 10,and the hand must not be above the shoulder in delivery,unchanged
+1857,NOBALL.P02,NOBALL.C01,Law 10,"The ball must be bowled, not thrown or jerked",unchanged
+1857,NOBALL.P03,NOBALL.P02,Law 10,whenever the bowler shall so closely infringe on this rule in either of the above particulars as to make it difficult for the umpire at the bowler's wicket to judge,unchanged
+1857,NOBALL.P13,NOBALL.C02,Law 9 (The Bowler),"Shall deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1857,NOBALL.P14,NOBALL.P13,Law 40 (Umpires),"if one of the bowler's feet be not on the ground behind the bowling crease, and within the return crease when he shall deliver the ball, the umpire at his wicket",unchanged
+1857,NOBALL.P15,NOBALL.P14,Law 40 (Umpires),the umpire at his wicket unasked must call No Ball,unchanged
+1857,NOBALL.P43,NOBALL.C09,Law 45,The umpire must take especial care to call No Ball instantly upon delivery,unchanged
+1857,NOBALL.P48,NOBALL.C10,Law 13,"If the bowler deliver a No Ball or a Wide Ball, the striker shall be allowed as many runs as he can get",unchanged
+1857,NOBALL.P50,NOBALL.C10,Law 13,"In the event of no run being obtained by any other means, then one run shall be added to the score",unchanged
+1857,NOBALL.P59,NOBALL.C12,Law 13,"The names of the bowlers who bowl Wide Balls, or No Balls, in future to be placed on the score",unchanged
+1857,NOBALL.P63,NOBALL,Law 13,he shall not be put out except by running out,unchanged
+1884,NOBALL,,,,unchanged
+1884,NOBALL.C01,NOBALL,,,unchanged
+1884,NOBALL.C02,NOBALL,,,unchanged
+1884,NOBALL.C04,NOBALL,,,new
+1884,NOBALL.C09,NOBALL,,,unchanged
+1884,NOBALL.C10,NOBALL,,,unchanged
+1884,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,modified
+1884,NOBALL.P03,NOBALL.P02,Law 10,"if thrown or jerked, the umpire shall call",modified
+1884,NOBALL.P04,NOBALL.C01,Law 48,"If the umpire at the bowler's end be not satisfied of the absolute fairness of the delivery of any ball, he shall call",new
+1884,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",moved
+1884,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",modified
+1884,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the bowler throw at that wicket and any run result, it shall be scored",new
+1884,NOBALL.P43,NOBALL.C09,Law 49 (1890-1896: 48a/48),The umpire shall take especial care to call No-ball instantly upon delivery,modified
+1884,NOBALL.P48,NOBALL.C10,Law 16,"The striker may hit a no-ball, and what-ever runs result shall be added to his score",modified
+1884,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,modified
+1884,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,new
+1884,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,new
+1884,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",modified
+1890,NOBALL,,,,unchanged
+1890,NOBALL.C01,NOBALL,,,unchanged
+1890,NOBALL.C02,NOBALL,,,unchanged
+1890,NOBALL.C04,NOBALL,,,unchanged
+1890,NOBALL.C09,NOBALL,,,unchanged
+1890,NOBALL.C10,NOBALL,,,unchanged
+1890,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1890,NOBALL.P03,NOBALL.P02,Law 10,"if thrown or jerked, the umpire shall call",unchanged
+1890,NOBALL.P04,NOBALL.C01,Law 48,"If the umpire at the bowler's end be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1890,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1890,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1890,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the bowler throw at that wicket and any run result, it shall be scored",unchanged
+1890,NOBALL.P43,NOBALL.C09,Law 49 (1890-1896: 48a/48),The umpire shall take especial care to call No-ball instantly upon delivery,unchanged
+1890,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1890,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1890,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1890,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1890,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1892,NOBALL,,,,unchanged
+1892,NOBALL.C01,NOBALL,,,unchanged
+1892,NOBALL.C02,NOBALL,,,unchanged
+1892,NOBALL.C04,NOBALL,,,unchanged
+1892,NOBALL.C09,NOBALL,,,unchanged
+1892,NOBALL.C10,NOBALL,,,unchanged
+1892,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1892,NOBALL.P03,NOBALL.P02,Law 10,"if thrown or jerked, the umpire shall call",unchanged
+1892,NOBALL.P04,NOBALL.C01,Law 48,"If the umpire at the bowler's end be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1892,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1892,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1892,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the bowler throw at that wicket and any run result, it shall be scored",unchanged
+1892,NOBALL.P43,NOBALL.C09,Law 49 (1890-1896: 48a/48),The umpire shall take especial care to call No-ball instantly upon delivery,unchanged
+1892,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1892,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1892,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1892,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1892,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1896,NOBALL,,,,unchanged
+1896,NOBALL.C01,NOBALL,,,unchanged
+1896,NOBALL.C02,NOBALL,,,unchanged
+1896,NOBALL.C04,NOBALL,,,unchanged
+1896,NOBALL.C09,NOBALL,,,unchanged
+1896,NOBALL.C10,NOBALL,,,unchanged
+1896,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1896,NOBALL.P03,NOBALL.P02,Law 10,"if thrown or jerked, the umpire shall call",unchanged
+1896,NOBALL.P04,NOBALL.C01,Law 48,"If the umpire at the bowler's end be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1896,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1896,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1896,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the bowler throw at that wicket and any run result, it shall be scored",unchanged
+1896,NOBALL.P43,NOBALL.C09,Law 49 (1890-1896: 48a/48),The umpire shall take especial care to call No-ball instantly upon delivery,unchanged
+1896,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1896,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1896,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1896,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1896,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1900,NOBALL,,,,unchanged
+1900,NOBALL.C01,NOBALL,,,unchanged
+1900,NOBALL.C02,NOBALL,,,unchanged
+1900,NOBALL.C04,NOBALL,,,unchanged
+1900,NOBALL.C09,NOBALL,,,unchanged
+1900,NOBALL.C10,NOBALL,,,unchanged
+1900,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1900,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,modified
+1900,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",modified
+1900,NOBALL.P05,NOBALL.P04,Instructions to Umpires,"special attention of umpires is called to this law, which directs them to call no ball unless abso-lutely satisfied of the fairness of the delivery",new
+1900,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1900,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1900,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the bowler throw at the wicket and any run result, it shall be scored",unchanged
+1900,NOBALL.P43,NOBALL.C09,Law 48b,The umpire shall take special care to call no ball instantly upon delivery,unchanged
+1900,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1900,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1900,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1900,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1900,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1902,NOBALL,,,,unchanged
+1902,NOBALL.C01,NOBALL,,,unchanged
+1902,NOBALL.C02,NOBALL,,,unchanged
+1902,NOBALL.C03,NOBALL,,,new
+1902,NOBALL.C04,NOBALL,,,unchanged
+1902,NOBALL.C09,NOBALL,,,unchanged
+1902,NOBALL.C10,NOBALL,,,unchanged
+1902,NOBALL.C12,NOBALL,,,new
+1902,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1902,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1902,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1902,NOBALL.P05,NOBALL.P04,Instructions to Umpires,"The special attention of Umpires is called to this Law, which directs them to call",unchanged
+1902,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,bowl round and over the wicket in the some over; but he should give the batsman an opportunity of taking a fresh guard,new
+1902,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1902,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1902,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,new
+1902,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,new
+1902,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,new
+1902,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,new
+1902,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,new
+1902,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1902,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1902,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,new
+1902,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,new
+1902,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1902,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1902,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,new
+1902,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,new
+1902,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1902,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1902,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,new
+1902,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",new
+1902,NOBALL.P60,NOBALL.C12,Notes on Law 13,arc recorded in their proper place on the score sheet,new
+1902,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1906,NOBALL,,,,unchanged
+1906,NOBALL.C01,NOBALL,,,unchanged
+1906,NOBALL.C02,NOBALL,,,unchanged
+1906,NOBALL.C03,NOBALL,,,unchanged
+1906,NOBALL.C04,NOBALL,,,unchanged
+1906,NOBALL.C09,NOBALL,,,unchanged
+1906,NOBALL.C10,NOBALL,,,unchanged
+1906,NOBALL.C12,NOBALL,,,unchanged
+1906,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1906,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1906,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1906,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1906,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1906,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1906,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1906,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1906,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1906,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1906,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1906,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1906,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1906,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1906,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1906,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1906,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1906,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1906,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1906,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1906,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1906,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1906,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1906,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1906,NOBALL.P60,NOBALL.C12,Notes on Law 13,are recorded in their proper place on the score sheet,unchanged
+1906,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1908,NOBALL,,,,unchanged
+1908,NOBALL.C01,NOBALL,,,unchanged
+1908,NOBALL.C02,NOBALL,,,unchanged
+1908,NOBALL.C03,NOBALL,,,unchanged
+1908,NOBALL.C04,NOBALL,,,unchanged
+1908,NOBALL.C09,NOBALL,,,unchanged
+1908,NOBALL.C10,NOBALL,,,unchanged
+1908,NOBALL.C12,NOBALL,,,unchanged
+1908,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1908,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1908,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1908,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1908,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1908,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1908,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1908,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1908,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1908,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1908,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1908,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1908,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1908,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1908,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1908,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1908,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1908,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,new
+1908,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1908,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1908,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1908,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1908,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1908,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1908,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1908,NOBALL.P60,NOBALL.C12,Notes on Law 13,are recorded in their proper place on the score sheet,unchanged
+1908,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1908,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,new
+1908,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",new
+1910,NOBALL,,,,unchanged
+1910,NOBALL.C01,NOBALL,,,unchanged
+1910,NOBALL.C02,NOBALL,,,unchanged
+1910,NOBALL.C03,NOBALL,,,unchanged
+1910,NOBALL.C04,NOBALL,,,unchanged
+1910,NOBALL.C09,NOBALL,,,unchanged
+1910,NOBALL.C10,NOBALL,,,unchanged
+1910,NOBALL.C12,NOBALL,,,unchanged
+1910,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1910,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpires shall call,unchanged
+1910,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1910,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1910,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1910,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1910,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1910,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1910,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1910,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1910,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1910,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1910,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1910,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1910,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1910,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1910,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1910,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1910,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1910,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1910,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1910,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1910,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1910,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1910,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1910,NOBALL.P60,NOBALL.C12,Notes on Law 13,are recorded in their proper place on the score sheet,unchanged
+1910,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1910,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1910,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1911,NOBALL,,,,unchanged
+1911,NOBALL.C01,NOBALL,,,unchanged
+1911,NOBALL.C02,NOBALL,,,unchanged
+1911,NOBALL.C03,NOBALL,,,unchanged
+1911,NOBALL.C04,NOBALL,,,unchanged
+1911,NOBALL.C09,NOBALL,,,unchanged
+1911,NOBALL.C10,NOBALL,,,unchanged
+1911,NOBALL.C12,NOBALL,,,unchanged
+1911,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1911,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpires shall call,unchanged
+1911,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1911,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1911,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1911,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1911,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1911,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1911,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1911,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1911,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1911,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1911,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1911,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1911,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1911,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1911,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1911,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1911,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1911,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1911,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1911,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1911,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1911,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1911,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1911,NOBALL.P60,NOBALL.C12,Notes on Law 13,are recorded in their proper place on the score sheet,unchanged
+1911,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1911,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1911,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1913,NOBALL,,,,unchanged
+1913,NOBALL.C01,NOBALL,,,unchanged
+1913,NOBALL.C02,NOBALL,,,unchanged
+1913,NOBALL.C03,NOBALL,,,unchanged
+1913,NOBALL.C04,NOBALL,,,unchanged
+1913,NOBALL.C09,NOBALL,,,unchanged
+1913,NOBALL.C10,NOBALL,,,unchanged
+1913,NOBALL.C12,NOBALL,,,unchanged
+1913,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1913,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1913,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1913,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1913,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1913,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1913,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1913,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1913,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1913,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1913,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1913,NOBALL.P23,NOBALL.P14,Notes on Law 11,The Umpire in this law refers to the Umpire at the bowler,new
+1913,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1913,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1913,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1913,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1913,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1913,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1913,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1913,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1913,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1913,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1913,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1913,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1913,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1913,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1913,NOBALL.P60,NOBALL.C12,Notes on Law 13,are recorded in their proper place on the score sheet,unchanged
+1913,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1913,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1913,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1913,NOBALL.P66,NOBALL.P63,Law 28 (Run out),"But the Striker may not be out thus, unless the ball has touched the bat or hand, when, in playing at a No-ball he be out of his ground and the wicket be put down by the wicket",new
+1914,NOBALL,,,,unchanged
+1914,NOBALL.C01,NOBALL,,,unchanged
+1914,NOBALL.C02,NOBALL,,,unchanged
+1914,NOBALL.C03,NOBALL,,,unchanged
+1914,NOBALL.C04,NOBALL,,,unchanged
+1914,NOBALL.C09,NOBALL,,,unchanged
+1914,NOBALL.C10,NOBALL,,,unchanged
+1914,NOBALL.C12,NOBALL,,,unchanged
+1914,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1914,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1914,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1914,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1914,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1914,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1914,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1914,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1914,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1914,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1914,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1914,NOBALL.P23,NOBALL.P14,Notes on Law 11,The Umpire in this law refers to the Umpire at the bowler,unchanged
+1914,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1914,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1914,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1914,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1914,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1914,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1914,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1914,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1914,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1914,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1914,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1914,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1914,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1914,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1914,NOBALL.P60,NOBALL.C12,Notes on Law 13,should be recorded in their proper place on the score sheet,modified
+1914,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1914,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1914,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1914,NOBALL.P66,NOBALL.P63,Law 28 (Run out),"But the Striker may not be out thus, unless the ball has touched the bat or him, when, in playing at a No-ball he be out of his ground and the wicket be put down by the wicket",unchanged
+1918,NOBALL,,,,unchanged
+1918,NOBALL.C01,NOBALL,,,unchanged
+1918,NOBALL.C02,NOBALL,,,unchanged
+1918,NOBALL.C03,NOBALL,,,unchanged
+1918,NOBALL.C04,NOBALL,,,unchanged
+1918,NOBALL.C09,NOBALL,,,unchanged
+1918,NOBALL.C10,NOBALL,,,unchanged
+1918,NOBALL.C12,NOBALL,,,unchanged
+1918,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1918,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1918,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1918,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1918,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1918,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1918,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1918,NOBALL.P19,NOBALL.P13,Notes on Law 11,may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1918,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1918,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1918,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1918,NOBALL.P23,NOBALL.P14,Notes on Law 11,The Umpire in this law refers to the Umpire at the bowler,unchanged
+1918,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1918,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1918,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1918,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1918,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1918,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1918,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1918,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1918,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1918,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1918,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1918,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1918,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1918,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1918,NOBALL.P60,NOBALL.C12,Notes on Law 13,should be recorded in their proper place on the score sheet,unchanged
+1918,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1918,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1918,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1918,NOBALL.P66,NOBALL.P63,Law 28 (Run out),in playing at a No-ball he be out of his ground and the wicket be put down by the wicket,unchanged
+1920,NOBALL,,,,unchanged
+1920,NOBALL.C01,NOBALL,,,unchanged
+1920,NOBALL.C02,NOBALL,,,unchanged
+1920,NOBALL.C03,NOBALL,,,unchanged
+1920,NOBALL.C04,NOBALL,,,unchanged
+1920,NOBALL.C09,NOBALL,,,unchanged
+1920,NOBALL.C10,NOBALL,,,unchanged
+1920,NOBALL.C12,NOBALL,,,unchanged
+1920,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1920,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1920,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1920,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1920,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1920,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1920,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1920,NOBALL.P19,NOBALL.P13,Notes on Law 11,howler may howl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1920,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1920,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1920,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1920,NOBALL.P23,NOBALL.P14,Notes on Law 11,The Umpire in this law refers to the Umpire at the bowler,unchanged
+1920,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1920,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1920,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1920,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1920,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1920,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1920,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1920,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1920,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1920,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1920,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1920,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1920,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1920,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1920,NOBALL.P60,NOBALL.C12,Notes on Law 13,should be recorded in their proper place on the score sheet,unchanged
+1920,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1920,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1920,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1920,NOBALL.P66,NOBALL.P63,Law 28 (Run out),in playing at a No-ball he be out of his ground and the wicket be put down by the wicket,unchanged
+1923,NOBALL,,,,unchanged
+1923,NOBALL.C01,NOBALL,,,unchanged
+1923,NOBALL.C02,NOBALL,,,unchanged
+1923,NOBALL.C03,NOBALL,,,unchanged
+1923,NOBALL.C04,NOBALL,,,unchanged
+1923,NOBALL.C09,NOBALL,,,unchanged
+1923,NOBALL.C10,NOBALL,,,unchanged
+1923,NOBALL.C12,NOBALL,,,unchanged
+1923,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1923,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1923,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1923,NOBALL.P05,NOBALL.P04,Instructions to Umpires,unless absolutely satisfied of the fairness of,unchanged
+1923,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1923,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1923,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1923,NOBALL.P19,NOBALL.P13,Notes on Law 11 (1939: Note (a)),may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1923,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's foot is grounded on or outside the return crease the Umpire should call,unchanged
+1923,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1923,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1923,NOBALL.P23,NOBALL.P14,Notes on Law 11,The Umpire in this law refers to the Umpire at the bowler,unchanged
+1923,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1923,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1923,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1923,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1923,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1923,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1923,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made ... should be scored ... although the ball has been caught,unchanged
+1923,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1923,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1923,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1923,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1923,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1923,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1923,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1923,NOBALL.P60,NOBALL.C12,Notes on Law 13,should be recorded in their proper place on the score sheet,unchanged
+1923,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1923,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1923,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1923,NOBALL.P66,NOBALL.P63,Law 28 (Run out),in playing at a No-ball he be out of his ground and the wicket be put down by the wicket,unchanged
+1932,NOBALL,,,,unchanged
+1932,NOBALL.C01,NOBALL,,,unchanged
+1932,NOBALL.C02,NOBALL,,,unchanged
+1932,NOBALL.C03,NOBALL,,,unchanged
+1932,NOBALL.C04,NOBALL,,,unchanged
+1932,NOBALL.C09,NOBALL,,,unchanged
+1932,NOBALL.C10,NOBALL,,,unchanged
+1932,NOBALL.C12,NOBALL,,,unchanged
+1932,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1932,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1932,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1932,NOBALL.P05,NOBALL.P04,Instructions to Umpires,"The special attention of Umpires is called to Law 48, which directs them to call No Ball, unless absolutely satisfied of the fairness of the delivery.",modified
+1932,NOBALL.P09,NOBALL.C03,Instructions: The Bowlers,A bowler can bowl round and over the wicket in the same over,unchanged
+1932,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1932,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1932,NOBALL.P19,NOBALL.P13,Notes on Law 11 (1939: Note (a)),may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1932,NOBALL.P20,NOBALL.P13,Notes on Law 11,When part of the bowler's back foot is grounded on or outside the return crease the Umpire should call,modified
+1932,NOBALL.P21,NOBALL.P13,Notes on Law 11,If the bowler so delivers the ball with the heel on the ground ... If he delivers with the heel raised off the ground and keeps that,unchanged
+1932,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1932,NOBALL.P23,NOBALL.P14,Notes on Law 11,The Umpire in this law refers to the Umpire at the bowler,unchanged
+1932,NOBALL.P24,NOBALL.P13,Notes on Law 11,knock the wicket with ... in delivering the ball and remove a bail ... in itself justify an Umpire in calling,unchanged
+1932,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1932,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1932,NOBALL.P44,NOBALL.C09,Signalling (instructions),No-balls shall be signalled by extending one arm horizontally.,unchanged
+1932,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1932,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1932,NOBALL.P49,NOBALL.P48,Notes on Law 32 (Runs),When a run has been made on a no-ball the run should be added to the score of the striker although the ball has been caught.,modified
+1932,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1932,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1932,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1932,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1932,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1932,NOBALL.P57,NOBALL.P56,Notes on Law 13,Though provision is made in Law 16 by which the Striker may obtain runs from a No Ball the fact remains,unchanged
+1932,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1932,NOBALL.P60,NOBALL.C12,Notes on Law 13,should be recorded in their proper place on the score sheet,unchanged
+1932,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1932,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1932,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1932,NOBALL.P66,NOBALL.P63,Law 28 (Run out),in playing at a No-ball he be out of his ground and the wicket be put down by the wicket,unchanged
+1939,NOBALL,,,,unchanged
+1939,NOBALL.C01,NOBALL,,,unchanged
+1939,NOBALL.C02,NOBALL,,,unchanged
+1939,NOBALL.C03,NOBALL,,,unchanged
+1939,NOBALL.C04,NOBALL,,,unchanged
+1939,NOBALL.C09,NOBALL,,,unchanged
+1939,NOBALL.C10,NOBALL,,,unchanged
+1939,NOBALL.C12,NOBALL,,,unchanged
+1939,NOBALL.P02,NOBALL.C01,Law 10,The ball must be bowled,unchanged
+1939,NOBALL.P03,NOBALL.P02,Law 10,if thrown or jerked either Umpire shall call,unchanged
+1939,NOBALL.P04,NOBALL.C01,Law 48 (1900: 48a),"If either umpire be not satisfied of the absolute fairness of the delivery of any ball, he shall call",unchanged
+1939,NOBALL.P05,NOBALL.P04,Law 43 notes (Instructions to umpires) (iv),"The special attention of umpires is called to Law 48, which directs them to call",moved
+1939,NOBALL.P09,NOBALL.C03,Law 13 Note (g) (The Over),A bowler can bowl round and over the wicket in the same over; but he shall give the batsman an opportunity of taking a fresh guard,modified
+1939,NOBALL.P10,NOBALL.P09,Law 13 Note (g) (The Over),The umpire is justified in calling No Ball in the event of contravention of this instruction.,new
+1939,NOBALL.P13,NOBALL.C02,Law 11,"deliver the ball with one foot on the ground behind the bowling crease, and within the return crease",unchanged
+1939,NOBALL.P14,NOBALL.P13,Law 11,"within the return crease, otherwise the umpire shall call",unchanged
+1939,NOBALL.P19,NOBALL.P13,Notes on Law 11 (1939: Note (a)),may bowl with both feet behind the bowling crease provided that one foot is within the return crease,unchanged
+1939,NOBALL.P20,NOBALL.P13,Law 11 Note (a),"When part of the bowler's back foot is grounded on or outside the Return crease the umpire shall call No Ball, unless the other foot is behind the Bowling crease and within the Return crease",modified
+1939,NOBALL.P21,NOBALL.P13,Law 11 Note (c),"If the bowler so delivers the ball with the heel on the ground, the umpire shall No Ball him ... If he delivers with the heel raised off the ground and keeps that part of his foot which is on the ground within the Return crease the delivery is allowed as fair",modified
+1939,NOBALL.P22,NOBALL.P13,Notes on Law 11,One foot must be grounded behind the bowling and within the return crease when the ball is delivered,unchanged
+1939,NOBALL.P23,NOBALL.P14,Law 11 Note (e),The umpire in this Law refers to the umpire at the bowler's wicket.,moved
+1939,NOBALL.P24,NOBALL.P13,Law 11 Note (b),If a bowler knock the wicket with his foot in delivering the ball and remove a bail or bails,modified
+1939,NOBALL.P25,NOBALL.C04,Law 35 (Dead ball),"if the Bowler throw at that wicket and any run result, it shall be scored",unchanged
+1939,NOBALL.P26,NOBALL.P25,Law 35 Note (c) (Dead ball),"such a throw does not constitute a No Ball, and the ball not having been delivered does not count as one of the over",new
+1939,NOBALL.P27,NOBALL.C04,Law 10 Note (a),"It is a No Ball if, when about to deliver the ball, the bowler, seeing the striker out of his ground, throws the ball at the striker's wicket.",new
+1939,NOBALL.P43,NOBALL.C09,Law 48a,take especial care to call No Ball instantly upon delivery,unchanged
+1939,NOBALL.P44,NOBALL.C09,Notes for Scorers and Umpires 2,No Balls shall be signalled by extending one arm horizontally.,moved
+1939,NOBALL.P45,NOBALL.C09,Note on Law 48a,If an Umpire has called No Ball when the ball has not been delivered he should revoke his decision.,unchanged
+1939,NOBALL.P48,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),"may hit a no-ball, and whatever runs result shall be added to his score",unchanged
+1939,NOBALL.P49,NOBALL.P48,Law 16 Note (b),the run should be added to the score of the striker although the ball has been caught,moved
+1939,NOBALL.P50,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),one run shall ... added to that score,unchanged
+1939,NOBALL.P51,NOBALL.P50,Notes on Law 16,only the run to the batsman should be scored and not the,unchanged
+1939,NOBALL.P52,NOBALL.P50,Notes on Law 16,If one run is attempted and the batsman is run out the No Ball alone counts,unchanged
+1939,NOBALL.P53,NOBALL.C10,Law 16 (Scoring off No Balls and Wides),otherwise than from the bat,unchanged
+1939,NOBALL.P56,NOBALL,Law 13 (The Over),shall be reckoned as one of the,unchanged
+1939,NOBALL.P57,NOBALL.P56,Law 13 Note (b),"This Law should be read with Law 16, in which, though provision is made that the striker may obtain runs from a No Ball",modified
+1939,NOBALL.P58,NOBALL.P56,Notes on Law 16,"If runs are made off a No Ball, although the runs are scored and not the No Ball, the bowler is allowed another delivery.",unchanged
+1939,NOBALL.P59,NOBALL.C12,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),Such runs count against the bo,new
+1939,NOBALL.P60,NOBALL.C12,Law 13 Note (b),shall be recorded in their proper place on the score sheet,modified
+1939,NOBALL.P61,NOBALL.C12,Notes for Scorers and Umpires 1(d),"If no run is scored from the bat off a No Ball, the latter should be entered as an Extra",new
+1939,NOBALL.P63,NOBALL,Law 16 (Scoring off No Balls and Wides),"unless he be run out or break laws 26, 27, 29",unchanged
+1939,NOBALL.P64,NOBALL.P63,Notes on Law 16,A Batsman cannot be stumped off a No Ball,unchanged
+1939,NOBALL.P65,NOBALL.P64,Notes on Law 16,"When a No Ball has been called it must be left to the Umpire to decide, on the facts before him, whether the case is one of",unchanged
+1939,NOBALL.P66,NOBALL.P63,Law 28 (Run out),in playing at a No-ball he be out of his ground and the wicket be put down by the wicket,unchanged
+1947,NOBALL,,,,unchanged
+1947,NOBALL.C01,NOBALL,,,unchanged
+1947,NOBALL.C02,NOBALL,,,unchanged
+1947,NOBALL.C03,NOBALL,,,unchanged
+1947,NOBALL.C04,NOBALL,,,unchanged
+1947,NOBALL.C09,NOBALL,,,unchanged
+1947,NOBALL.C10,NOBALL,,,unchanged
+1947,NOBALL.C12,NOBALL,,,unchanged
+1947,NOBALL.P02,NOBALL.C01,Law 26 (No Ball),"For a delivery to be fair the ball must be bowled, not thrown or jerked",modified
+1947,NOBALL.P03,NOBALL.P02,Law 26 (No Ball),if either Umpire be not entirely satisfied of the absolute fairness of a delivery in this respect,modified
+1947,NOBALL.P09,NOBALL.C03,Law 26 Note 2 (No Ball),"The striker is entitled to know whether the bowler intends to bowl over or round the wicket, overarm or underarm, right or left handed",modified
+1947,NOBALL.P10,NOBALL.P09,Law 26 Note 2 (No Ball),"failure to notify a change in ... as unfair, if so, he should call No ball",modified
+1947,NOBALL.P13,NOBALL.C02,Law 26 (No Ball),"the Bowler has at least some part of one foot behind the Bowling crease and within the Return crease, and not touching or grounded over either crease",modified
+1947,NOBALL.P14,NOBALL.P13,Law 26 (No Ball),The Umpire at the Bowler's wicket shall call and signal No Ball if he is not satisfied that at the instant of delivery,modified
+1947,NOBALL.P19,NOBALL.P13,Law 26 Note 1 (No Ball),a bowler is not debarred from delivering the ball with both feet behind the bowling crease,modified
+1947,NOBALL.P24,NOBALL.P13,Law 26 Note 4 (No Ball),"If a bowler break the near wicket with any ... during the delivery, such act in itself does not constitute",modified
+1947,NOBALL.P25,NOBALL.C04,Law 27 Note 2 (No Ball),"If the bowler throws at the near wicket, the umpire ... though any runs resulting",modified
+1947,NOBALL.P26,NOBALL.P25,Law 27 Note 2 (No Ball),The throw does not count in the,moved
+1947,NOBALL.P27,NOBALL.C04,Law 26 Note 3 (No Ball),It is a No Ball if the bowler before delivering a ball ... even in an attempt to run him out,modified
+1947,NOBALL.P43,NOBALL.C09,Law 26 (No Ball),he shall call and signal No Ball instantly upon delivery,modified
+1947,NOBALL.P44,NOBALL.C09,Law 26 Note 5 (No Ball),The umpire signals No Ball by extending one arm,moved
+1947,NOBALL.P45,NOBALL.C09,Law 26 Note 6 (No Ball),An umpire should revoke the call No Ball if the ball ... leave the bowler's hand for any reason,modified
+1947,NOBALL.P47,NOBALL.C09,Law 27 (No Ball),The ball does not become Dead on the call of No Ball.,new
+1947,NOBALL.P48,NOBALL.C10,Law 27 (No Ball),The Striker may hit a No Ball and whatever runs result shall be added to his score,moved
+1947,NOBALL.P50,NOBALL.C10,Law 27 and Note 1 (No Ball),The penalty for a No Ball is only scored if no runs result otherwise,modified
+1947,NOBALL.P53,NOBALL.C10,Law 27 (No Ball),otherwise from a No Ball shall be scored No Balls,moved
+1947,NOBALL.P56,NOBALL,Law 23 (The Over),shall be reckoned as one of the,moved
+1947,NOBALL.P59,NOBALL.C12,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),Such runs count against the bo,unchanged
+1947,NOBALL.P61,NOBALL.C12,Notes for Scorers and Umpires 1(c),"If no run is scored from the bat off a No Ball, the latter should be entered as an Extra",modified
+1947,NOBALL.P63,NOBALL,Law 27 (No Ball),"Striker shall be out from a No Ball if he break Law 37, and either Batsman may be run out, or given out if he break Laws 36 or 40",modified
+1947,NOBALL.P64,NOBALL.P63,Law 42 (Stumped),"If in receiving a ball, not being a No Ball, delivered by the Bowler, he be out of his ground",moved
+1947,NOBALL.P66,NOBALL.P63,Law 41 (Run Out),"the Striker shall not be given ... in the circumstances stated in Law 42, even should No Ball have been called",modified
+1952,NOBALL,,,,unchanged
+1952,NOBALL.C01,NOBALL,,,unchanged
+1952,NOBALL.C02,NOBALL,,,unchanged
+1952,NOBALL.C03,NOBALL,,,unchanged
+1952,NOBALL.C04,NOBALL,,,unchanged
+1952,NOBALL.C09,NOBALL,,,unchanged
+1952,NOBALL.C10,NOBALL,,,unchanged
+1952,NOBALL.C12,NOBALL,,,unchanged
+1952,NOBALL.P02,NOBALL.C01,Law 26 (No Ball),"For a delivery to be fair the ball must be bowled, not thrown or jerked",unchanged
+1952,NOBALL.P03,NOBALL.P02,Law 26 (No Ball),if either Umpire be not entirely satisfied of the absolute fairness of a delivery in this respect,unchanged
+1952,NOBALL.P09,NOBALL.C03,Law 26 Note 2 (No Ball),"The striker is entitled to know whether the bowler intends to bowl over or round the wicket, overarm or underarm, right or left handed",unchanged
+1952,NOBALL.P10,NOBALL.P09,Law 26 Note 2 (No Ball),"failure to notify a change in ... as unfair, if so, he should call No ball",unchanged
+1952,NOBALL.P13,NOBALL.C02,Law 26 (No Ball),"the Bowler has at least some part of one foot behind the Bowling crease and within the Return crease, and not touching or grounded over either crease",unchanged
+1952,NOBALL.P14,NOBALL.P13,Law 26 (No Ball),The Umpire at the Bowler's wicket shall call and signal No Ball if he is not satisfied that at the instant of delivery,unchanged
+1952,NOBALL.P19,NOBALL.P13,Law 26 Note 1 (No Ball),a bowler is not debarred from delivering the ball with both feet behind the bowling crease,unchanged
+1952,NOBALL.P24,NOBALL.P13,Law 26 Note 4 (No Ball),"If a bowler break the near wicket with any ... during the delivery, such act in itself does not constitute",unchanged
+1952,NOBALL.P25,NOBALL.C04,Law 27 Note 2 (No Ball),"If the bowler throws at the near wicket, the umpire ... though any runs resulting",unchanged
+1952,NOBALL.P26,NOBALL.P25,Law 27 Note 2 (No Ball),The throw does not count in the,unchanged
+1952,NOBALL.P27,NOBALL.C04,Law 26 Note 3 (No Ball),It is a No Ball if the bowler before delivering a ball ... even in an attempt to run him out,unchanged
+1952,NOBALL.P43,NOBALL.C09,Law 26 (No Ball),he shall call and signal No Ball instantly upon delivery,unchanged
+1952,NOBALL.P44,NOBALL.C09,Law 26 Note 5 (No Ball),The umpire signals No Ball by extending one arm,unchanged
+1952,NOBALL.P45,NOBALL.C09,Law 26 Note 6 (No Ball),An umpire should revoke the call No Ball if the ball ... leave the bowler's hand for any reason,unchanged
+1952,NOBALL.P47,NOBALL.C09,Law 27 (No Ball),The ball does not become Dead on the call of No Ball.,unchanged
+1952,NOBALL.P48,NOBALL.C10,Law 27 (No Ball),The Striker may hit a No Ball and whatever runs result shall be added to his score,unchanged
+1952,NOBALL.P50,NOBALL.C10,Law 27 and Note 1 (No Ball),The penalty for a No Ball is only scored if no runs result otherwise,unchanged
+1952,NOBALL.P53,NOBALL.C10,Law 27 (No Ball),otherwise from a No Ball shall be scored No Balls,unchanged
+1952,NOBALL.P56,NOBALL,Law 23 (The Over),shall be reckoned as one of the,unchanged
+1952,NOBALL.P59,NOBALL.C12,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),Such runs count against the bo,unchanged
+1952,NOBALL.P61,NOBALL.C12,Notes for Scorers and Umpires 1(c),"If no run is scored from the bat off a No Ball, the latter should be entered as an Extra",unchanged
+1952,NOBALL.P63,NOBALL,Law 27 (No Ball),"Striker shall be out from a No Ball if he break Law 37, and either Batsman may be run out, or given out if he break Laws 36 or 40",unchanged
+1952,NOBALL.P64,NOBALL.P63,Law 42 (Stumped),"If in receiving a ball, not being a No Ball, delivered by the Bowler, he be out of his ground",unchanged
+1952,NOBALL.P66,NOBALL.P63,Law 41 (Run Out),"the Striker shall not be given ... in the circumstances stated in Law 42, even should No Ball have been called",unchanged
+1962,NOBALL,,,,unchanged
+1962,NOBALL.C01,NOBALL,,,unchanged
+1962,NOBALL.C02,NOBALL,,,unchanged
+1962,NOBALL.C03,NOBALL,,,unchanged
+1962,NOBALL.C04,NOBALL,,,unchanged
+1962,NOBALL.C09,NOBALL,,,unchanged
+1962,NOBALL.C10,NOBALL,,,unchanged
+1962,NOBALL.C12,NOBALL,,,unchanged
+1962,NOBALL.P02,NOBALL.C01,Law 26 (No Ball),"For a delivery to be fair the ball must be bowled, not thrown or jerked",unchanged
+1962,NOBALL.P03,NOBALL.P02,Law 26 (No Ball),if either Umpire be not entirely satisfied of the absolute fairness of a delivery in this respect,unchanged
+1962,NOBALL.P09,NOBALL.C03,Law 26 Note 2 (No Ball),"The striker is entitled to know whether the bowler intends to bowl over or round the wicket, overarm or underarm, right or left handed",unchanged
+1962,NOBALL.P10,NOBALL.P09,Law 26 Note 2 (No Ball),"failure to notify a change in ... as unfair, if so, he should call No ball",unchanged
+1962,NOBALL.P13,NOBALL.C02,Law 26 (No Ball),"the Bowler has at least some part of one foot behind the Bowling crease and within the Return crease, and not touching or grounded over either crease",unchanged
+1962,NOBALL.P14,NOBALL.P13,Law 26 (No Ball),The Umpire at the Bowler's wicket shall call and signal No Ball if he is not satisfied that at the instant of delivery,unchanged
+1962,NOBALL.P19,NOBALL.P13,Law 26 Note 1 (No Ball),a bowler is not debarred from delivering the ball with both feet behind the bowling crease,unchanged
+1962,NOBALL.P24,NOBALL.P13,Law 26 Note 4 (No Ball),"If a bowler break the near wicket with any ... during the delivery, such act in itself does not constitute",unchanged
+1962,NOBALL.P25,NOBALL.C04,Law 27 Note 2 (No Ball),"If the bowler throws at the near wicket, the umpire ... though any runs resulting",unchanged
+1962,NOBALL.P26,NOBALL.P25,Law 27 Note 2 (No Ball),The throw does not count in the,unchanged
+1962,NOBALL.P27,NOBALL.C04,Law 26 Note 3 (No Ball),It is a No Ball if the bowler before delivering a ball ... even in an attempt to run him out,unchanged
+1962,NOBALL.P43,NOBALL.C09,Law 26 (No Ball),he shall call and signal No Ball instantly upon delivery,unchanged
+1962,NOBALL.P44,NOBALL.C09,Law 26 Note 5 (No Ball),The umpire signals No Ball by extending one arm,unchanged
+1962,NOBALL.P45,NOBALL.C09,Law 26 Note 6 (No Ball),An umpire should revoke the call No Ball if the ball ... leave the bowler's hand for any reason,unchanged
+1962,NOBALL.P47,NOBALL.C09,Law 27 (No Ball),The ball does not become Dead on the call of No Ball.,unchanged
+1962,NOBALL.P48,NOBALL.C10,Law 27 (No Ball),The Striker may hit a No Ball and whatever runs result shall be added to his score,unchanged
+1962,NOBALL.P50,NOBALL.C10,Law 27 and Note 1 (No Ball),The penalty for a No Ball is only scored if no runs result otherwise,unchanged
+1962,NOBALL.P53,NOBALL.C10,Law 27 (No Ball),otherwise from a No Ball shall be scored No Balls,unchanged
+1962,NOBALL.P56,NOBALL,Law 23 (The Over),shall be reckoned as one of the,unchanged
+1962,NOBALL.P59,NOBALL.C12,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),Such runs count against the bo,unchanged
+1962,NOBALL.P61,NOBALL.C12,Notes for Scorers and Umpires 1(c),"If no run is scored from the bat off a No Ball, the latter should be entered as an Extra",unchanged
+1962,NOBALL.P63,NOBALL,Law 27 (No Ball),"Striker shall be out from a No Ball if he break Law 37, and either Batsman may be run out, or given out if he break Laws 36 or 40",unchanged
+1962,NOBALL.P64,NOBALL.P63,Law 42 (Stumped),"If in receiving a ball, not being a No Ball, delivered by the Bowler, he be out of his ground",unchanged
+1962,NOBALL.P66,NOBALL.P63,Law 41 (Run Out),"the Striker shall not be given ... in the circumstances stated in Law 42, even should No Ball have been called",unchanged
+1968,NOBALL,,,,unchanged
+1968,NOBALL.C01,NOBALL,,,unchanged
+1968,NOBALL.C02,NOBALL,,,unchanged
+1968,NOBALL.C03,NOBALL,,,unchanged
+1968,NOBALL.C04,NOBALL,,,unchanged
+1968,NOBALL.C09,NOBALL,,,unchanged
+1968,NOBALL.C10,NOBALL,,,unchanged
+1968,NOBALL.C12,NOBALL,,,unchanged
+1968,NOBALL.P02,NOBALL.C01,Law 26 (No Ball),"For a delivery to be fair the ball must be bowled, not thrown or jerked",unchanged
+1968,NOBALL.P03,NOBALL.P02,Law 26 (No Ball),if either Umpire be not entirely satisfied of the absolute fairness of a delivery in this respect,unchanged
+1968,NOBALL.P09,NOBALL.C03,Law 26 Note 2 (No Ball),"The striker is entitled to know whether the bowler intends to bowl over or round the wicket, overarm or underarm, right or left handed",unchanged
+1968,NOBALL.P10,NOBALL.P09,Law 26 Note 2 (No Ball),"failure to notify a change in ... as unfair, if so, he should call No ball",unchanged
+1968,NOBALL.P13,NOBALL.C02,Law 26 (No Ball),"the Bowler has at least some part of one foot behind the Bowling crease and within the Return crease, and not touching or grounded over either crease",unchanged
+1968,NOBALL.P14,NOBALL.P13,Law 26 (No Ball),The Umpire at the Bowler's wicket shall call and signal No Ball if he is not satisfied that at the instant of delivery,unchanged
+1968,NOBALL.P19,NOBALL.P13,Law 26 Note 1 (No Ball),a bowler is not debarred from delivering the ball with both feet behind the bowling crease,unchanged
+1968,NOBALL.P24,NOBALL.P13,Law 26 Note 4 (No Ball),"If a bowler break the near wicket with any ... during the delivery, such act in itself does not constitute",unchanged
+1968,NOBALL.P25,NOBALL.C04,Law 27 Note 2 (No Ball),"If the bowler throws at the near wicket, the umpire ... though any runs resulting",unchanged
+1968,NOBALL.P26,NOBALL.P25,Law 27 Note 2 (No Ball),The throw does not count in the,unchanged
+1968,NOBALL.P27,NOBALL.C04,Law 26 Note 3 (No Ball),It is a No Ball if the bowler before delivering a ball ... even in an attempt to run him out,unchanged
+1968,NOBALL.P43,NOBALL.C09,Law 26 (No Ball),he shall call and signal No Ball instantly upon delivery,unchanged
+1968,NOBALL.P44,NOBALL.C09,Law 26 Note 5 (No Ball),The umpire signals No Ball by extending one arm,unchanged
+1968,NOBALL.P45,NOBALL.C09,Law 26 Note 6 (No Ball),An umpire should revoke the call No Ball if the ball ... leave the bowler's hand for any reason,unchanged
+1968,NOBALL.P47,NOBALL.C09,Law 27 (No Ball),become Dead on the call of No Ball,unchanged
+1968,NOBALL.P48,NOBALL.C10,Law 27 (No Ball),The Striker may hit a No Ball and what-ever runs result shall be added to his score,unchanged
+1968,NOBALL.P50,NOBALL.C10,Law 27 and Note 1 (No Ball),The penalty for a No Ball is only scored if no runs result otherwise,unchanged
+1968,NOBALL.P53,NOBALL.C10,Law 27 (No Ball),otherwise from a No Ball shall be scored No Balls,unchanged
+1968,NOBALL.P56,NOBALL,Law 23 (The Over),shall be reckoned as one of the,unchanged
+1968,NOBALL.P59,NOBALL.C12,Notes for Scorers and Umpires 1(d) (1947-1968: 1(c)),Such runs count against the bo,unchanged
+1968,NOBALL.P61,NOBALL.C12,Notes for Scorers and Umpires 1(c),"If no run is scored from the bat off a No Ball, the latter should be entered as an Extra",unchanged
+1968,NOBALL.P63,NOBALL,Law 27 (No Ball),"Striker shall be out from a No Ball if he break Law 37, and either Batsman may be run out, or given out if he break Laws 36 or 40",unchanged
+1968,NOBALL.P64,NOBALL.P63,Law 42 (Stumped),"If in receiving a ball, not being a No Ball, delivered by the Bowler, he be out of his ground",unchanged
+1968,NOBALL.P66,NOBALL.P63,Law 41 (Run Out),"unless he attempt to run, the Striker shall not be give ... in the circumstances stated in Law 42",unchanged
+1980,NOBALL,,,,unchanged
+1980,NOBALL.C01,NOBALL,,,unchanged
+1980,NOBALL.C02,NOBALL,,,unchanged
+1980,NOBALL.C03,NOBALL,,,unchanged
+1980,NOBALL.C04,NOBALL,,,unchanged
+1980,NOBALL.C05,NOBALL,,,new
+1980,NOBALL.C06,NOBALL.C05,,,new
+1980,NOBALL.C07,NOBALL.C05,,,new
+1980,NOBALL.C09,NOBALL,,,unchanged
+1980,NOBALL.C10,NOBALL,,,unchanged
+1980,NOBALL.P02,NOBALL.C01,Law 24.2 (No Ball: Fair Delivery - The Arm),For a delivery to be fair the ball must be bowled not thrown,modified
+1980,NOBALL.P03,NOBALL.P02,Law 24.2 (No Ball: Fair Delivery - The Arm),If either Umpire is not entirely satisfied with the absolute fairness of a delivery in this respect,moved
+1980,NOBALL.P07,NOBALL.C01,Law 24 Note (a) (Definition of a Throw),"A ball shall be deemed to have been thrown if, in the opinion of either Umpire, the process of straightening the bowling arm",new
+1980,NOBALL.P09,NOBALL.C03,Law 24.1 (Mode of Delivery),"The Umpire shall indicate to the Striker whether the Bowler intends to bowl over or round the wicket, overarm or underarm",modified
+1980,NOBALL.P10,NOBALL.P09,Law 24.1 (Mode of Delivery),Failure on the part of the Bowler to indicate in advance a change in his mode of delivery is unfair and the Umpire shall call and signal,modified
+1980,NOBALL.P13,NOBALL.C02,Law 24.3(a) (Fair Delivery - The Feet),the Bowler's back foot has landed within and not touching the return crease or its forward extension,modified
+1980,NOBALL.P14,NOBALL.C02,Law 24.3 (Fair Delivery - The Feet),The Umpire at the bowler's wicket shall call and signal no ball if he is not satisfied that in the delivery stride,reparented
+1980,NOBALL.P16,NOBALL.C02,Law 24.3(b) (Fair Delivery - The Feet),some part of the front foot whether grounded or raised was behind the popping crease,new
+1980,NOBALL.P25,NOBALL.C04,Law 24.5 (Bowler Attempting to Run Out Non-Striker Before Delivery),"If the Bowler, before delivering the ball, attempts to run out the non-Striker, any runs which result shall be allowed and shall be scored as no balls",modified
+1980,NOBALL.P26,NOBALL.P25,Law 24.5 (Bowler Attempting to Run Out Non-Striker Before Delivery),Such an attempt shall not count as a ball in the over. The Umpire shall not call,moved
+1980,NOBALL.P27,NOBALL.C04,Law 24.4 (Bowler Throwing at Striker's Wicket Before Delivery),"If the Bowler, before delivering the ball, throws it at the Striker's wicket in an attempt to run him out, the Umpire shall call and signal",modified
+1980,NOBALL.P29,NOBALL.C05,Law 24.6 (Infringement of Laws by a Wicket-Keeper or a Fieldsman),The Umpire shall call and signal no ball in the event of the Wicket-Keeper infringing Law 40.1,new
+1980,NOBALL.P31,NOBALL.C06,Law 40.1 (Position of Wicket-Keeper),"In the event of the Wicket-Keeper contravening this Law, the Umpire at the Striker's end shall call and signal",new
+1980,NOBALL.P32,NOBALL.C06,Law 41.2 (Limitation of On-Side Fieldsmen),behind the popping crease at the instant of the Bowler's delivery shall not exceed two,new
+1980,NOBALL.P33,NOBALL.C06,Law 41.3 (Position of Fieldsmen),"no Fieldsman, other than the Bowler, may stand on or have any part of his person extended over",new
+1980,NOBALL.P35,NOBALL.C07,Law 42.8 (The Bowling of Fast Short Pitched Balls),it constitutes an attempt to intimidate the Striker ... In the first instance the Umpire shall call and signal,new
+1980,NOBALL.P37,NOBALL.C07,Law 42.9 (The Bowling of Fast High Full Pitches),The bowling of fast high full pitches is unfair.,new
+1980,NOBALL.P38,NOBALL.P37,Law 42 Note (e) (The Bowling of Fast Full Pitches),"The bowling of one fast, high full pitch shall be considered to be unfair if, in the opinion of the Umpire, it is deliberate, bowled at the Striker",new
+1980,NOBALL.P43,NOBALL.C09,Law 24.2 (Fair Delivery - The Arm),signal no ball instantly upon delivery,moved
+1980,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,moved
+1980,NOBALL.P45,NOBALL.C09,Law 24.7 (Revoking a Call),An Umpire shall revoke the call no ball if the ball does not ... leave the Bowler's hand for any reason,modified
+1980,NOBALL.P47,NOBALL.C09,Law 23.4(e) (Dead Ball: The Ball is Not Dead),The Umpire has called no ball or wide,moved
+1980,NOBALL.P48,NOBALL.C10,Law 24.9 (Runs From a No Ball),The Striker may hit a no ball and whatever runs result shall be added to his score,moved
+1980,NOBALL.P50,NOBALL.C10,Law 24.8 (Penalty),of one run for a no ball shall be scored if no runs are made otherwise,moved
+1980,NOBALL.P52,NOBALL.P50,Law 24.11 (Batsman Given Out Off a No Ball),Should a Batsman be given out off a no ball the penalty for bowling it shall stand unless runs are otherwise scored.,new
+1980,NOBALL.P53,NOBALL.C10,Law 24.9 (Runs From a No Ball),Runs made otherwise from a no ball shall be scored no balls.,moved
+1980,NOBALL.P56,NOBALL,Law 24 Note (b) (No Ball not Counting in Over); Law 22.3,A no ball shall not be reckoned as one of the over.,moved
+1980,NOBALL.P63,NOBALL,Law 24.10 (Out From a No Ball),The Striker shall be out from a no ball if he breaks Law 34,moved
+1980,NOBALL.P64,NOBALL.P63,Law 39.1 (Out Stumped),"The Striker shall be out Stumped if, in receiving a ball, not being a no-ball",moved
+1980,NOBALL.P66,NOBALL.P63,Law 38.2 (No Ball Called),"If a no ball has been called, the Striker shall not be given Run Out unless he attempts to run.",modified
+1980,NOBALL.P69,NOBALL.P35,Law 42 Note (d) (Fast Short Pitched Balls),"As a guide, a fast short pitched ball is one which pitches short and passes, or would have passed, above the shoulder height of the Striker",new
+1992,NOBALL,,,,unchanged
+1992,NOBALL.C01,NOBALL,,,unchanged
+1992,NOBALL.C02,NOBALL,,,unchanged
+1992,NOBALL.C03,NOBALL,,,unchanged
+1992,NOBALL.C04,NOBALL,,,unchanged
+1992,NOBALL.C05,NOBALL,,,unchanged
+1992,NOBALL.C06,NOBALL.C05,,,unchanged
+1992,NOBALL.C07,NOBALL.C05,,,unchanged
+1992,NOBALL.C09,NOBALL,,,unchanged
+1992,NOBALL.C10,NOBALL,,,unchanged
+1992,NOBALL.P02,NOBALL.C01,Law 24.2 (No Ball: Fair Delivery - The Arm),For a delivery to be fair the ball must be bowled not thrown,unchanged
+1992,NOBALL.P03,NOBALL.P02,Law 24.2 (No Ball: Fair Delivery - The Arm),If either Umpire is not entirely satisfied with the absolute fairness of a delivery in this respect,unchanged
+1992,NOBALL.P07,NOBALL.C01,Law 24 Note (a) (Definition of a Throw),"A ball shall be deemed to have been thrown if, in the opinion of either Umpire, the process of straightening the bowling arm",unchanged
+1992,NOBALL.P09,NOBALL.C03,Law 24.1 (Mode of Delivery),"The Umpire shall indicate to the Striker whether the Bowler intends to bowl over or round the wicket, overarm or underarm",unchanged
+1992,NOBALL.P10,NOBALL.P09,Law 24.1 (Mode of Delivery),Failure on the part of the Bowler to indicate in advance a change in his mode of delivery is unfair and the Umpire shall call and signal,unchanged
+1992,NOBALL.P13,NOBALL.C02,Law 24.3(a) (Fair Delivery - The Feet),the Bowler's back foot has landed within and not touching the return crease or its forward extension,unchanged
+1992,NOBALL.P14,NOBALL.C02,Law 24.3 (Fair Delivery - The Feet),The Umpire at the bowler's wicket shall call and signal no ball if he is not satisfied that in the delivery stride,unchanged
+1992,NOBALL.P16,NOBALL.C02,Law 24.3(b) (Fair Delivery - The Feet),some part of the front foot whether grounded or raised was behind the popping crease,unchanged
+1992,NOBALL.P25,NOBALL.C04,Law 24.5 (Bowler Attempting to Run Out Non-Striker Before Delivery),"If the Bowler, before delivering the ball, attempts to run out the non-Striker, any runs which result shall be allowed and shall be scored as no balls",unchanged
+1992,NOBALL.P26,NOBALL.P25,Law 24.5 (Bowler Attempting to Run Out Non-Striker Before Delivery),Such an attempt shall not count as a ball in the over. The Umpire shall not call,unchanged
+1992,NOBALL.P27,NOBALL.C04,Law 24.4 (Bowler Throwing at Striker's Wicket Before Delivery),"If the Bowler, before delivering the ball, throws it at the Striker's wicket in an attempt to run him out, the Umpire shall call and signal",unchanged
+1992,NOBALL.P29,NOBALL.C05,Law 24.6 (Infringement of Laws by a Wicket-Keeper or a Fieldsman),The Umpire shall call and signal no ball in the event of the Wicket-Keeper infringing Law 40.1,unchanged
+1992,NOBALL.P31,NOBALL.C06,Law 40.1 (Position of Wicket-Keeper),"In the event of the Wicket-Keeper contravening this Law, the Umpire at the Striker's end shall call and signal",unchanged
+1992,NOBALL.P32,NOBALL.C06,Law 41.2 (Limitation of On-Side Fieldsmen),behind the popping crease at the instant of the Bowler's delivery shall not exceed two,unchanged
+1992,NOBALL.P33,NOBALL.C06,Law 41.3 (Position of Fieldsmen),"no Fieldsman, other than the Bowler, may stand on or have any part of his person extended over",unchanged
+1992,NOBALL.P35,NOBALL.C07,Law 42.8 (The Bowling of Fast Short Pitched Balls),it constitutes an attempt to intimidate the Striker ... In the first instance the Umpire shall call and signal,unchanged
+1992,NOBALL.P37,NOBALL.C07,Law 42.9 (The Bowling of Fast High Full Pitches),The bowling of fast high full pitches is unfair.,unchanged
+1992,NOBALL.P38,NOBALL.P37,Law 42 Note (e) (The Bowling of Fast Full Pitches),"The bowling of one fast, high full pitch shall be considered to be unfair if, in the opinion of the Umpire, it is deliberate, bowled at the Striker",unchanged
+1992,NOBALL.P43,NOBALL.C09,Law 24.2 (Fair Delivery - The Arm),signal no ball instantly upon delivery,unchanged
+1992,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,unchanged
+1992,NOBALL.P45,NOBALL.C09,Law 24.7 (Revoking a Call),An Umpire shall revoke the call no ball if the ball does not ... leave the Bowler's hand for any reason,unchanged
+1992,NOBALL.P47,NOBALL.C09,Law 23.4(e) (Dead Ball: The Ball is Not Dead),The Umpire has called no ball or wide,unchanged
+1992,NOBALL.P48,NOBALL.C10,Law 24.9 (Runs From a No Ball),The Striker may hit a no ball and whatever runs result shall be added to his score,unchanged
+1992,NOBALL.P50,NOBALL.C10,Law 24.8 (Penalty),of one run for a no ball shall be scored if no runs are made otherwise,unchanged
+1992,NOBALL.P52,NOBALL.P50,Law 24.11 (Batsman Given Out Off a No Ball),Should a Batsman be given out off a no ball the penalty for bowling it shall stand unless runs are otherwise scored.,unchanged
+1992,NOBALL.P53,NOBALL.C10,Law 24.9 (Runs From a No Ball),Runs made otherwise from a no ball shall be scored no balls.,unchanged
+1992,NOBALL.P56,NOBALL,Law 24 Note (b) (No Ball not Counting in Over); Law 22.3,A no ball shall not be reckoned as one of the over.,unchanged
+1992,NOBALL.P63,NOBALL,Law 24.10 (Out From a No Ball),The Striker shall be out from a no ball if he breaks Law 34,unchanged
+1992,NOBALL.P64,NOBALL.P63,Law 39.1 (Out Stumped),"The Striker shall be out Stumped if, in receiving the ball, not being a no-ball",unchanged
+1992,NOBALL.P66,NOBALL.P63,Law 38.2 (No Ball Called),"If a no ball has been called, the Striker shall not be given Run Out unless he attempts to run.",unchanged
+1992,NOBALL.P69,NOBALL.P35,Law 42 Note (d) (Fast Short Pitched Balls),"As a guide, a fast short pitched ball is one which pitches short and passes, or would have passed, above the shoulder height of the Striker",unchanged
+2000,NOBALL,,,,unchanged
+2000,NOBALL.C01,NOBALL,,,unchanged
+2000,NOBALL.C02,NOBALL,,,unchanged
+2000,NOBALL.C03,NOBALL,,,unchanged
+2000,NOBALL.C04,NOBALL,,,unchanged
+2000,NOBALL.C05,NOBALL,,,unchanged
+2000,NOBALL.C06,NOBALL.C05,,,unchanged
+2000,NOBALL.C07,NOBALL.C05,,,unchanged
+2000,NOBALL.C08,NOBALL.C05,,,new
+2000,NOBALL.C09,NOBALL,,,unchanged
+2000,NOBALL.C10,NOBALL,,,unchanged
+2000,NOBALL.C12,NOBALL,,,new
+2000,NOBALL.P02,NOBALL.C01,Law 24.2 (No ball: Fair delivery - the arm),For a delivery to be fair in respect of the arm the ball must not be thrown,modified
+2000,NOBALL.P03,NOBALL.P02,Law 24.2(a) (No ball),"If, in the opinion of either umpire, the ball has been thrown, he shall",modified
+2000,NOBALL.P06,NOBALL.P03,Law 24.2 (No ball),it is the primary responsibility of the striker's end umpire to ensure the fairness of a delivery in this respect,new
+2000,NOBALL.P07,NOBALL.C01,Law 24.3 (Definition of fair delivery - the arm),"A ball is fairly delivered in respect of the arm if, once the bowler's arm has reached the level of the shoulder in the delivery swing, the elbow joint is not straightened partially or completely",modified
+2000,NOBALL.P08,NOBALL.P03,Law 24.2(a)-(c) (No ball),"caution the bowler, when the ball is dead. This caution shall apply throughout the innings ... indicating to the bowler that this is a final warning",new
+2000,NOBALL.P09,NOBALL.C03,Law 24.1(a) (Mode of delivery),"The umpire shall ascertain whether the bowler intends to bowl right handed or left handed, over or round the wicket",modified
+2000,NOBALL.P10,NOBALL.P09,Law 24.1(a) (Mode of delivery),It is unfair if the bowler fails to notify the umpire of a change in his mode of delivery. In this case the umpire shall call and signal No ball.,modified
+2000,NOBALL.P11,NOBALL.C03,Law 24.1(b) (Mode of delivery),Underarm bowling shall not be permitted except by special agreement before the match.,new
+2000,NOBALL.P13,NOBALL.C02,Law 24.5(i) (Fair delivery - the feet),the bowler's back foot must land within and not touching the return crease,modified
+2000,NOBALL.P14,NOBALL.C02,Law 24.5 (Fair delivery - the feet),"If the umpire at the bowler's end is not satisfied that both these conditions have been met, he shall call and signal No ball.",modified
+2000,NOBALL.P16,NOBALL.C02,Law 24.5(ii) (Fair delivery - the feet),"the bowler's front foot must land with some part of the foot, whether grounded or raised, behind the popping crease",modified
+2000,NOBALL.P27,NOBALL.C04,Law 24.4 (Bowler throwing towards striker's end before delivery),If the bowler throws the ball towards the striker's end before,modified
+2000,NOBALL.P28,NOBALL.P27,Law 24.4,"However, the procedure stated in 2 above of caution, informing, final warning, action against the bowler and reporting shall not apply.",new
+2000,NOBALL.P29,NOBALL.C05,Law 24.8 (Call of No ball for infringement of other Laws),"In addition to the instances above, an umpire shall call and signal No ball as required by the following Laws.",modified
+2000,NOBALL.P31,NOBALL.C06,Law 40.3 (Position of wicket-keeper),"In the event of the wicket-keeper contravening this Law, the umpire at the striker's end shall call and signal No ball as soon as possible after the delivery of the ball",modified
+2000,NOBALL.P32,NOBALL.C06,Law 41.5 (Limitation of on side fielders),"there shall not be more than two fielders, other than the wicket-keeper, behind the popping crease on the on side",modified
+2000,NOBALL.P33,NOBALL.C06,Law 41.6 (Fielders not to encroach on the pitch),"no fielder, other than the bowler, may have any part of his person grounded on or extended over the pitch",modified
+2000,NOBALL.P35,NOBALL.C07,"Law 42.6(a), 42.7 (Dangerous and unfair bowling)",The bowling of fast short pitched balls is dangerous and unfair if the umpire at the bowler's end considers ... at the first instance the umpire at the bowler's end shall call and signal No ball,modified
+2000,NOBALL.P36,NOBALL.P35,Law 42.6(a)(ii),"Any delivery which, after pitching, passes or would have passed over head height of the striker standing upright at the crease",new
+2000,NOBALL.P37,NOBALL.C07,Law 42.6(b) (Bowling of high full pitched balls),"Any delivery, other than a slow paced one, which passes or would have passed on the full above waist height of the striker",modified
+2000,NOBALL.P39,NOBALL.P37,Law 42.8 (Deliberate bowling of high full pitched balls),"If the umpire considers that a high full pitch which is deemed to be dangerous and unfair, as defined in 6(b) above, was deliberately bowled",new
+2000,NOBALL.P40,NOBALL.C08,Law 24.6 (Ball bouncing more than twice or rolling along the ground),bounces more than twice ... rolls along the ground,new
+2000,NOBALL.P42,NOBALL.C08,Law 24.7 (Ball coming to rest in front of striker's wicket),If a ball delivered by the bowler comes to rest in front of the line of the striker's wicket,new
+2000,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,unchanged
+2000,NOBALL.P45,NOBALL.C09,Law 24.9 (Revoking a call of No ball),An umpire shall revoke the call of No ball if the ball does not leave the bowler's hand for any reason.,modified
+2000,NOBALL.P46,NOBALL.C09,Law 24.10 (No ball to over-ride Wide),A call of No ball shall over-ride the call of Wide ball at any time.,new
+2000,NOBALL.P47,NOBALL.C09,Law 24.11 (Ball not dead),The ball does not become dead on the call of No ball,moved
+2000,NOBALL.P48,NOBALL.C10,Law 24.13 (Runs resulting from a No ball - how scored),shall be credited to the striker if the ball has been struck by the bat,modified
+2000,NOBALL.P50,NOBALL.C10,Law 24.12 (Penalty for a No ball),"A penalty of one run shall be awarded instantly on the call of No ball ... in addition to any other runs scored, any boundary allowance and any other penalties awarded",modified
+2000,NOBALL.P52,NOBALL.P50,Law 24.12 (Penalty for a No ball),penalty shall stand even if a batsman is dismissed,modified
+2000,NOBALL.P53,NOBALL.C10,Law 24.13 (Runs resulting from a No ball - how scored),be scored as No ball extras,modified
+2000,NOBALL.P55,NOBALL.P53,Law 26.2(b) (Leg byes),"If No ball has been called, the runs in (a) above, together with the penalty for the No ball, shall be scored as No ball extras.",new
+2000,NOBALL.P56,NOBALL,Law 24.14 (No ball not to count),A No ball shall not count as one of the over.,modified
+2000,NOBALL.P59,NOBALL.C12,Law 24.13 (Runs resulting from a No ball),shall be debited against the bowler,new
+2000,NOBALL.P63,NOBALL,Law 24.15 (Out from a No ball),"When No ball has been called, neither batsman shall be out under any of the Laws except 33 (Handled the ball), 34",modified
+2000,NOBALL.P64,NOBALL.P63,Law 39.1(a)(ii) (Out Stumped),he is receiving a ball which is not a No ball,moved
+2000,NOBALL.P66,NOBALL.P63,Law 38.2(e) (Batsman not Run out),"he is out of his ground, not attempting a run and his wicket is fairly put down by the wicket-keeper without the intervention of another member of the fielding side, if No ball has been called",modified
+2008,NOBALL,,,,unchanged
+2008,NOBALL.C01,NOBALL,,,unchanged
+2008,NOBALL.C02,NOBALL,,,unchanged
+2008,NOBALL.C03,NOBALL,,,unchanged
+2008,NOBALL.C04,NOBALL,,,unchanged
+2008,NOBALL.C05,NOBALL,,,unchanged
+2008,NOBALL.C06,NOBALL.C05,,,unchanged
+2008,NOBALL.C07,NOBALL.C05,,,unchanged
+2008,NOBALL.C08,NOBALL.C05,,,unchanged
+2008,NOBALL.C09,NOBALL,,,unchanged
+2008,NOBALL.C10,NOBALL,,,unchanged
+2008,NOBALL.C12,NOBALL,,,unchanged
+2008,NOBALL.P02,NOBALL.C01,Law 24.2 (No ball: Fair delivery - the arm),For a delivery to be fair in respect of the arm the ball must not be thrown,unchanged
+2008,NOBALL.P03,NOBALL.P02,Law 24.2(a) (No ball),"If, in the opinion of either umpire, the ball has been thrown, he shall",unchanged
+2008,NOBALL.P06,NOBALL.P03,Law 24.2 (No ball),it is the primary responsibility of the striker's end umpire to ensure the fairness of a delivery in this respect,unchanged
+2008,NOBALL.P07,NOBALL.C01,Law 24.3 (Definition of fair delivery - the arm),"A ball is fairly delivered in respect of the arm if, once the bowler's arm has reached the level of the shoulder in the delivery swing, the elbow joint is not straightened partially or completely",unchanged
+2008,NOBALL.P08,NOBALL.P03,Law 24.2(a)-(c) (No ball),"caution the bowler, when the ball is dead. This caution shall apply throughout the innings ... indicating to the bowler that this is a final warning",unchanged
+2008,NOBALL.P09,NOBALL.C03,Law 24.1(a) (Mode of delivery),"The umpire shall ascertain whether the bowler intends to bowl right handed or left handed, over or round the wicket",unchanged
+2008,NOBALL.P10,NOBALL.P09,Law 24.1(a) (Mode of delivery),It is unfair if the bowler fails to notify the umpire of a change in his mode of delivery. In this case the umpire shall call and signal No ball.,unchanged
+2008,NOBALL.P11,NOBALL.C03,Law 24.1(b) (Mode of delivery),Underarm bowling shall not be permitted except by special agreement before the match.,unchanged
+2008,NOBALL.P13,NOBALL.C02,Law 24.5(i) (Fair delivery - the feet),the bowler's back foot must land within and not touching the return crease,unchanged
+2008,NOBALL.P14,NOBALL.C02,Law 24.5 (Fair delivery - the feet),"If the umpire at the bowler's end is not satisfied that both these conditions have been met, he shall call and signal No ball.",unchanged
+2008,NOBALL.P16,NOBALL.C02,Law 24.5(ii) (Fair delivery - the feet),"the bowler's front foot must land with some part of the foot, whether grounded or raised, behind the popping crease",unchanged
+2008,NOBALL.P27,NOBALL.C04,Law 24.4 (Bowler throwing towards striker's end before delivery),If the bowler throws the ball towards the striker's end before,unchanged
+2008,NOBALL.P28,NOBALL.P27,Law 24.4,"However, the procedure stated in 2 above of caution, informing, final warning, action against the bowler and reporting shall not apply.",unchanged
+2008,NOBALL.P29,NOBALL.C05,Law 24.8 (Call of No ball for infringement of other Laws),"In addition to the instances above, an umpire shall call and signal No ball as required by the following Laws.",unchanged
+2008,NOBALL.P31,NOBALL.C06,Law 40.3 (Position of wicket-keeper),"In the event of the wicket-keeper contravening this Law, the umpire at the striker's end shall call and signal No ball as soon as possible after the delivery of the ball",unchanged
+2008,NOBALL.P32,NOBALL.C06,Law 41.5 (Limitation of on side fielders),"there shall not be more than two fielders, other than the wicket-keeper, behind the popping crease on the on side",unchanged
+2008,NOBALL.P33,NOBALL.C06,Law 41.6 (Fielders not to encroach on the pitch),"no fielder, other than the bowler, may have any part of his person grounded on or extended over the pitch",unchanged
+2008,NOBALL.P35,NOBALL.C07,"Law 42.6(a), 42.7",As soon as the umpire at the bowler's end decides under 6(a) above that the bowling of fast short pitched balls has become dangerous and unfair,modified
+2008,NOBALL.P36,NOBALL.P35,Law 42.6(a)(ii),"Any delivery which, after pitching, passes or would have passed over head height of the striker standing upright at the crease",unchanged
+2008,NOBALL.P37,NOBALL.C07,Law 42.6(b) (Bowling of high full pitched balls),"Any delivery, other than a slow paced one, which passes or would have passed on the full above waist height of the striker",unchanged
+2008,NOBALL.P39,NOBALL.P37,Law 42.8 (Deliberate bowling of high full pitched balls),"If the umpire considers that a high full pitch which is deemed to be dangerous and unfair, as defined in 6(b) above, was deliberately bowled",unchanged
+2008,NOBALL.P40,NOBALL.C08,Law 24.6 (Ball bouncing more than twice or rolling along the ground),bounces more than twice ... rolls along the ground,unchanged
+2008,NOBALL.P42,NOBALL.C08,Law 24.7 (Ball coming to rest in front of striker's wicket),If a ball delivered by the bowler comes to rest in front of the line of the striker's wicket,unchanged
+2008,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,unchanged
+2008,NOBALL.P45,NOBALL.C09,Law 24.9 (Revoking a call of No ball),An umpire shall revoke the call of No ball if the ball does not leave the bowler's hand for any reason.,unchanged
+2008,NOBALL.P46,NOBALL.C09,Law 24.10 (No ball to over-ride Wide),A call of No ball shall over-ride the call of Wide ball at any time.,unchanged
+2008,NOBALL.P47,NOBALL.C09,Law 24.11 (Ball not dead),The ball does not become dead on the call of No ball,unchanged
+2008,NOBALL.P48,NOBALL.C10,Law 24.13 (Runs resulting from a No ball - how scored),shall be credited to the striker if the ball has been struck by the bat,unchanged
+2008,NOBALL.P50,NOBALL.C10,Law 24.12 (Penalty for a No ball),"A penalty of one run shall be awarded instantly on the call of No ball ... in addition to any other runs scored, any boundary allowance and any other penalties awarded",unchanged
+2008,NOBALL.P52,NOBALL.P50,Law 24.12 (Penalty for a No ball),penalty shall stand even if a batsman is dismissed,unchanged
+2008,NOBALL.P53,NOBALL.C10,Law 24.13 (Runs resulting from a No ball - how scored),be scored as No ball extras,unchanged
+2008,NOBALL.P55,NOBALL.P53,Law 26.2(b)(ii) (Leg byes),"if No ball has been called, be scored together with the penalty for the No ball as No ball extras",modified
+2008,NOBALL.P56,NOBALL,Law 24.14 (No ball not to count),A No ball shall not count as one of the over.,unchanged
+2008,NOBALL.P59,NOBALL.C12,Law 24.13 (Runs resulting from a No ball),shall be debited against the bowler,unchanged
+2008,NOBALL.P63,NOBALL,Law 24.15 (Out from a No ball),"When No ball has been called, neither batsman shall be out under any of the Laws except 33 (Handled the ball), 34",unchanged
+2008,NOBALL.P64,NOBALL.P63,Law 39.1(a)(ii) (Out Stumped),he is receiving a ball which is not a No ball,unchanged
+2008,NOBALL.P66,NOBALL.P63,Law 38.2(e) (Batsman not Run out),"he is out of his ground, not attempting a run and his wicket is fairly put down by the wicket-keeper without the intervention of another member of the fielding side, if No ball has been called",unchanged
+2010,NOBALL,,,,unchanged
+2010,NOBALL.C01,NOBALL,,,unchanged
+2010,NOBALL.C02,NOBALL,,,unchanged
+2010,NOBALL.C03,NOBALL,,,unchanged
+2010,NOBALL.C04,NOBALL,,,unchanged
+2010,NOBALL.C05,NOBALL,,,unchanged
+2010,NOBALL.C06,NOBALL.C05,,,unchanged
+2010,NOBALL.C07,NOBALL.C05,,,unchanged
+2010,NOBALL.C08,NOBALL.C05,,,unchanged
+2010,NOBALL.C09,NOBALL,,,unchanged
+2010,NOBALL.C10,NOBALL,,,unchanged
+2010,NOBALL.C12,NOBALL,,,unchanged
+2010,NOBALL.P02,NOBALL.C01,Law 24.2 (No ball: Fair delivery - the arm),For a delivery to be fair in respect of the arm the ball must not be thrown,unchanged
+2010,NOBALL.P03,NOBALL.P02,Law 24.2(a) (No ball),"If, in the opinion of either umpire, the ball has been thrown, he shall call and signal No ball",unchanged
+2010,NOBALL.P06,NOBALL.P03,Law 24.2 (No ball),it is the primary responsibility of the striker's end umpire to assess the fairness of a delivery in this respect,modified
+2010,NOBALL.P07,NOBALL.C01,Law 24.3 (Definition of fair delivery - the arm),"A ball is fairly delivered in respect of the arm if, once the bowler's arm has reached the level of the shoulder in the delivery swing, the elbow joint is not straightened partially or completely",unchanged
+2010,NOBALL.P08,NOBALL.P03,Law 24.2(a)-(d) (No ball),caution the bowler. This caution shall apply throughout ... indicating to the bowler that this is a final warning ... direct the captain of the fielding side to suspend the bowler forthwith,modified
+2010,NOBALL.P09,NOBALL.C03,Law 24.1(a) (Mode of delivery),"The umpire shall ascertain whether the bowler intends to bowl right handed or left handed, over or round the wicket",unchanged
+2010,NOBALL.P10,NOBALL.P09,Law 24.1(a) (Mode of delivery),It is unfair if the bowler fails to notify the umpire of a change in his mode of delivery. In this case the umpire shall call and signal No ball.,unchanged
+2010,NOBALL.P11,NOBALL.C03,Law 24.1(b) (Mode of delivery),Underarm bowling shall not be permitted except by special agreement before the match.,unchanged
+2010,NOBALL.P13,NOBALL.C02,Law 24.5(a) (Fair delivery - the feet),the bowler's back foot must land within and not touching the return crease appertaining to his stated mode of delivery,modified
+2010,NOBALL.P14,NOBALL.C02,Law 24.5 (Fair delivery - the feet),"If the bowler's end umpire is not satisfied that all of these three conditions have been met, he shall call and signal No ball.",modified
+2010,NOBALL.P16,NOBALL.C02,Law 24.5(b) (Fair delivery - the feet),"the bowler's front foot must land with some part of the foot, whether grounded or raised ... behind the popping crease",modified
+2010,NOBALL.P17,NOBALL.C02,Law 24.5(b)(i) (Fair delivery - the feet),on the same side of the imaginary line joining the two middle stumps as the return crease described in (a) above,new
+2010,NOBALL.P27,NOBALL.C04,Law 24.4 (Bowler throwing towards striker's end before delivery),If the bowler throws the ball towards the striker's end before,unchanged
+2010,NOBALL.P28,NOBALL.P27,Law 24.4,"However, the procedure stated in 2 above of caution, informing, final warning, action against the bowler and reporting shall not apply.",unchanged
+2010,NOBALL.P29,NOBALL.C05,Law 24.8 (Call of No ball for infringement of other Laws),"In addition to the instances above, No ball is to be called and signalled as required by the following Laws.",modified
+2010,NOBALL.P31,NOBALL.C06,Law 40.3 (Position of wicket-keeper),"In the event of the wicket-keeper contravening this Law, the striker's end umpire shall call and signal No ball as soon as possible after the delivery of the ball",modified
+2010,NOBALL.P32,NOBALL.C06,Law 41.5 (Limitation of on side fielders),"there shall not be more than two fielders, other than the wicket-keeper, behind the popping crease on the on side",unchanged
+2010,NOBALL.P33,NOBALL.C06,Law 41.6 (Fielders not to encroach on the pitch),"no fielder, other than the bowler, may have any part of his person grounded on or extended over the pitch",unchanged
+2010,NOBALL.P35,NOBALL.C07,"Law 42.6(a), 42.7",As soon as the bowler's end umpire decides under 6(a) above that the bowling of fast short pitched balls has become dangerous and unfair,modified
+2010,NOBALL.P36,NOBALL.P35,Law 42.6(a)(ii),"Any delivery which, after pitching, passes or would have passed over head height of the striker standing upright at the popping crease",modified
+2010,NOBALL.P37,NOBALL.C07,Law 42.6(b) (Bowling of high full pitched balls),"Any delivery, other than a slow paced one, which passes or would have passed on the full above waist height of the striker",unchanged
+2010,NOBALL.P39,NOBALL.P37,Law 42.8 (Deliberate bowling of high full pitched balls),If the umpire considers that a bowler deliberately bowled a high full pitched ball,modified
+2010,NOBALL.P40,NOBALL.C08,Law 24.6 (Ball bouncing more than twice or rolling along the ground),bounces more than twice ... rolls along the ground,unchanged
+2010,NOBALL.P42,NOBALL.C08,Law 24.7 (Ball coming to rest in front of striker's wicket),If a ball delivered by the bowler comes to rest in front of the line of the striker's wicket,unchanged
+2010,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,unchanged
+2010,NOBALL.P45,NOBALL.C09,Law 24.9 (Revoking a call of No ball),An umpire shall revoke his call of No ball if the ball does not leave the bowler's hand for any reason.,modified
+2010,NOBALL.P46,NOBALL.C09,Law 24.10 (No ball to over-ride Wide),A call of No ball shall over-ride the call of Wide ball at any time.,unchanged
+2010,NOBALL.P47,NOBALL.C09,Law 24.11 (Ball not dead),The ball does not become dead on the call of No ball,unchanged
+2010,NOBALL.P48,NOBALL.C10,Law 24.13 (Runs resulting from a No ball - how scored),shall be credited to the striker if the ball has been struck by the bat,unchanged
+2010,NOBALL.P50,NOBALL.C10,Law 24.12 (Penalty for a No ball),"A penalty of one run shall be awarded instantly on the call of No ball ... in addition to any other runs scored, any boundary allowance and any other runs awarded for penalties",modified
+2010,NOBALL.P52,NOBALL.P50,Law 24.12 (Penalty for a No ball),penalty shall stand even if a batsman is dismissed,unchanged
+2010,NOBALL.P53,NOBALL.C10,Law 24.13 (Runs resulting from a No ball - how scored),be scored as No ball extras,unchanged
+2010,NOBALL.P55,NOBALL.P53,Law 26.2(c)(ii) (Leg byes),"if No ball has been called, be scored together with the penalty for the No ball, as No ball extras",unchanged
+2010,NOBALL.P56,NOBALL,Law 24.14 (No ball not to count),A No ball shall not count as one of the over.,unchanged
+2010,NOBALL.P59,NOBALL.C12,Law 24.13 (Runs resulting from a No ball),shall be debited against the bowler,unchanged
+2010,NOBALL.P63,NOBALL,Law 24.15 (Out from a No ball),"When No ball has been called, neither batsman shall be out under any of the Laws except 33 (Handled the ball), 34",unchanged
+2010,NOBALL.P64,NOBALL.P63,Law 39.1(a)(i) (Out Stumped),a ball which is not a No ball is delivered,modified
+2010,NOBALL.P66,NOBALL.P63,Law 38.2(e) (Batsman not Run out),No ball has been called and (i) he is out of his ground not attempting a run and (ii) the wicket is fairly put down by the wicket-keeper,modified
+2017,NOBALL,,,,unchanged
+2017,NOBALL.C01,NOBALL,,,unchanged
+2017,NOBALL.C02,NOBALL,,,unchanged
+2017,NOBALL.C03,NOBALL,,,unchanged
+2017,NOBALL.C04,NOBALL,,,unchanged
+2017,NOBALL.C05,NOBALL,,,unchanged
+2017,NOBALL.C06,NOBALL.C05,,,unchanged
+2017,NOBALL.C07,NOBALL.C05,,,unchanged
+2017,NOBALL.C08,NOBALL.C05,,,unchanged
+2017,NOBALL.C09,NOBALL,,,unchanged
+2017,NOBALL.C10,NOBALL,,,unchanged
+2017,NOBALL.C12,NOBALL,,,unchanged
+2017,NOBALL.P02,NOBALL.C01,Law 21.2 (No ball: Fair delivery - the arm),For a delivery to be fair in respect of the arm the ball must not be thrown,moved
+2017,NOBALL.P03,NOBALL.P02,Law 21.3.1 (No ball: Ball thrown or delivered underarm),"if in the opinion of either umpire, the ball has been thrown or",moved
+2017,NOBALL.P06,NOBALL.P03,Law 21.2 (No ball),primary responsibility of the striker's end umpire to assess the fairness of a delivery,moved
+2017,NOBALL.P07,NOBALL.C01,Law 21.2 (Fair delivery - the arm),"A ball is fairly delivered in respect of the arm if, once the bowler's arm has reached the level of the shoulder in the delivery swing, the elbow joint is not straightened partially or completely",moved
+2017,NOBALL.P08,NOBALL.P03,Law 21.3 (Ball thrown or delivered underarm - action by umpires),"warn the bowler, indicating that this is a first and final warning",modified
+2017,NOBALL.P09,NOBALL.C03,Law 21.1.1 (Mode of delivery),"The umpire shall ascertain whether the bowler intends to bowl right handed or left handed, over or round the wicket",moved
+2017,NOBALL.P10,NOBALL.P09,Law 21.1.1 (Mode of delivery),It is unfair if the bowler fails to notify the umpire of a change ... In this case the umpire shall call and signal No ball,moved
+2017,NOBALL.P11,NOBALL.C03,Law 21.1.2 (Mode of delivery),Underarm bowling shall not be permitted except by special agreement before the match.,moved
+2017,NOBALL.P12,NOBALL.P11,Law 21.3 (Ball thrown or delivered underarm),"delivered underarm, that umpire shall call and signal No ball",new
+2017,NOBALL.P13,NOBALL.C02,Law 21.5.1 (Fair delivery - the feet),the bowler's back foot must land within and not touching the return crease appertaining to his/her stated mode of delivery,moved
+2017,NOBALL.P14,NOBALL.C02,Law 21.5 (Fair delivery - the feet),"is not satisfied that all of these three conditions have been met, he/she shall call and signal No ball",moved
+2017,NOBALL.P16,NOBALL.C02,Law 21.5.2 (Fair delivery - the feet),"the bowler's front foot must land with some part of the foot, whether grounded or raised ... behind the popping crease",moved
+2017,NOBALL.P17,NOBALL.C02,Law 21.5.2 (Fair delivery - the feet),on the same side of the imaginary line joining the two middle stumps as the return crease described in 21.5.1,moved
+2017,NOBALL.P18,NOBALL.P16,Law 41.8 (Unfair play: Bowling of deliberate front-foot No ball),If the umpire considers that the bowler has delivered a deliberate front-foot No ball,new
+2017,NOBALL.P27,NOBALL.C04,Law 21.4 (Bowler throwing towards striker's end before delivery),"If the bowler throws the ball towards the striker's end before entering the delivery stride, either umpire shall call and signal No ball",moved
+2017,NOBALL.P28,NOBALL.P27,Law 21.4,"However, the procedure stated in 21.3 of first and final ... warning, informing, action against the bowler and reporting shall not apply",moved
+2017,NOBALL.P29,NOBALL.C05,Law 21.11 (Call of No ball for infringement of other Laws),"In addition to the instances above, No ball is to be called and signalled as required by the following Laws",modified
+2017,NOBALL.P30,NOBALL.C05,Law 21.6 (Bowler breaking wicket in delivering ball),"Either umpire shall call and signal No ball if, other than in an attempt to run out the non-striker",new
+2017,NOBALL.P31,NOBALL.C06,Law 27.3.2 (Position of wicket-keeper),"In the event of the wicket-keeper contravening this Law, the striker's end umpire shall call and signal No ball as soon as applicable after the delivery of the ball",moved
+2017,NOBALL.P32,NOBALL.C06,Law 28.4 (Limitation of on side fielders),"there shall not be more than two fielders, other than the wicket-keeper, behind the popping crease on the on side",moved
+2017,NOBALL.P33,NOBALL.C06,Law 28.5 (Fielders not to encroach on pitch),"no fielder, other than the bowler, may have any part of his/her person grounded on or extended over the pitch",moved
+2017,NOBALL.P34,NOBALL.C06,Law 21.9 (Fielder intercepting a delivery),a ball delivered by the bowler makes contact with any part of a fielder's person before it either makes contact with the striker's bat or person,new
+2017,NOBALL.P35,NOBALL.C07,Law 41.6 (Bowling of dangerous and unfair short pitched deliveries),As soon as the umpire decides that the bowling of short pitched deliveries has become dangerous under 41.6.1,modified
+2017,NOBALL.P36,NOBALL.C07,Law 21.10 (Ball bouncing over head height of striker),"The umpire shall call and signal No ball for any delivery which, after pitching, passes or would have passed over head height of the striker",reparented
+2017,NOBALL.P37,NOBALL.C07,Law 41.7.1 (Bowling of dangerous and unfair non-pitching deliveries),"Any delivery, which passes or would have passed, without pitching, above waist height of the striker standing upright at the popping crease, is to be deemed dangerous and unfair",modified
+2017,NOBALL.P39,NOBALL.P37,Law 41.7 (non-pitching deliveries),If the umpire considers that a bowler deliberately bowled a non-pitching delivery,moved
+2017,NOBALL.P40,NOBALL.C08,"Law 21.7 (Ball bouncing more than once, rolling along the ground or pitching off the pitch)",bounces more than once or rolls along the ground before it reaches the popping crease,modified
+2017,NOBALL.P41,NOBALL.C08,Law 21.7,or pitches wholly or partially off the pitch as defined in Law 6.1,new
+2017,NOBALL.P42,NOBALL.C08,Law 21.8 (Ball coming to rest in front of striker's wicket),If a ball delivered by the bowler comes to rest in front of the line of the striker's wicket,moved
+2017,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,unchanged
+2017,NOBALL.P45,NOBALL.C09,Law 21.12 (Revoking a call of No ball),An umpire shall revoke the call of No ball if Dead ball is called under any of Laws 20.4.2.4 to 20.4.2.9,modified
+2017,NOBALL.P46,NOBALL.C09,Law 21.13 (No ball to over-ride Wide),A call of No ball shall over-ride the call of Wide ball at any,moved
+2017,NOBALL.P47,NOBALL.C09,Law 21.14 (Ball not dead),The ball does not become dead on the call of No ball.,moved
+2017,NOBALL.P48,NOBALL.C10,Law 21.16 (Runs resulting from a No ball - how scored),shall be credited to the striker if the ball has been struck by the bat,moved
+2017,NOBALL.P50,NOBALL.C10,Law 21.15 (Penalty for a No ball),A penalty of one run shall be awarded instantly on the call of No ball.,moved
+2017,NOBALL.P52,NOBALL.P50,Law 21.15 (Penalty for a No ball),the penalty shall stand even if a batsman is dismissed,moved
+2017,NOBALL.P53,NOBALL.C10,Law 21.16 (Runs resulting from a No ball - how scored),otherwise they shall also be scored as Byes or Leg byes as appropriate,modified
+2017,NOBALL.P54,NOBALL.P53,Law 23.1 (Byes),"If the ball, delivered by the bowler, not being a Wide, passes the striker ... Additionally, if the delivery is a No ball, the one run penalty for such a delivery shall be incurred.",new
+2017,NOBALL.P56,NOBALL,Law 21.17 (No ball not to count),A No ball shall not count as one of the over.,moved
+2017,NOBALL.P59,NOBALL.C12,Law 21.16; Law 18.10.3,The one run penalty shall be scored as a No ball extra and shall be debited against the bowler.,modified
+2017,NOBALL.P63,NOBALL,Law 21.18 (Out from a No ball),"neither batsman shall be out under any of the Laws except 34 (Hit the ball twice), 37 (Obstructing the field) or 38 (Run out)",modified
+2017,NOBALL.P64,NOBALL.P63,Law 39.1.1 (Out Stumped),a ball which is delivered is not called No ball,moved
+2017,NOBALL.P66,NOBALL.P63,Law 38.2.2.2 (Batsman not out Run out),No ball has been called ... and he/she is out of his/her ground not attempting a run,moved
+2019,NOBALL,,,,unchanged
+2019,NOBALL.C01,NOBALL,,,unchanged
+2019,NOBALL.C02,NOBALL,,,unchanged
+2019,NOBALL.C03,NOBALL,,,unchanged
+2019,NOBALL.C04,NOBALL,,,unchanged
+2019,NOBALL.C05,NOBALL,,,unchanged
+2019,NOBALL.C06,NOBALL.C05,,,unchanged
+2019,NOBALL.C07,NOBALL.C05,,,unchanged
+2019,NOBALL.C08,NOBALL.C05,,,unchanged
+2019,NOBALL.C09,NOBALL,,,unchanged
+2019,NOBALL.C10,NOBALL,,,unchanged
+2019,NOBALL.C12,NOBALL,,,unchanged
+2019,NOBALL.P02,NOBALL.C01,Law 21.2 (No ball: Fair delivery - the arm),For a delivery to be fair in respect of the arm the ball must not be thrown,unchanged
+2019,NOBALL.P03,NOBALL.P02,Law 21.3.1 (No ball: Ball thrown or delivered underarm),"if in the opinion of either umpire, the ball has been thrown or",unchanged
+2019,NOBALL.P06,NOBALL.P03,Law 21.2 (No ball),primary responsibility of the striker's end umpire to assess the fairness of a delivery,unchanged
+2019,NOBALL.P07,NOBALL.C01,Law 21.2 (Fair delivery - the arm),"A ball is fairly delivered in respect of the arm if, once the bowler's arm has reached the level of the shoulder in the delivery swing, the elbow joint is not straightened partially or completely",unchanged
+2019,NOBALL.P08,NOBALL.P03,Law 21.3 (Ball thrown or delivered underarm - action by umpires),"warn the bowler, indicating that this is a first and final warning",unchanged
+2019,NOBALL.P09,NOBALL.C03,Law 21.1.1 (Mode of delivery),"The umpire shall ascertain whether the bowler intends to bowl right handed or left handed, over or round the wicket",unchanged
+2019,NOBALL.P10,NOBALL.P09,Law 21.1.1 (Mode of delivery),It is unfair if the bowler fails to notify the umpire of a change ... In this case the umpire shall call and signal No ball,unchanged
+2019,NOBALL.P11,NOBALL.C03,Law 21.1.2 (Mode of delivery),Underarm bowling shall not be permitted except by special agreement before the match.,unchanged
+2019,NOBALL.P12,NOBALL.P11,Law 21.3 (Ball thrown or delivered underarm),"delivered underarm, that umpire shall call and signal No ball",unchanged
+2019,NOBALL.P13,NOBALL.C02,Law 21.5.1 (Fair delivery - the feet),the bowler's back foot must land within and not touching the return crease appertaining to his/her stated mode of delivery,unchanged
+2019,NOBALL.P14,NOBALL.C02,Law 21.5 (Fair delivery - the feet),"is not satisfied that all of these three conditions have been met, he/she shall call and signal No ball",unchanged
+2019,NOBALL.P16,NOBALL.C02,Law 21.5.2 (Fair delivery - the feet),"the bowler's front foot must land with some part of the foot, whether grounded or raised ... behind the popping crease",unchanged
+2019,NOBALL.P17,NOBALL.C02,Law 21.5.2 (Fair delivery - the feet),on the same side of the imaginary line joining the two middle stumps as the return crease described in 21.5.1,unchanged
+2019,NOBALL.P18,NOBALL.P16,Law 41.8 (Unfair play: Bowling of deliberate front-foot No ball),If the umpire considers that the bowler has delivered a deliberate front-foot No ball,unchanged
+2019,NOBALL.P27,NOBALL.C04,Law 21.4 (Bowler throwing towards striker's end before delivery),"If the bowler throws the ball towards the striker's end before entering the delivery stride, either umpire shall call and signal No ball",unchanged
+2019,NOBALL.P28,NOBALL.P27,Law 21.4,"However, the procedure stated in 21.3 of first and final ... warning, informing, action against the bowler and reporting shall not apply",unchanged
+2019,NOBALL.P29,NOBALL.C05,Law 21.11 (Call of No ball for infringement of other Laws),"In addition to the instances above, No ball is to be called and signalled as required by the following Laws",unchanged
+2019,NOBALL.P30,NOBALL.C05,Law 21.6 (Bowler breaking wicket in delivering ball),If the ball is delivered and if the non-striker is not dismissed under Law 41.16,modified
+2019,NOBALL.P31,NOBALL.C06,Law 27.3.2 (Position of wicket-keeper),"In the event of the wicket-keeper contravening this Law, the striker's end umpire shall call and signal No ball as soon as applicable after the delivery of the ball",unchanged
+2019,NOBALL.P32,NOBALL.C06,Law 28.4 (Limitation of on side fielders),"there shall not be more than two fielders, other than the wicket-keeper, behind the popping crease on the on side",unchanged
+2019,NOBALL.P33,NOBALL.C06,Law 28.5 (Fielders not to encroach on pitch),"no fielder, other than the bowler, may have any part of his/her person grounded on or extended over the pitch",unchanged
+2019,NOBALL.P34,NOBALL.C06,Law 21.9 (Fielder intercepting a delivery),a ball delivered by the bowler makes contact with any part of a fielder's person before it either makes contact with the striker's bat or person,unchanged
+2019,NOBALL.P35,NOBALL.C07,Law 41.6 (Bowling of dangerous and unfair short pitched deliveries),As soon as the umpire decides that the bowling of short pitched deliveries has become dangerous under 41.6.1,unchanged
+2019,NOBALL.P36,NOBALL.C07,Law 21.10 (Ball bouncing over head height of striker),"The umpire shall call and signal No ball for any delivery which, after pitching, passes or would have passed over head height of the striker",unchanged
+2019,NOBALL.P37,NOBALL.C07,Law 41.7.1 (Bowling of dangerous and unfair non-pitching deliveries),"above waist height of the striker standing upright at the popping crease, is unfair. Whenever such a delivery is bowled, the umpire shall call and signal No ball.",modified
+2019,NOBALL.P39,NOBALL.P37,Law 41.7 (non-pitching deliveries),If the umpire considers that a bowler deliberately bowled a non-pitching delivery,unchanged
+2019,NOBALL.P40,NOBALL.C08,"Law 21.7 (Ball bouncing more than once, rolling along the ground or pitching off the pitch)",bounces more than once or rolls along the ground before it reaches the popping crease,unchanged
+2019,NOBALL.P41,NOBALL.C08,Law 21.7,or pitches wholly or partially off the pitch as defined in Law 6.1,unchanged
+2019,NOBALL.P42,NOBALL.C08,Law 21.8 (Ball coming to rest in front of striker's wicket),If a ball delivered by the bowler comes to rest in front of,unchanged
+2019,NOBALL.P44,NOBALL.C09,Law 3 Signals (2017: Law 2.13),No Ball - by extending one arm horizontally,unchanged
+2019,NOBALL.P45,NOBALL.C09,Law 21.12 (Revoking a call of No ball),"An umpire shall revoke the call of No ball if Dead ball is called under any of Laws 20.4.2.4, 20.4.2.5, 20.4.2.6, 20.4.2.8 or 20.4.2.9",modified
+2019,NOBALL.P46,NOBALL.C09,Law 21.13 (No ball to over-ride Wide),A call of No ball shall over-ride the call of Wide ball at any,unchanged
+2019,NOBALL.P47,NOBALL.C09,Law 21.14 (Ball not dead),The ball does not become dead on the call of No ball.,unchanged
+2019,NOBALL.P48,NOBALL.C10,Law 21.16 (Runs resulting from a No ball - how scored),shall be credited to the striker if the ball has been struck by the bat,unchanged
+2019,NOBALL.P50,NOBALL.C10,Law 21.15 (Penalty for a No ball),A penalty of one run shall be awarded instantly on the call of No ball.,unchanged
+2019,NOBALL.P52,NOBALL.P50,Law 21.15 (Penalty for a No ball),the penalty shall stand even if a batsman is dismissed,unchanged
+2019,NOBALL.P53,NOBALL.C10,Law 21.16 (Runs resulting from a No ball - how scored),otherwise they shall also be scored as Byes or Leg byes as appropriate,unchanged
+2019,NOBALL.P54,NOBALL.P53,Law 23.1 (Byes),"If the ball, delivered by the bowler, not being a Wide, passes the striker ... Additionally, if the delivery is a No ball, the one run penalty for such a delivery shall be incurred.",unchanged
+2019,NOBALL.P56,NOBALL,Law 21.17 (No ball not to count),A No ball shall not count as one of the over.,unchanged
+2019,NOBALL.P59,NOBALL.C12,Law 21.16; Law 18.10.3,The one run penalty shall be scored as a No ball extra and shall be debited against the bowler.,unchanged
+2019,NOBALL.P63,NOBALL,Law 21.18 (Out from a No ball),"neither batsman shall be out under any of the Laws except 34 (Hit the ball twice), 37 (Obstructing the field) or 38 (Run out)",unchanged
+2019,NOBALL.P64,NOBALL.P63,Law 39.1.1 (Out Stumped),a ball which is delivered is not called No ball,unchanged
+2019,NOBALL.P66,NOBALL.P63,Law 38.2.2.2 (Batsman not out Run out),No ball has been called ... and he/she is out of his/her ground not attempting a run,unchanged
+2019,NOBALL.P67,NOBALL.P63,Law 34.3 (Ball lawfully struck more than once),The striker may guard his/her wicket even if the delivery is a No ball.,new
+2019,NOBALL.P68,NOBALL.P63,Law 37.3.3 (Obstructing a ball from being caught),If an obstruction or distraction takes place from a No ball then the batsman who caused the obstruction or distraction will be out Obstructing the field.,new
+2019,NOBALL.P70,NOBALL.C07,Appendix A.6.7 (Definitions),"For the purposes of these Laws, waist height is defined as the point at which the top of the batsman's trousers would conventionally be",new

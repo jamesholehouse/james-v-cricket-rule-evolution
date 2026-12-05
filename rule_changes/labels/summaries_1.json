@@ -1,0 +1,742 @@
+[
+ {
+  "event_id": "1752_1755_E001",
+  "sig": "f999f2ed47ef",
+  "summary": "The whole code is lightly modernised with no change of rule: nouns are capitalised, spellings updated, and the ball stops being 'she'/'her' and becomes 'it'. Other wording swaps ('cast of a piece of money' becomes 'Toss of a Piece of Money'; no-one may 'question' rather than 'ask' the umpire about a no-ball) do not alter the rules, and all measurements (22 yards, 3 ft 10 in crease, 22 in stumps, 5-6 oz ball) are the same. Rait Kerr describes the 1755 text as a slightly modernised 1752 version but gives no reason. Effectively a gender-neutral rewording of the ball, plus one OCR misreading ('awing' for 'giving') in the 1752 text."
+ },
+ {
+  "event_id": "1755_1774_E001",
+  "sig": "470f16239c3f",
+  "summary": "The unheaded 1755 opening paragraph (toss for pitching the wicket, 3 ft 10 in popping crease, 22 yards between wickets, bowling creases cut in line with the stumps) disappears as a block, and its contents are spread over separate 1774 headings for the bowling crease, the popping crease and the visiting side. The measurements carry over unchanged; the two real policy changes hidden in it (the visiting side's choice replacing the toss, and a redefined bowling crease) are summarised under those new headings. Mainly a reorganisation; Rait Kerr gives no reason."
+ },
+ {
+  "event_id": "1755_1774_E002",
+  "sig": "73f2999098ff",
+  "summary": "The Ball law (Law 1 in 1774) narrows the permitted weight from 'between five and six ounces' to between 5 1/2 and 5 3/4 oz, and adds that the ball cannot be changed during the game except with both sides' consent (replacing the umpires' duty to mark the ball so it could not be changed). Rait Kerr records the narrower weight but gives no specific reason; it is read as part of the 1774 code's general move to closer definition (inferred). The toss for innings that shared this 1755 paragraph moves to the new visiting-side law."
+ },
+ {
+  "event_id": "1755_1774_E003",
+  "sig": "4d2107f79ae2",
+  "summary": "The Umpires' law (Law 10 in 1774) is largely rewritten. The interval between innings goes from ten to fifteen minutes; once the umpire calls 'play', the side refusing loses the match (before, play had to be called three times); a hurt batsman may now come back later in the innings instead of no fresh man being allowed; umpires become 'sole judges of fair and unfair play, and all disputes'; the no-ball call moves here from the bowlers' law; and a short run is now called 'no notch' (no run). Several 1755 provisions vanish, including each umpire judging at his own wicket, umpires not being changed without consent, and the call of 'over'. Rait Kerr gives no reason for the new items and conjectures the omissions were careless drafting."
+ },
+ {
+  "event_id": "1755_1774_E004",
+  "sig": "557b1f157d3f",
+  "summary": "A new Bets section appears, settling wagers on individual players' runs ('notches'): the bet depends on both innings unless otherwise agreed, but if a side wins in one innings the first-innings runs decide it. Rait Kerr says the betting laws were introduced to meet the changing needs of gamblers as high-stakes matches grew."
+ },
+ {
+  "event_id": "1755_1774_E005",
+  "sig": "aaf276123f20",
+  "summary": "A new single-wicket rule says a striker who moves out of his ground to hit the ball gets no run for that stroke, 'unless he returns to his ground after he has struck the ball'. No source gives a reason. The rule dates from 1774, but the 'unless he returns' clause appears to come from a later unofficial printing (about 1786), because the dataset's '1774' text is that later printing; the labels flag this as suspect."
+ },
+ {
+  "event_id": "1755_1774_E006",
+  "sig": "351f082fd8d5",
+  "summary": "A new Bat law (Law 2) limits the bat to four and a quarter inches at its widest; before there was no width limit. Rait Kerr, quoting Nyren, ties it to a player named White who brought a bat as wide as the stumps; Hambledon fixed the limit in 1771 and the 1774 code confirmed it."
+ },
+ {
+  "event_id": "1755_1774_E007",
+  "sig": "eddaaf9891a5",
+  "summary": "The Stumps law keeps 22-inch stumps and a 6-inch bail but adds that 'by a subsequent meeting' three stumps are to be used instead of two, with two bails. Rait Kerr ties the third stump to a 1775 match in which Lumpy's deliveries passed three times between Small's two stumps, seen as unfair to the bowler; the two bails have no stated reason. These additions are later than 1774 (third stump about 1775, two bails about 1786): the dataset's '1774' text is a later printing of the code."
+ },
+ {
+  "event_id": "1755_1774_E008",
+  "sig": "ecd7b924fdd0",
+  "summary": "The bowling crease is redefined: instead of being 'cut in a direct line from each stump', it must be parallel with the stumps, three feet long, with a return crease, which appears for the first time. Rait Kerr records it but gives no specific reason (read as part of the 1774 drive for closer definition, inferred). It also moves out of the 1755 opening paragraph to its own heading."
+ },
+ {
+  "event_id": "1755_1774_E009",
+  "sig": "c516bff134b0",
+  "summary": "The popping-crease distance (3 ft 10 in) and the 22 yards between wickets, previously in the 1755 opening paragraph, now get their own heading 'The Popping-Crease' with the same values. Only a move (a split of the old paragraph); no rule changes."
+ },
+ {
+  "event_id": "1755_1774_E010",
+  "sig": "9957906e5580",
+  "summary": "The batsman's law ('Laws for the Strikers', listing how the striker is out) is rewritten and brings in the first L.B.W. law: out if he 'puts his leg before the wicket with a design to stop the ball' and so prevents it hitting the wicket. Rait Kerr reports Beldham's recollection that it was a cure for 'shabby' batting methods. Other changes, with no stated reason: a catch may come off the hand 'but not wrists' (was 'arms'); run out may be made with the ball in hand, and a stump must be struck out if the bail is already off; and batsmen may leave their ground before 'play' is called but can be put out by the bowler if they set off to run before delivery. Some old provisions are dropped, such as the batsman's partner being allowed to block a catch with his body. The text's mention of 'either of the bails' reflects a later (about 1786) printing."
+ },
+ {
+  "event_id": "1755_1774_E011",
+  "sig": "6737f2a9348d",
+  "summary": "A new rule gives the visiting side ('The Party which goes from Home') the choice of innings and of where to pitch the wickets, within thirty yards of a centre fixed by the home side; only when the sides meet at a neutral 'third place' is there a toss. Before, a toss decided the pitch and the choice of innings. Rait Kerr records the change without a reason. The material is split out of the 1755 opening paragraph."
+ },
+ {
+  "event_id": "1755_1774_E012",
+  "sig": "bafe41c305f9",
+  "summary": "The Bowler law tightens the delivery position from 'one foot behind the crease, even with the wicket' to one foot behind the bowling crease and within the new return crease, and simply says he shall bowl four balls. The bowler's right to place the striker loses 'at a reasonable distance', and the foot no-ball rule moves to the umpires' law. No specific reason is given; it follows the new crease definition."
+ },
+ {
+  "event_id": "1774_1785_E012",
+  "sig": "46e0d207e628",
+  "summary": "Hit wicket (out if the striker treads on, falls on or knocks down his own wicket while striking) is missing from the 1785 text. Rait Kerr says the law disappeared temporarily in the 1774 code and conjectures careless drafting. The real omission dates from 1774, not 1774-85: the dataset's '1774' text is a later (about 1786) printing that had already restored the rule, so the dating here is an edition artefact."
+ },
+ {
+  "event_id": "1786_1788_E001",
+  "sig": "b6f298505cb6",
+  "summary": "Wording only: the Ball law (Law 1) reorders 'must not weigh' to 'must weigh not' and joins the no-change sentence on, with the same 5 1/2 - 5 3/4 oz limits and the same consent rule."
+ },
+ {
+  "event_id": "1786_1788_E002",
+  "sig": "02096cc08629",
+  "summary": "The first M.C.C. code (1788) adds three new batting provisions. Obstruction: if either batsman, pretending to run or otherwise, prevents a catch, the striker is out (replacing the old licence to hinder a catch). L.B.W. is rewritten to turn on where the ball pitched: out if he stops with foot or leg a ball the umpire judges pitched in a straight line to the wicket and would have hit it (before, the test was a 'design' to stop it). And no run counts when a catch is taken or when a batsman is run out. Rait Kerr calls these closer definitions in keeping with Hambledon's view of the game. It also states that the ball is no longer in play once in the bowler's or keeper's hands."
+ },
+ {
+  "event_id": "1786_1788_E003",
+  "sig": "a574f7b17d58",
+  "summary": "Six batting provisions move into the new 1788 block with small wording changes. Handling the ball is now forbidden 'while in play' rather than 'before it has lain still', and a ball in the bowler's or keeper's hands is declared 'no longer in play', the first statement of when the ball is dead between deliveries. The purpose (closer definition) is inferred; the rule's aim is unchanged."
+ },
+ {
+  "event_id": "1786_1788_E005",
+  "sig": "157da43971e7",
+  "summary": "The Umpires' law (Law 12) restores that umpires judge 'each at his own wicket' (dropped in 1774) and adds a catch procedure: the umpire at the bowler's wicket is asked first, and if he cannot see a catch clearly he may refer to the other umpire, whose opinion is final. Rait Kerr notes the restoration; treating it as correcting a 1774 drafting slip is inferred, and the referral procedure has no stated reason. Other changes are minor wording."
+ },
+ {
+  "event_id": "1786_1788_E006",
+  "sig": "8459a219ab2e",
+  "summary": "The Bets law (Law 13) reverses the default: bets on players' runs now depend on the first innings unless otherwise agreed (before, on both innings). No source gives a specific reason; it is assumed, like the betting laws generally, to serve gamblers' needs."
+ },
+ {
+  "event_id": "1786_1788_E007",
+  "sig": "2366147dfaa3",
+  "summary": "The Stumps law (Law 3) now measures the 22-inch height 'out of the ground', with the bail still 6 inches; neither text states the number of stumps. Rait Kerr says three stumps were by then so accepted that no mention was thought necessary; 'out of the ground' is read as a closer definition (inferred)."
+ },
+ {
+  "event_id": "1786_1788_E008",
+  "sig": "7b1816251e60",
+  "summary": "The bowling crease must be 'in a line with' the stumps instead of 'parallel with' them; the 3-foot length and return crease are unchanged. A clarifying rewording that places the crease in the same position, so enforcement should not change."
+ },
+ {
+  "event_id": "1786_1788_E009",
+  "sig": "f4605a9e8e5e",
+  "summary": "The Popping Crease law (Law 5) keeps the 3 ft 10 in distance but now also requires the crease to be parallel to the wicket; its 22-yard clause moves out to a new 'The Wickets' heading. No source gives a reason (read as closer definition)."
+ },
+ {
+  "event_id": "1786_1788_E010",
+  "sig": "0155218897bf",
+  "summary": "A new heading 'The Wickets' (Law 6) holds the rule that the wickets stand opposite each other 22 yards apart, moved out of the popping-crease law with the same wording. Only a move (split)."
+ },
+ {
+  "event_id": "1786_1788_E011",
+  "sig": "79d22f1fec95",
+  "summary": "The visiting-side law (Law 7) is the same except the neutral-ground toss is now for pitching 'the wickets', and a new rule bans either side from altering the ground during a match (rolling, watering, covering, mowing or beating) without the other's consent, while still letting the striker pat the ground near him and the bowler fill holes or use sawdust when wet. Rait Kerr sees it as an early sign of the principle that bad pitches make bad cricket, probably reflecting advances in bowling; that is his own inference."
+ },
+ {
+  "event_id": "1786_1788_E012",
+  "sig": "59e847215e8b",
+  "summary": "The Bowler law (Law 8) changes 'must deliver' to 'shall deliver' and 'the Player at his wicket' to 'the Striker'. Both verbs are mandatory, so enforcement is unaffected; it only names the batsman more exactly."
+ },
+ {
+  "event_id": "1786_1788_E013",
+  "sig": "ef6b02b2a9ae",
+  "summary": "The list of ways the striker is out (Law 9) brings back hit wicket in new words ('if in striking at the ball he hits down his wicket') after its 1774 disappearance, and extends stumping to 'any other time while the ball is in play', not only while striking. Rait Kerr notes the hit-wicket restoration (read as correcting a careless 1774 omission, his conjecture); the stumping extension has no stated reason. The old L.B.W., hindering-a-catch and run-out wording leave this list for the new 1788 block."
+ },
+ {
+  "event_id": "1788_1803_E001",
+  "sig": "538591e2995b",
+  "summary": "The Ball law (Law 1) now lets either side call for a new ball at the start of each innings, and drops the old rule that the ball could not be changed without both sides' consent. Rait Kerr dates it to 1798 and calls it, with the larger wicket, the first sign of a deliberate policy of keeping a balance between bowler and batsman."
+ },
+ {
+  "event_id": "1788_1803_E002",
+  "sig": "9db2defadba9",
+  "summary": "Three provisions are added to the list of how the striker is out (Law 10). A hurt batsman may retire and resume his innings later; someone may field for a hurt player but not bat for him; and a fielder who stops the ball with his hat concedes five runs, with the ball dead. Rait Kerr says the hat penalty no doubt followed the fashion for top hats (his own inference); the substitute rule has no stated reason. The 1803 printing also runs the list together and has minor wording variants."
+ },
+ {
+  "event_id": "1788_1803_E004",
+  "sig": "4a88f7258ac4",
+  "summary": "The Umpires' law (Law 11) adds that umpires may not be changed during a match without both sides' consent, restoring a 1744/1755 point dropped in 1774 (1798, no reason given). The hurt-batsman rule moves from here to the list of ways the striker is out."
+ },
+ {
+  "event_id": "1788_1803_E005",
+  "sig": "90a4b74ade23",
+  "summary": "The Stumps law (Law 3) enlarges the wicket from 22 to 24 inches high with a 7-inch bail (was 6), and says the stumps 'are three'. Rait Kerr dates it to 1798 and presents it, with the new-ball rule, as the first deliberate help for the bowler to keep the game balanced. 'Which are three' is this printing's own wording."
+ },
+ {
+  "event_id": "1803_1806_E001",
+  "sig": "8c21902a22e7",
+  "summary": "Wording only: the Ball law says 'nor more than' instead of 'and not more than'; the weight limits are unchanged."
+ },
+ {
+  "event_id": "1803_1806_E002",
+  "sig": "055795c52f8e",
+  "summary": "The Umpires' law (Law 11) now says the umpires pitch fair wickets in all matches and the sides toss for choice of innings, replacing the visiting side's right to choose. Rait Kerr dates this before 1811 (possibly 1809) and gives no reason. The dataset's '1806' text is an undated printing of about 1809-11, so the date may be misleading."
+ },
+ {
+  "event_id": "1803_1806_E003",
+  "sig": "c2fcc663a9e6",
+  "summary": "The Stumps law (Law 3) now speaks of 'bails' in the plural and drops 'which are three'; the 24 in by 7 in dimensions are unchanged. Two bails had been in use since about 1786, so this is the official text catching up, not a new rule. The '1806' text is a printing of about 1809-11."
+ },
+ {
+  "event_id": "1803_1806_E004",
+  "sig": "3c5c386cb704",
+  "summary": "The Wickets law (Law 6) gains the clause that wickets are pitched within thirty yards of a centre fixed by the opposing sides, taken over from the dropped visiting-side law; the umpires now do the pitching. Rait Kerr dates it before 1811 with no reason given; the '1806' text is a printing of about 1809-11."
+ },
+ {
+  "event_id": "1803_1806_E005",
+  "sig": "ca90952d042d",
+  "summary": "The rule against altering the ground during a match moves from the dissolved visiting-side law to 'The Wickets' (Law 6), with only trivial printer's variants ('using his saw-dust'). Only a move (merge)."
+ },
+ {
+  "event_id": "1803_1806_E006",
+  "sig": "a926db3754ec",
+  "summary": "The Bowler law gains the first Wides rule: a ball over the striker's head or too wide to play at gives the batting side one run, counted as a bye, and does not count in the four-ball over. It also lets the striker hit a no-ball and keep the runs, being out only by run out. Rait Kerr thinks the Wides law probably followed Lambert's deliberately wide bowling at Lord's in 1810, his conjecture and doubtful if the text really dates from 1809. The '1806' text is a printing of about 1809-11."
+ },
+ {
+  "event_id": "1803_1806_E007",
+  "sig": "db34f5b5e506",
+  "summary": "The law giving the visiting side the choice of innings and of pitching the wickets is removed: tossing again decides innings and the umpires pitch the wickets. Its ground-alteration rule is kept under 'The Wickets'. Rait Kerr dates it before 1811 with no reason, noting home-and-away matches may have kept the old practice until 1828; the '1806' text is a printing of about 1809-11."
+ },
+ {
+  "event_id": "1803_1806_E008",
+  "sig": "59096966ddce",
+  "summary": "New rules require the ball to be bowled underhand with the hand below the elbow, and on a change of bowling allow no more than two practice balls, after which the bowler must bowl his four. Rait Kerr describes John Willes's revival of round-arm bowling from about 1802, but the link to this rule is inferred; the practice-ball rule has no stated reason. The '1806' text is a printing of about 1809-11, and the practice-ball rule may be later still."
+ },
+ {
+  "event_id": "1803_1806_E009",
+  "sig": "d2bfdc001b45",
+  "summary": "A lost-ball rule is added to the list of ways the striker is out (Law 9): when 'lost ball' is called the striker gets four runs, or all that were run if more. Rait Kerr dates it 1803-1809 and gives no reason. The printing also drops an 'or' from the stumping rule ('in striking at any other time'), which is treated as a misprint rather than a narrowing of stumping."
+ },
+ {
+  "event_id": "1806_1809_E001",
+  "sig": "5291a08d67b6",
+  "summary": "Wording only: the Ball law reorders 'must weigh not less than' to 'must not weigh less than'; the limits are unchanged."
+ },
+ {
+  "event_id": "1806_1809_E006",
+  "sig": "8d082d3b1611",
+  "summary": "Wording only: the Umpires' rule that the bowler's-end umpire is asked first about catches is recast as a 'That ...' clause, as in the 1788 code."
+ },
+ {
+  "event_id": "1809_1816_E001",
+  "sig": "0a890fd53488",
+  "summary": "Wording only: the Ball law says 'nor more than', and 'either party may call for a new ball' is printed as 'either may call' (the 1816 printing drops 'party'); the meaning is unchanged."
+ },
+ {
+  "event_id": "1809_1816_E002",
+  "sig": "31ff5da7d43e",
+  "summary": "The Wicket-keepers' law (Law 10) says the keeper 'must' rather than 'shall' stand at a reasonable distance, not move, and not distract the striker by noise. Both are mandatory, so his duties are unchanged; the 1820 text goes back to 'shall', suggesting a printing variant."
+ },
+ {
+  "event_id": "1809_1816_E005",
+  "sig": "ee73de228553",
+  "summary": "Wording only: the Bat law's width limit reads 'four inches and a quarter' instead of 'four inches and one quarter'."
+ },
+ {
+  "event_id": "1809_1816_E009",
+  "sig": "14ff61469b08",
+  "summary": "A new No-ball law requires the ball to be bowled, 'not thrown or jerked', underhand with the hand below the elbow, and the umpire must call 'No Ball' if it is jerked, the arm is extended horizontally from the body with part of the hand uppermost, and so on. Rait Kerr says it was meant to curb round-arm bowling, adopted after William Ward pressed the M.C.C. as 'throwing' became general by 1816. The same passage also restores earlier rules missing from the 1809 printing (Wides, hitting a no-ball, two practice balls). The 1816 text is unreliable in places: it lacks 'the back of' the hand found in Rait Kerr's quotation, and 'put down to them' is a clean-up guess for 'to the Byes'."
+ },
+ {
+  "event_id": "1809_1816_E010",
+  "sig": "e14e05887575",
+  "summary": "Wording only: printer's variants in the list of ways the striker is out (Law 9), such as 'he wilfully strike', 'the bat', and L.B.W. 'has pitched' for 'shall have pitched'; the L.B.W. test and other rules are unchanged."
+ },
+ {
+  "event_id": "1816_1820_E001",
+  "sig": "6b5f2b9fa81f",
+  "summary": "Wording only: the Ball law reorders 'must not weigh' and restores 'either Party may call' for a new ball; same limits and same right."
+ },
+ {
+  "event_id": "1816_1820_E004",
+  "sig": "af5a752a0594",
+  "summary": "Wording only: the Bat law reads 'Four Inches and One Quarter, in the widest part'; the limit is unchanged."
+ },
+ {
+  "event_id": "1816_1820_E005",
+  "sig": "f1205798f2f7",
+  "summary": "The Stumps law (Law 3) raises the wicket from 24 to 26 inches high, with bails still seven inches. Rait Kerr counts it among changes made to help the bowler by enlarging the wicket; he dates it before 1821, almost certainly 1819."
+ },
+ {
+  "event_id": "1816_1820_E006",
+  "sig": "aface2bdc304",
+  "summary": "The Popping Crease law (Law 5) moves the crease from three feet ten inches to four feet from the wicket. Rait Kerr says this followed from the taller wicket. The 1820 text of the nearby ground-alteration rule is corrupted by the clean-up (it loses 'rolling' and reads 'is to prevent' for 'is not meant to prevent'); those differences are text errors, not rule changes."
+ },
+ {
+  "event_id": "1816_1820_E008",
+  "sig": "bb1ae27a1423",
+  "summary": "The bowler's four-ball over and once-per-innings change of ends go back from 'must'/'is to' to 'shall'. Both are mandatory, so nothing changes in practice; the provision is also moved."
+ },
+ {
+  "event_id": "1816_1820_E010",
+  "sig": "1b9c2f9c5a87",
+  "summary": "A new way of being out is added: hit wicket if any part of the striker's dress knocks the wicket down. Rait Kerr dates it before 1821 (probably 1819) and gives no reason. The other differences here (No-ball 'back of the hand', Wides 'to the Byes', L.B.W. tense, catch wording) are text clean-up or OCR artefacts in the 1816 and 1820 printings, not rule changes."
+ },
+ {
+  "event_id": "1816_1820_E012",
+  "sig": "669233550e0e",
+  "summary": "The wicket-keeper's duties go back from 'must' to 'shall' (the 1788-1809 wording). Both are mandatory, so his duties are unchanged; the provision is also moved."
+ },
+ {
+  "event_id": "1820_1823_E001",
+  "sig": "72e327285ed4",
+  "summary": "Wording only: the Ball law reorders 'must weigh not less than' to 'must not weigh less than'; the 5 1/2 - 5 3/4 oz limits are unchanged."
+ },
+ {
+  "event_id": "1820_1823_E002",
+  "sig": "9147f747bace",
+  "summary": "A new rule bars a substitute fielder from bowling, keeping wicket, fielding at point or middle wicket, or standing behind to a fast bowler unless the other side consents, and tells the umpires to enforce this. Rait Kerr dates it before May 1823 and gives no reason. The surrounding passage otherwise repeats provisions summarised elsewhere."
+ },
+ {
+  "event_id": "1820_1823_E003",
+  "sig": "8e61738393c3",
+  "summary": "L.B.W. is widened: the striker is out if 'any part of his person' (was 'foot or leg') stops a ball 'delivered' in a straight line to the wicket (was 'pitched'). Rait Kerr says this alteration was 'certainly designed to assist the bowler'. Other moved sentences are only reworded, including 'notches' becoming 'runs' in the hat penalty; the 1823 text's 'with his Bat' in that sentence is an OCR error for 'Hat'."
+ },
+ {
+  "event_id": "1820_1823_E005",
+  "sig": "71b4cdfa949d",
+  "summary": "The Wicket-keeper law (Law 11) replaces the list 'hands, knees, feet, or head' with 'any part of his person': if any part of the keeper is over or before the wicket the striker is not out. This could widen enforcement, for example to the keeper's elbow or body, though no source treats it as a rule change."
+ },
+ {
+  "event_id": "1820_1823_E007",
+  "sig": "3baf5f96ea9b",
+  "summary": "In the Umpires' law (Law 12) two sentences on catch decisions are combined (catches are referred to 'the umpire at the wicket bowled from'), with the same effect, and the short-run call changes from 'No Notch' to 'One Short', following the general change from 'notch' to 'run' about 1823. Mostly consolidation and terminology."
+ },
+ {
+  "event_id": "1820_1823_E008",
+  "sig": "2592b14485de",
+  "summary": "A new 'Laws for Single Wicket' section opens with a rule that with fewer than five players a side, bounds are placed 22 yards from the off and leg stumps. Such rules existed earlier in unofficial printings; this is their first appearance in an official text in the dataset. No source gives a reason."
+ },
+ {
+  "event_id": "1820_1823_E009",
+  "sig": "bb203236f1b1",
+  "summary": "The rest of the new single-wicket section sets out its rules: bounds, how a run is completed, a 'No Hit' call if the striker is not behind the popping crease, no byes, overthrows, catches behind or stumpings with fewer than five a side, three runs for a lost ball or a ball stopped with a hat, and one minute between balls. These are first official appearances rather than new inventions, and no reason is given. The old single-wicket sentence in the batting list moves into this section."
+ },
+ {
+  "event_id": "1820_1823_E010",
+  "sig": "d5ba25fe07df",
+  "summary": "The Bets law (Law 15) replaces 'Notches' with 'Runs' when settling bets on a player's score. Terminology only, following 'notch' disappearing from the Laws in 1823; betting is unaffected."
+ },
+ {
+  "event_id": "1820_1823_E012",
+  "sig": "a128c615780c",
+  "summary": "The bowling crease (Law 4) grows from three feet to six feet seven inches with the stumps in the centre, with a return crease at each end at right angles. Rait Kerr records it as an increase before May 1823 without a reason; since 3 ft either side plus the 7-inch wicket makes 6 ft 7 in, it may partly restate existing practice."
+ },
+ {
+  "event_id": "1820_1823_E013",
+  "sig": "104a8a4e8b1a",
+  "summary": "The rule that wickets are pitched within thirty yards of a centre fixed by the two sides is dropped; the 1823 text simply has the umpires pitch them. Rait Kerr says choosing the pitch was left entirely to the umpires, with no reason given."
+ },
+ {
+  "event_id": "1820_1823_E014",
+  "sig": "18724b5ec54f",
+  "summary": "The Wickets law (Law 6) adds that after rain the wickets may be changed with both sides' consent. Rait Kerr dates it before May 1823 and gives no reason. The passage also carries the new 'pitched by the umpires' wording and the ground-alteration rule, covered elsewhere."
+ },
+ {
+  "event_id": "1820_1823_E016",
+  "sig": "578984378dce",
+  "summary": "Two batting rules are reworded. Hitting the ball twice now applies to a ball 'struck' rather than 'struck up', which may widen it from a ball in the air to any struck ball; run out now explicitly includes breaking the wicket 'by the Hand, or Arm (with Ball in Hand)'. No source treats either as a rule change."
+ },
+ {
+  "event_id": "1820_1823_E017",
+  "sig": "160ca964e5d0",
+  "summary": "The lost-ball allowance rises from four to six runs; the crossed-batsmen rule on run outs loses its second half ('if they are not crossed, he that has left the wicket ... is out'); and 'no notch' becomes 'no run'. Rait Kerr records the six-run change with no reason; the dropped clause is not in his chronology and has no stated reason either."
+ },
+ {
+  "event_id": "1820_1823_E018",
+  "sig": "c713c56ddd9e",
+  "summary": "The single-wicket rule that a striker moving out of his ground to hit gets no run moves into the new single-wicket section and is reworded: one foot must be grounded behind the popping crease or the umpire calls 'No Hit'. The effect appears the same. Mainly a move with a named call; no source discusses it."
+ },
+ {
+  "event_id": "1820_1823_E019",
+  "sig": "2ed176b08d2a",
+  "summary": "The separate sentence that the umpire at the bowler's wicket is asked first about catches is removed because it is folded into the new combined catch sentence. A merge with no change of effect."
+ },
+ {
+  "event_id": "1820_1823_E021",
+  "sig": "3dde1689a09f",
+  "summary": "The Bowler law (Law 7) now says he 'shall be permitted to' change ends only once per innings, instead of 'shall do but once'. Framed as a permission rather than a duty, but the one-change limit is unchanged."
+ },
+ {
+  "event_id": "1820_1823_E022",
+  "sig": "090351ba4189",
+  "summary": "The Wides rule is rewritten: a ball 'out of distance to be played at' is a wide, and the umpire awards one run (still entered as a bye) with or without an appeal, even if the striker tries to hit it. This is a real change (no appeal needed, and an attempted hit no longer cancels the wide); no source gives a reason. The no-ball wording difference here is a clean-up error in the 1820 text."
+ },
+ {
+  "event_id": "1820_1823_E024",
+  "sig": "2d9ccc5763de",
+  "summary": "The catch rule is shortened to a catch 'from a stroke of the bat, or hand (but not wrist)', with the same intent, and 'under pretence of running a notch' loses 'a notch'. A clarifying rewording plus the 1823 switch from 'notch' to 'run'."
+ },
+ {
+  "event_id": "1823_1828_E004",
+  "sig": "5f0ea51ead88",
+  "summary": "The instruction 'The umpires shall enforce this Law' is dropped from the end of the substitutes law (Law 33 in 1828). Rait Kerr reports the omission in 1827 and its restoration by 1830 but gives no reason; it may be a reprint omission rather than an M.C.C. decision."
+ },
+ {
+  "event_id": "1823_1828_E008",
+  "sig": "ab6af4b02a65",
+  "summary": "Wording only: the Wides rule moves to Law 12 and 'even although he attempt' becomes 'even though'. The 1828 decision to score wides as wides rather than byes is not yet in this text."
+ },
+ {
+  "event_id": "1823_1828_E021",
+  "sig": "b967ac939f45",
+  "summary": "Wording only: Law 18 (stumping) changes verb forms ('while the ball is in play', 'his wicket is put down'); the rule is the same."
+ },
+ {
+  "event_id": "1823_1828_E023",
+  "sig": "f602b0f442a7",
+  "summary": "Wording only: Law 19 (hit wicket) reads 'he hits down his wicket' for 'he hit down'."
+ },
+ {
+  "event_id": "1823_1828_E032",
+  "sig": "c4f90242fa80",
+  "summary": "Wording only: Law 25 (L.B.W.) reads 'he stops the ball' for 'he stop'; the test is otherwise identical."
+ },
+ {
+  "event_id": "1823_1828_E039",
+  "sig": "202d3b9c2d42",
+  "summary": "Wording only: Law 29 (lost ball) says 'allowed six' rather than 'six runs'; the allowance is still six runs."
+ },
+ {
+  "event_id": "1823_1828_E040",
+  "sig": "11c9d35edc69",
+  "summary": "The Stumps law (Law 3) enlarges the wicket to 27 inches high (was 26) with eight-inch bails (was seven), and adds that the stumps must be thick enough to stop the ball passing between them. Rait Kerr counts it among changes designed to help the bowler. It was adopted around May 1823, so the 1823 printing predates it (it was only a hand-inked note there), and the dating here lags."
+ },
+ {
+  "event_id": "1823_1828_E053",
+  "sig": "eb8b0852c957",
+  "summary": "Wording only: Law 36 (wicket-keeper) reads 'at a reasonable distance' with an added article."
+ },
+ {
+  "event_id": "1823_1828_E058",
+  "sig": "9f64a6967d26",
+  "summary": "Wording only: Law 39 says 'when the umpire shall call Play' in the singular; the rule is the same."
+ },
+ {
+  "event_id": "1823_1828_E059",
+  "sig": "da7fc355ed5d",
+  "summary": "The bowling crease (Law 4) is lengthened from six feet seven inches to six feet eight inches, with return creases at right angles. Rait Kerr says it was increased to match the new eight-inch wicket, so it is a knock-on change. 'Towards the bowler' is missing from the 1828 reprint but is not a change."
+ },
+ {
+  "event_id": "1823_1828_E061",
+  "sig": "5982596a6c29",
+  "summary": "Wording only: Law 40 says umpires act when appealed to by 'their adversaries' instead of 'the adversaries'."
+ },
+ {
+  "event_id": "1823_1828_E063",
+  "sig": "c80e6703a008",
+  "summary": "Wording only: Law 41 (foot no-ball) says 'behind the bowling-crease, and within the return-crease' instead of using brackets; same requirement."
+ },
+ {
+  "event_id": "1828_1830_E004",
+  "sig": "513a4624071a",
+  "summary": "Wides are now entered in the score as wides, no longer as byes (Law 11 in 1830), following an M.C.C. resolution of 19 May 1828. No source gives a reason. The other wording differences (older 'cannot play at it' wording, no mention of appeals, 'shall do but once') come from the 1830 booklet reprinting outdated text and are not rule changes."
+ },
+ {
+  "event_id": "1830_1835_E002",
+  "sig": "595af5509e30",
+  "summary": "The Ball law (Law 1) adds a size limit for the first time: between nine and nine and a quarter inches in circumference; the weight limits are unchanged. Rait Kerr dates it to 10 May 1838 and gives no reason (treated as general codification). The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E003",
+  "sig": "1ecdad53f589",
+  "summary": "A new No-ball law (Law 10) replaces the old requirement to bowl underhand with the hand below the elbow: the ball must not be thrown or jerked and the hand must not be above the shoulder, and the umpire calls 'No Ball' whenever the bowler comes so close to breaking this that it is hard to judge. This legalised round-arm bowling in May 1835, after years of campaigning and umpires turning a blind eye, and the stricter final wording is from 1845, when the M.C.C. moved against bowlers going over-arm. Rait Kerr is the source. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E004",
+  "sig": "95426203beb3",
+  "summary": "The bowler's right to tell the batsman which side of the wicket to stand is reworded to refer to 'the striker at the wicket from which he is bowling' (before just 'at his wicket'). The bowler's power is unchanged, but naming the batsman at the bowler's own end may change which batsman the rule is read to cover; no source gives a reason."
+ },
+ {
+  "event_id": "1830_1835_E006",
+  "sig": "861578966ec1",
+  "summary": "A new Wide law (Law 12) defines a wide as a ball not 'fairly within the reach of the batsman' in the umpire's opinion, scored as a wide with or without appeal, but not a wide if the batsman brings himself within reach. Rait Kerr dates it to 1845, after complaints about the flood of wides, and says it removed the uncertainty for umpires and players. The umpire-and-appeal wording was already official before 1830, so its absence from the 1830 booklet is not a change. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E007",
+  "sig": "dbf05670fe3f",
+  "summary": "A new law (Law 13) lets the striker take as many runs as he can from a no-ball or a wide, with one run added if none is otherwise scored, and tells scorers to record the names of bowlers who bowl wides and no-balls. Rait Kerr dates the all-runs-from-a-wide rule to 1844, after wides from fast bowlers copying Alfred Mynn spoiled batting and results; the one-run no-ball penalty dates from 1829 but was missing from the outdated 1830 booklet. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E008",
+  "sig": "19a5959ccd7f",
+  "summary": "A new law (Law 14) abolishes trial balls: once 'Play' is called no bowler may have a practice ball (before, two were allowed on a change of bowling). Rait Kerr dates it to 1838 and calls it the first small step in restraining the bowler. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E009",
+  "sig": "669b335c1503",
+  "summary": "The bowled rule (Law 15) now says 'either of the bails' or 'a stump' (was 'the bail' or 'the stump'), so removing either bail bowls the striker. Brings the wording into line with the two-bail wicket; no source gives a reason."
+ },
+ {
+  "event_id": "1830_1835_E015",
+  "sig": "c669718191e3",
+  "summary": "The Bat law (Law 2) adds a maximum length of 38 inches; the 4 1/4 in width limit is unchanged. Rait Kerr dates it to 20 May 1835 and gives no reason (treated as general codification)."
+ },
+ {
+  "event_id": "1830_1835_E017",
+  "sig": "6093c8afd546",
+  "summary": "The run-out rule (Law 21) changes in two ways: the batsman is safe if 'his bat (in hand) or some part of his person' is grounded over the crease (was 'foot, hand, or bat'), part of the 1835 revision, and a stump need be struck out only if 'both' bails are off (1838), so knocking off a remaining bail is enough. No source gives a reason for either. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E019",
+  "sig": "3a6068e931ad",
+  "summary": "Wording only: the handling-the-ball rule (Law 23) says 'opposite party' instead of 'other party'."
+ },
+ {
+  "event_id": "1830_1835_E020",
+  "sig": "6dd1c9e53ad6",
+  "summary": "L.B.W. (Law 24) now requires that the ball 'shall have been pitched in a straight line' from wicket to wicket, stopped by any part of the person. Against the official code the real change is the 1839 reversion from 'delivered' straight to 'pitched' straight, which Rait Kerr says was one of the changes meant to limit the effect of round-arm bowling. The outdated 1830 booklet still had 1820 wording ('foot or leg', 'pitched'), so the two texts look closer than the official Laws were. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E023",
+  "sig": "ec7253fd3d8f",
+  "summary": "Terminology only: the rule that no run counts when a batsman is run out now says 'that run which he and his partner were attempting' instead of 'the notch they were running for'. The wording already existed in 1823, so this reflects the old 1830 booklet rather than a real 1835 change."
+ },
+ {
+  "event_id": "1830_1835_E024",
+  "sig": "62f602ef4c64",
+  "summary": "Wording only: the lost-ball rule (Law 28) says 'six runs' and regularises the grammar; the allowance of six is unchanged."
+ },
+ {
+  "event_id": "1830_1835_E025",
+  "sig": "2807aaf40e02",
+  "summary": "The dead-ball and leaving-the-crease rule (Law 29) is rewritten: the ball is dead only once 'finally settled' in the keeper's or bowler's hand, and if the striker at the bowler's end leaves his crease before the ball is actually delivered the bowler may run him out unless his bat or person is grounded in the crease. The old conditions ('with an intent to run', and the freedom to leave the ground until 'play' is called) are gone. No source gives a reason; the grounding exception was added by about 1845."
+ },
+ {
+  "event_id": "1830_1835_E027",
+  "sig": "a3d8173ed8f0",
+  "summary": "The Stumps law (Law 3) states officially for the first time that there are three stumps, 'of equal' and sufficient thickness, at 27 in high with eight-inch bails. Rait Kerr dates this to 1838 and notes three stumps had long been used; the 'sufficient thickness' clause was already official since about 1823 and its absence in 1830 is a booklet artefact. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E029",
+  "sig": "37fa015b7626",
+  "summary": "Wording only: the rule that someone may field ('stand out') for a hurt striker but not bat drops 'be allowed to'; same permission."
+ },
+ {
+  "event_id": "1830_1835_E030",
+  "sig": "82cb4daa54fc",
+  "summary": "The substitutes law (Law 32) now forbids a substitute fielder to bowl, keep wicket, field at point or cover point, or stand behind 'in any case', removing the earlier exception for the other side's consent and extending the long-stop ban to all bowling. Rait Kerr dates it to 20 May 1835 and gives no reason. The law's absence from the 1830 booklet is an artefact."
+ },
+ {
+  "event_id": "1830_1835_E031",
+  "sig": "0ce8e0109b1d",
+  "summary": "Terminology only: the hat penalty (Law 33) says 'fieldsman' instead of 'player' and 'five runs' instead of 'five notches'; the penalty is unchanged. The 'runs' wording already existed in 1823, so the dating reflects the old 1830 booklet."
+ },
+ {
+  "event_id": "1830_1835_E032",
+  "sig": "f08f35d2df96",
+  "summary": "Law 34 now says that after hitting the ball the striker may guard his wicket with his bat or any part of his body 'except his hands', explicitly so as not to break the law against handling the ball (before, 'with his bat or body'). A knock-on alignment with the handling law, with its reason stated in the Law itself."
+ },
+ {
+  "event_id": "1830_1835_E033",
+  "sig": "22a6a5db4bfc",
+  "summary": "The Wicket-keeper law (Law 35) adds that the keeper may not take the ball for a stumping until it has passed the wicket; no source gives a reason. 'Any part of his person' replaces the booklet's list of body parts (already official wording), and the clause about standing a reasonable distance behind the wicket is no longer printed, though whether it was really dropped or lost in printing is unverified."
+ },
+ {
+  "event_id": "1830_1835_E034",
+  "sig": "76532bd08d38",
+  "summary": "Wording only: the Umpires' law (Law 36) says 'fair or unfair play', 'shall be conclusive' and 'the wicket bowled from'; same powers and catch procedure. The interval sentence moves to its own law."
+ },
+ {
+  "event_id": "1830_1835_E035",
+  "sig": "5a4d4b77ad74",
+  "summary": "Law 37 adds that the umpires change ends after each side has had one innings. Rait Kerr dates it to 2 June 1845 and gives no reason. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E037",
+  "sig": "c5a7a7438cea",
+  "summary": "The interval between innings (Law 38) goes back from fifteen to ten minutes, with two minutes still allowed for each new batsman ('striker' for 'man'). Rait Kerr dates it to 1840 and gives no reason. The dataset's 1835 text is the 1835 code as amended to about 1845, so this later change appears here."
+ },
+ {
+  "event_id": "1830_1835_E039",
+  "sig": "b774bda6e1e1",
+  "summary": "Terminology only: umpires may not order 'a striker' (was 'a player') out unless appealed to; only a batsman can be given out, so the meaning is unchanged."
+ },
+ {
+  "event_id": "1830_1835_E043",
+  "sig": "a94a45849278",
+  "summary": "The foot no-ball (Law 40) now requires one of the bowler's feet to be 'on the ground' behind the bowling crease and within the return crease, and gives the call to the umpire at the bowler's end. No source gives a reason; it was added between 1835 and about 1845."
+ },
+ {
+  "event_id": "1830_1835_E045",
+  "sig": "61296cca0e82",
+  "summary": "Terminology only: the short-run law (Law 41) says 'either of the strikers run a short run' and the call becomes 'One Short' instead of 'no notch'. The rule itself is unchanged since about 1774, and the wording already existed in 1823, so the dating reflects the old 1830 booklet."
+ },
+ {
+  "event_id": "1830_1835_E046",
+  "sig": "8f65c482c417",
+  "summary": "New Law 42: no umpire may bet. Rait Kerr dates it to 20 May 1835 and remarks that it came late given earlier match-selling scandals; reading those scandals as the cause is inferred."
+ },
+ {
+  "event_id": "1830_1835_E047",
+  "sig": "c3392dc0e896",
+  "summary": "New Law 43: an umpire may not be changed during a match without both sides' consent, except that either side may dismiss an umpire who breaks the new no-betting law. Dated 20 May 1835 (Rait Kerr); the consent rule itself dates from 1798, and the link to betting scandals is inferred."
+ },
+ {
+  "event_id": "1830_1835_E048",
+  "sig": "c775c7529545",
+  "summary": "New Law 44: after four balls the umpire calls 'Over', but only once the ball is settled in the keeper's or bowler's hand, when it becomes dead; and any appeal must be made before the next ball is bowled. Rait Kerr dates both to 20 May 1835 and gives no reason."
+ },
+ {
+  "event_id": "1830_1835_E049",
+  "sig": "b803121de101",
+  "summary": "New Law 45 tells the umpire to call 'No Ball' instantly on delivery and 'Wide Ball' as soon as it passes the striker. Rait Kerr dates it to 20 May 1835 and gives no reason."
+ },
+ {
+  "event_id": "1830_1835_E050",
+  "sig": "8d20d1c99169",
+  "summary": "New Law 46 brings in the first follow-on: the side batting second must bat again if 100 runs behind on first innings. Rait Kerr dates it to 20 May 1835 and says the follow-on was meant to reduce drawn matches."
+ },
+ {
+  "event_id": "1830_1835_E051",
+  "sig": "c573b0c5364a",
+  "summary": "This entry pairs unrelated old and new passages, and bundles several real changes. New Law 47 forbids anyone to use the bat after a wicket falls until the next batsman comes in (1839, no reason given). The single-wicket laws return with a few new points (a run can be completed by touching the bowling stump or the crease in line with it; no catches behind or stumpings with fewer than five a side), and a new betting rule says no bet is payable unless the match is played out or given up; these are from the 1835 revision with no stated reason. The single-wicket laws' return is partly because the 1830 booklet had dropped them."
+ },
+ {
+  "event_id": "1830_1835_E052",
+  "sig": "f8465a21309e",
+  "summary": "The Popping Crease law (Law 5) adds that the crease is 'unlimited in length, but not shorter than the bowling crease'; the four-foot distance is unchanged ('paralleled' is a misprint). New in the 1835 revision; no source gives a reason."
+ },
+ {
+  "event_id": "1830_1835_E055",
+  "sig": "95fab87ac212",
+  "summary": "The ground-alteration rule (now in Law 7, the Wickets) drops the bowler's right to water his ground, keeping only filling holes with sawdust when the ground is wet. Rait Kerr dates the deletion before 1831 with no reason; it shows up here because the 1830 booklet still carried the obsolete clause, and the 1830 scan is cut off at this point."
+ },
+ {
+  "event_id": "1830_1835_E057",
+  "sig": "270c7922f594",
+  "summary": "The Bowler law (Law 9) now requires the delivery foot to be 'on the ground' behind the bowling crease, the same change as in the umpires' no-ball law, added between 1835 and about 1845 with no stated reason. 'Shall be permitted to do once only' (changing ends) is old 1828 wording, and the sentences about wides and no-balls leave this law for their own new laws."
+ },
+ {
+  "event_id": "1835_1857_E002",
+  "sig": "f63996b53f2b",
+  "summary": "Wording only: the Wide law (Law 12) awards the run to 'the party' rather than 'the parties' receiving the innings. A printing variation between two printings, not an M.C.C. decision; the labels flag the source text as unreliable."
+ },
+ {
+  "event_id": "1835_1857_E003",
+  "sig": "ea0f6725f113",
+  "summary": "Law 13 adds that if the ball first touches the striker's dress or person (except his hands) the umpire calls 'leg bye'. Taylor (1901) says the M.C.C. decided on 2 May 1850 that leg byes be scored separately so the long stop's faults could be seen; leg byes already existed, so this records them separately rather than creating a new way to score. Sources disagree on when leg byes first entered the Laws."
+ },
+ {
+  "event_id": "1835_1857_E006",
+  "sig": "1b47e65018ee",
+  "summary": "Wording only: Law 17 (stumping) says 'when the ball shall be in play' instead of 'while'; no effect on when a batsman can be stumped."
+ },
+ {
+  "event_id": "1835_1857_E008",
+  "sig": "94815fe1835b",
+  "summary": "Wording only: Law 21 (run out) says 'struck down with a throw' instead of 'by a throw', plus punctuation."
+ },
+ {
+  "event_id": "1835_1857_E011",
+  "sig": "23117feccac3",
+  "summary": "Law 30 replaces the right of a hurt batsman to retire and return at any time with a rule that a batsman may not retire and come back after another has gone in without the fielding side's consent; the condition of being hurt is dropped, so it covers any retirement. Rait Kerr dates it to 15 May 1854 and gives no reason."
+ },
+ {
+  "event_id": "1835_1857_E012",
+  "sig": "898d968cc611",
+  "summary": "Old Law 31, allowing someone to field for a hurt batsman but not bat, is deleted and replaced by the new consent-based law on substitutes and runners (1854). No source gives a reason."
+ },
+ {
+  "event_id": "1835_1857_E013",
+  "sig": "91fb7cb858c5",
+  "summary": "New Law 31 says no substitute may field or run for another person without the opponents' consent, and brings in the first runner rule: if a runner is allowed, the striker is out if either he or his runner is out of his ground. Rait Kerr dates it to 15 May 1854 and gives no reason."
+ },
+ {
+  "event_id": "1835_1857_E014",
+  "sig": "ec7aa5a945e1",
+  "summary": "Law 32 drops the fixed list of positions a substitute may never take (bowling, keeping wicket, point, cover point, long stop) and instead requires the opponents' consent both to who the substitute is and where he fields. Rait Kerr dates it to 15 May 1854, ending the 1835 ban; no reason given."
+ },
+ {
+  "event_id": "1835_1857_E017",
+  "sig": "8a21daa7d5c6",
+  "summary": "Wording only: Law 35 (wicket-keeper) says 'until it has passed the wicket' and 'until' for 'till'; his rights are unchanged."
+ },
+ {
+  "event_id": "1835_1857_E018",
+  "sig": "76ef305f6a27",
+  "summary": "Wording only: Law 37 says the sides 'toss-up for choice of innings', dropping 'the'; a printing variant."
+ },
+ {
+  "event_id": "1835_1857_E026",
+  "sig": "094ae356a35f",
+  "summary": "The ground-alteration ban (Law 7) gains an exception: at the start of each innings the pitch may be swept and rolled at either side's request, made to an umpire within one minute of the previous innings ending. Rait Kerr dates it to 3 May 1849 and gives no reason; it first shows in the 1857 text because the 1835 text predates it. Minor wording otherwise."
+ },
+ {
+  "event_id": "1835_1857_E027",
+  "sig": "91d7ff88f608",
+  "summary": "Wording only: Law 9 (the bowler) folds the heading into the sentence and says 'only once' for 'once only'; the one-change-of-ends limit is unchanged."
+ },
+ {
+  "event_id": "1857_1884_E001",
+  "sig": "5a7665d6d07a",
+  "summary": "A separate 'One Day Matches' section appears: the side batting second follows on if 60 runs behind, an unfinished match is decided on the first innings, and the sides may agree beforehand to five- or six-ball overs. Rait Kerr says in 1884 three one-day laws were taken out of the general code and shown separately; the 60-run follow-on dates from 1854, while the first-innings decision and the 5- or 6-ball option have no stated date or reason. Partly a move; the 1857 text's last laws are filled in from 1835, so the earlier wording cannot be checked."
+ },
+ {
+  "event_id": "1857_1884_E002",
+  "sig": "45b019e9a9f9",
+  "summary": "The Single Wicket section is rewritten for the 1884 code: a preamble says the general Laws apply with alterations, a new first rule sets out one wicket and a bowling stump 22 yards apart, leg-byes join the runs not allowed with fewer than five a side, the hat penalty becomes a penalty for a ball wilfully stopped by a fieldsman other than with his person, and there are no overs but at most a minute between balls. Seen as adapting the section to the new general Laws (the 1884 aim was defining terms and supplying omissions); no specific reason is given. Several of these rules are also matched one by one elsewhere."
+ },
+ {
+  "event_id": "1857_1884_E004",
+  "sig": "1f7d44022a05",
+  "summary": "Single-wicket rule on completing a run (rule 3 in 1884): the cross-reference to the old double-wicket Law 22 is dropped, since the 1884 renumbering made it obsolete; the striker must still return to the popping crease. A knock-on tidy-up."
+ },
+ {
+  "event_id": "1857_1884_E005",
+  "sig": "4d89109995fa",
+  "summary": "The single-wicket 'No Hit' rule adds 'and no run shall be scored', stating the consequence the old rule left implicit. A codification in the 1884 revision; no specific reason given."
+ },
+ {
+  "event_id": "1857_1884_E006",
+  "sig": "8097adae2265",
+  "summary": "The single-wicket rule for fewer than five a side adds leg-byes to the runs not allowed (with byes and overthrows), because the 1884 code defines leg-byes as a separate kind of run for the first time; the rest is wording. A knock-on change, also moved."
+ },
+ {
+  "event_id": "1857_1884_E007",
+  "sig": "858c06bf1c39",
+  "summary": "Terminology only: the single-wicket rule on returning the ball says 'cross the ground' instead of 'cross the play' between wicket and bowling stump; the same area is meant."
+ },
+ {
+  "event_id": "1857_1884_E008",
+  "sig": "8daca09f6313",
+  "summary": "The single-wicket rule for further runs lets the striker touch 'the bowling stump or crease' (was the stump only), matching the rule for the first run. This slightly relaxes what he must touch; no source gives a reason beyond the 1884 aim of better wording."
+ },
+ {
+  "event_id": "1857_1884_E010",
+  "sig": "3c353aabedce",
+  "summary": "New Law 1 states for the first time that a match is between two sides of eleven players, unless otherwise agreed, each having two innings taken alternately, with choice of innings decided by tossing. Rait Kerr notes this is the first reference to the number of players and innings; the toss is moved here from old Law 37."
+ },
+ {
+  "event_id": "1857_1884_E011",
+  "sig": "5fc00d807230",
+  "summary": "New Law 10 says simply that the ball must be bowled, and if thrown or jerked the umpire calls 'No ball'; the restriction that the hand must not be above the shoulder is gone, legalising over-arm bowling. Rait Kerr ties it to bowlers going over-arm for years regardless, Willsher being no-balled six times by John Lillywhite at the Oval in 1862, and public opinion, leading the M.C.C. to give up on 10 June 1864."
+ },
+ {
+  "event_id": "1857_1884_E012",
+  "sig": "be68e1e422c5",
+  "summary": "The bowler's delivery law (old Law 9, now Law 11) is split: the four-ball over and the change-of-ends limit move to new laws on overs and changing ends, and the foot-fault no-ball from old Law 40 is merged in ('otherwise the umpire shall call No-Ball'). Only a move/split in the 1884 renumbering; the change-of-ends rule change is summarised with new Law 14."
+ },
+ {
+  "event_id": "1857_1884_E013",
+  "sig": "cf186c46e8dd",
+  "summary": "Old Law 12 (Wide) is broken up in the 1884 code: the definition and call go to the new Wide law, the one-run penalty to the new no-ball and wide scoring law, and 'not reckoned as one of the four balls' to the new Overs law. The explicit proviso about the batsman bringing himself within reach is not restated but follows from the new definition. Only a move/split."
+ },
+ {
+  "event_id": "1857_1884_E014",
+  "sig": "3ce1054ec056",
+  "summary": "New Law 12 (Wide) calls a wide when the ball is bowled so high over or so wide of the wicket that, in the umpire's opinion, it is not within reach of the striker. A rewording of the 1845 definition that drops 'fairly' and measures from the wicket; Rait Kerr lists no change to wides in 1884, so the effect is presumably the same."
+ },
+ {
+  "event_id": "1857_1884_E015",
+  "sig": "468454a976c4",
+  "summary": "Old Law 13 is removed: its no-ball and wide scoring goes to new Law 16 and the leg-bye call to the new bye/leg-bye law (17), while the scorers' instruction to record the names of bowlers of wides and no-balls is dropped. Rait Kerr says that instruction had appeared 'quite improperly' as part of the Laws until the 1884 revision."
+ },
+ {
+  "event_id": "1857_1884_E016",
+  "sig": "425ccbf1d729",
+  "summary": "New Law 13 (Overs) collects the four-ball over, the call of 'Over' once the ball is settled in the bowler's or keeper's hands, and the rule that a wide does not count in the over, and now says explicitly that a no-ball does not count either. Mostly a merge of old Laws 9, 12 and 44 in the 1884 code."
+ },
+ {
+  "event_id": "1857_1884_E017",
+  "sig": "12caba449c7f",
+  "summary": "New Law 14 lets a bowler change ends twice in an innings instead of once, but not bowl more than two overs in succession. Rait Kerr dates it to 4 May 1870 and calls it the most important change of 1864-84, clearly designed to help bowlers. It is also split out of the old bowler's law into its own law."
+ },
+ {
+  "event_id": "1857_1884_E018",
+  "sig": "e7987a1bef38",
+  "summary": "Terminology only: the bowler's right to place the batsman (Law 11, now 15) says 'the bowler' and 'the batsman' instead of 'he' and 'the striker', the 1884 code's general term; the right is unchanged."
+ },
+ {
+  "event_id": "1857_1884_E019",
+  "sig": "bce25da7fa74",
+  "summary": "New Law 16 lets the striker hit a no-ball and keep the runs, scores other runs from no-balls and all runs from wides as no-balls or wides (one run if none is otherwise made), and makes the striker out from a no-ball not only by run out but also for obstructing a catch, hitting twice, handling the ball or obstructing the field (Laws 26, 27, 29, 30). The scoring parts restate and merge old Laws 12 and 13; no source discusses the extension of ways to be out off a no-ball."
+ }
+]

@@ -117,7 +117,7 @@ def main():
                     hand = int(cat == "UNCATEGORISED")
                     if c["op"] == "renumber":
                         base["event_id"] = f"{p.stem}_N{sum(1 for r in renum if r['pair'] == p.stem) + 1:03d}"
-                        row_ = dict(event_id=base["event_id"], sig="", pair=p.stem, section=base["section"], canonical_law="", law_title=c.get("title_to", ""),
+                        row_ = dict(event_id=base["event_id"], sig="", summary=why, pair=p.stem, section=base["section"], canonical_law="", law_title=c.get("title_to", ""),
                                     law_from=base["law_from"], law_to=base["law_to"], event_type="renumbering", n_records=1, numeric_audit="n/a",
                                     what_changed=why, category=cat, subtype=sub, secondary_category="", secondary_subtype="", confidence=conf, basis=basis,
                                     rationale="Alignment of Laws by text similarity found identical text under a different Law number.", evidence="S18",

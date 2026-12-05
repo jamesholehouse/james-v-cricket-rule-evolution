@@ -309,3 +309,104 @@ ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8.5)
 ax.set_title("Share of substantive changes by type and era (renumbering before 1884 is mostly heading-block re-ordering)", loc="left", fontsize=12.5, fontweight="bold")
 fig.tight_layout()
 save(fig, "10_composition_by_era.png")
+
+# ---------- 11. what is left to review (status of the human verification) ----------
+verd = {}
+vf = D / "review/verdicts.jsonl"
+if vf.exists():
+    for l in open(vf, encoding="utf-8"):
+        if l.strip():
+            v = json.loads(l)
+            verd[v["event_id"]] = v["status"]
+allrows = labels + [r for r in sub if r["category"] == "RENUMBERING"]
+done = lambda r: verd.get(r["event_id"], "unreviewed") not in ("unreviewed",)
+QUEUES = [("1. Rule changes with a cause category\n(enjoyment, novel event, external force, economy)", lambda r: r["category"] in CAUSAL),
+          ("2. Labels whose cause is 'stated'", lambda r: r["basis"] == "stated"),
+          ("3. Text moved, merged or split", lambda r: r["category"] == "RELOCATION"),
+          ("4. Laws renumbered (mechanical)", lambda r: r["category"] == "RENUMBERING"),
+          ("5. Rule change, no cause stated, low confidence", lambda r: r["category"] == "UNCATEGORISED" and r["confidence"] == "low"),
+          ("6. Source text flagged doubtful (integrity)", lambda r: r.get("integrity") == "suspect"),
+          ("7. Wording changes that may alter scope", lambda r: r["scope_change"] == "1"),
+          ("8. 'Not a real change' (edition artefacts)", lambda r: r["category"] == "NOT_A_CHANGE" and r["subtype"] == "edition_artefact"),
+          ("9. All other rows (sample about 5%)", lambda r: True)]
+used = set()
+SAMPLE = 0.05
+fig, ax = plt.subplots(figsize=(12, 6.4))
+names, tot_v, done_v, pool_v = [], [], [], []
+for n, f in QUEUES:
+    rows_ = [r for r in allrows if f(r) and r["event_id"] not in used]
+    used.update(r["event_id"] for r in rows_)
+    pool = len(rows_)
+    if n.startswith("9."):
+        tot = max(1, round(pool * SAMPLE))
+        n = f"9. All other rows: review a ~5% sample (pool of {pool:,})"
+        d = min(tot, sum(1 for r in rows_ if done(r)))
+    else:
+        tot, d = pool, sum(1 for r in rows_ if done(r))
+    names.append(n); tot_v.append(tot); done_v.append(d); pool_v.append(pool)
+y = np.arange(len(names))
+ax.barh(y, done_v, color=GREEN, edgecolor=SURF, label="Reviewed by you")
+ax.barh(y, [t - d for t, d in zip(tot_v, done_v)], left=done_v, color=BLUE, edgecolor=SURF, label="Still to review")
+for i, (t, d) in enumerate(zip(tot_v, done_v)):
+    ax.text(t + max(tot_v) * 0.01, i, f"{d} / {t}", va="center", fontsize=9, color=INK2)
+ax.set_yticks(y)
+ax.set_yticklabels(names, fontsize=8.5)
+ax.invert_yaxis()
+ax.grid(axis="y", visible=False)
+ax.set_xlabel("Rows to review (each row counted in the first queue it fits)")
+ax.legend(loc="upper right", fontsize=9)
+ax.set_title(f"What you need to review: {sum(tot_v)} rows in 9 queues, {sum(done_v)} done so far; start at the top", loc="left", fontsize=13, fontweight="bold")
+fig.tight_layout()
+save(fig, "11_review_queues.png")
+
+# ---------- 12. how accurate the labels were at each Opus check ----------
+PASSES = [("F2 labels\n1752-1857", 122, 10, 5), ("F3 labels\n1857-1923", 141, 14, 4), ("F4 labels\n1923-1947", 169, 15, 1), ("G1 relocation\ntags", 120, 13, 6)]
+fig, ax = plt.subplots(figsize=(9.5, 5))
+xx = np.arange(len(PASSES) + 1)
+ok = [p[1] for p in PASSES] + [62]
+minor = [p[2] for p in PASSES] + [20]
+wrong = [p[3] for p in PASSES] + [13]
+tot = [a + b + c for a, b, c in zip(ok, minor, wrong)]
+bot = np.zeros(len(xx))
+for vals, c, n in ((ok, AQUA, "Correct"), (minor, YELLOW, "Minor problem"), (wrong, ORANGE, "Wrong")):
+    sh = np.array(vals) / np.array(tot) * 100
+    ax.bar(xx, sh, 0.62, bottom=bot, color=c, edgecolor=SURF, label=n)
+    for i, s_ in enumerate(sh):
+        if s_ > 4:
+            ax.text(i, bot[i] + s_ / 2, f"{vals[i]}", ha="center", va="center", fontsize=8.5, color=INK if c == YELLOW else "#ffffff")
+    bot += sh
+ax.set_xticks(xx)
+ax.set_xticklabels([p[0] for p in PASSES] + ["G2 stated\ncauses"], fontsize=9)
+ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(100))
+ax.grid(axis="x", visible=False)
+ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.14), fontsize=9)
+ax.set_title("What the Opus checks found: about 9 in 10 labels fully correct, the stated-cause claims least so", loc="left", fontsize=12, fontweight="bold")
+ax.text(0.0, -0.3, "Counts inside bars. G2 'minor' = quote, citation or category fixes; G2 'wrong' = wrong fact, quote or cited source. Definitions differ a little between checks.", transform=ax.transAxes, fontsize=7.5, color=MUTED)
+fig.tight_layout()
+save(fig, "12_label_accuracy_by_check.png")
+
+# ---------- 13. how well sourced the labels are ----------
+bas = Counter((r["basis"]) for r in labels)
+conf = Counter(r["confidence"] for r in labels)
+fig, (a, b) = plt.subplots(1, 2, figsize=(12, 4.6))
+order = [("derived", "Established from the text (artefacts)", BLUE), ("inferred", "Inferred from context", AQUA), ("none", "No cause known", ORANGE), ("stated", "A source states the cause", GREEN), ("attributed", "Attributed to a named person", YELLOW), ("conjecture", "Source's own guess", MAGENTA)]
+yy = np.arange(len(order))
+a.barh(yy, [bas[k] for k, _, _ in order], color=[c for _, _, c in order], edgecolor=SURF)
+for i, (k, _, _) in enumerate(order):
+    a.text(bas[k] + 8, i, str(bas[k]), va="center", fontsize=9, color=INK2)
+a.set_yticks(yy)
+a.set_yticklabels([n for _, n, _ in order], fontsize=9)
+a.invert_yaxis()
+a.grid(axis="y", visible=False)
+a.set_title("Basis of the label", loc="left", fontsize=11, fontweight="bold")
+cc = [("high", BLUE), ("medium", AQUA), ("low", ORANGE)]
+b.bar(range(3), [conf[k] for k, _ in cc], color=[c for _, c in cc], edgecolor=SURF, width=0.6)
+for i, (k, _) in enumerate(cc):
+    b.text(i, conf[k] + 8, str(conf[k]), ha="center", fontsize=9, color=INK2)
+b.set_xticks(range(3))
+b.set_xticklabels([k.capitalize() for k, _ in cc])
+b.grid(axis="x", visible=False)
+b.set_title("Confidence in the label", loc="left", fontsize=11, fontweight="bold")
+fig.suptitle(f"How well supported are the {len(labels)} event labels?", x=0.01, ha="left", fontsize=13, fontweight="bold")
+fig.tight_layout()
+save(fig, "13_label_support.png")

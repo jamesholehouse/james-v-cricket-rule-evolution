@@ -1,0 +1,346 @@
+edition,node_id,relation,target,quote
+1816,NOBALL.P03,interacts,"also enforces the arm-height limit (NOBALL.P01: underhand 1816-1830, shoulder 1835-1857); single content parent is 'bowled, not thrown' (see PARENT_RULES.md)",in either of the above particulars
+1820,NOBALL.P03,interacts,"also enforces the arm-height limit (NOBALL.P01: underhand 1816-1830, shoulder 1835-1857); single content parent is 'bowled, not thrown' (see PARENT_RULES.md)",in either of the above particulars
+1823,NOBALL.P03,interacts,"also enforces the arm-height limit (NOBALL.P01: underhand 1816-1830, shoulder 1835-1857); single content parent is 'bowled, not thrown' (see PARENT_RULES.md)",in either of the above particulars
+1828,NOBALL.P03,interacts,"also enforces the arm-height limit (NOBALL.P01: underhand 1816-1830, shoulder 1835-1857); single content parent is 'bowled, not thrown' (see PARENT_RULES.md)",in either of the above particulars
+1835,NOBALL.P03,interacts,"also enforces the arm-height limit (NOBALL.P01: underhand 1816-1830, shoulder 1835-1857); single content parent is 'bowled, not thrown' (see PARENT_RULES.md)",in either of the above particulars
+1857,NOBALL.P03,interacts,"also enforces the arm-height limit (NOBALL.P01: underhand 1816-1830, shoulder 1835-1857); single content parent is 'bowled, not thrown' (see PARENT_RULES.md)",in either of the above particulars
+1884,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1890,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1892,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1896,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1900,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1902,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1906,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1908,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1910,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1911,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1913,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1914,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1918,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1920,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1923,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1932,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1939,NOBALL.P53,depends_on,Law 17 (Bye and Leg Bye): byes only off a ball 'not having been called wide or no-ball' (bye definition excludes no-balls),not having been called
+1947,NOBALL.P53,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball,
+1952,NOBALL.P53,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball,
+1962,NOBALL.P53,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball,
+1968,NOBALL.P53,depends_on,Law 30 (Bye and Leg Bye): byes only off a ball not called Wide or No Ball,
+1980,NOBALL.P53,depends_on,Law 26 (Bye and Leg-Bye): byes only off a ball 'not having been called wide or no ball',
+1992,NOBALL.P53,depends_on,Law 26 (Bye and Leg-Bye): byes only off a ball 'not having been called wide or no ball',
+2000,NOBALL.P53,depends_on,Law 26.1 (Byes): 'not being a No ball or a Wide',not being a No ball or a Wide
+2008,NOBALL.P53,depends_on,Law 26.1 (Byes): 'not being a No ball or a Wide',not being a No ball or a Wide
+2010,NOBALL.P53,depends_on,Law 26.1 (Byes): 'not being a No ball or a Wide',not being a No ball or a Wide
+1980,NOBALL.P53,interacts,"Law 25.6 (Runs Resulting from a Wide): only a wide 'which is not a no ball' scores wides: no-ball precedence over wide already implicit (forerunner of the 2000 'No ball to over-ride Wide', NOBALL.P46)",a wide ball which is not a no ball
+1992,NOBALL.P53,interacts,"Law 25.6 (Runs Resulting from a Wide): only a wide 'which is not a no ball' scores wides: no-ball precedence over wide already implicit (forerunner of the 2000 'No ball to over-ride Wide', NOBALL.P46)",a wide ball which is not a no ball
+1980,NOBALL.P35,interacts,Law 42.10(b) (bowler wasting time) and 42.11(b) (bowler running on the pitch): the caution/warning procedures apply 'other than the calling of no-ball',other than the calling of
+1992,NOBALL.P35,interacts,Law 42.10(b) (bowler wasting time) and 42.11(b) (bowler running on the pitch): the caution/warning procedures apply 'other than the calling of no-ball',other than the calling of
+2017,NOBALL.P63,cross_reference,Law 37.1.3 (Obstructing the field): 'This Law will apply whether or not No ball is called',This Law will apply whether or not No ball is called.
+2019,NOBALL.P63,cross_reference,Law 37.1.3 (Obstructing the field): 'This Law will apply whether or not No ball is called',This Law will apply whether or not No ball is called.
+2019,NOBALL.P37,depends_on,Appendix A.6.7 (definition of waist height; NOBALL.P70),waist height
+1939,NOBALL.P45,interacts,Law 11 Note (d) and Law 13 Note (c)(ii): ball slipping from the bowler's hand in the run-up (bowl again without penalty; not counted in the over) - forerunner of the 1947 'revoke if the ball does not leave the bowler's hand',allows it to slip from his hand before delivery
+2017,NOBALL.P30,interacts,reverses the 1902-1968 Note that breaking the wicket in delivery is not in itself a no-ball (NOBALL.P24),
+2019,NOBALL.P30,interacts,reverses the 1902-1968 Note that breaking the wicket in delivery is not in itself a no-ball (NOBALL.P24),
+1980,NOBALL.P47,interacts,"Law 23.4(d): ball not dead when 'The wicket is broken accidentally either by the Bowler during his delivery' (continuation of the 1902-1968 not-a-no-ball note, NOBALL.P24)",broken accidentally either by the Bowler during his delivery
+1992,NOBALL.P47,interacts,"Law 23.4(d): ball not dead when 'The wicket is broken accidentally either by the Bowler during his delivery' (continuation of the 1902-1968 not-a-no-ball note, NOBALL.P24)",broken accidentally either by the Bowler during his delivery
+2017,NOBALL.P50,interacts,Law 18.5 (Deliberate short runs): umpire signals No ball or Wide if applicable with the 5 Penalty runs (event 2010_2017_E026),"signal No ball or Wide to the scorers, if applicable"
+2019,NOBALL.P50,interacts,Law 18.5 (Deliberate short runs): umpire signals No ball or Wide if applicable with the 5 Penalty runs (event 2010_2017_E026),"signal No ball or Wide to the scorers, if applicable"
+2000,NOBALL.P36,interacts,Wide ball Law: before 2000 a ball passing too high over the striker was a Wide (1980 Law 25.1 'so high over or so wide of the wicket'),
+2008,NOBALL.P36,interacts,Wide ball Law: before 2000 a ball passing too high over the striker was a Wide (1980 Law 25.1 'so high over or so wide of the wicket'),
+2010,NOBALL.P36,interacts,Wide ball Law: before 2000 a ball passing too high over the striker was a Wide (1980 Law 25.1 'so high over or so wide of the wicket'),
+1774,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1785,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1786,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1788,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1803,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1806,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1809,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1816,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1820,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1823,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1828,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1830,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1835,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1857,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1884,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1890,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1892,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1896,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1900,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1902,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1906,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1908,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1910,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1911,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1913,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1914,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1918,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1920,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1923,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1932,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1939,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1947,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1952,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1962,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+1968,NOBALL.P13,depends_on,Bowling crease / return crease definition (1774 return crease; 1823 6 ft 7 in with return creases at each end; 1828 6 ft 8 in; 1902 8 ft 8 in; 1947 Law 9),
+2008,NOBALL.P50,interacts,"Runner Law (2008-2010 Law 2.8; 2017 Law 25.6), Deliberate short runs (Law 18.5), Boundaries (Law 19), Illegal fielding (Law 41/28): No ball penalty stands",
+2010,NOBALL.P50,interacts,"Runner Law (2008-2010 Law 2.8; 2017 Law 25.6), Deliberate short runs (Law 18.5), Boundaries (Law 19), Illegal fielding (Law 41/28): No ball penalty stands",
+2017,NOBALL.P50,interacts,"Runner Law (2008-2010 Law 2.8; 2017 Law 25.6), Deliberate short runs (Law 18.5), Boundaries (Law 19), Illegal fielding (Law 41/28): No ball penalty stands",
+2019,NOBALL.P50,interacts,"Runner Law (2008-2010 Law 2.8; 2017 Law 25.6), Deliberate short runs (Law 18.5), Boundaries (Law 19), Illegal fielding (Law 41/28): No ball penalty stands",
+2017,NOBALL.P63,interacts,Law 35 (Hit wicket): not out Hit wicket if the delivery is a No ball,
+2019,NOBALL.P63,interacts,Law 35 (Hit wicket): not out Hit wicket if the delivery is a No ball,
+1902,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1906,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1908,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1910,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1911,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1913,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1914,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1918,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1920,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1923,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1932,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1939,NOBALL.P44,interacts,"Signals for Wide, Bye, Leg bye, Boundary (same signalling code)",
+1980,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+1992,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+2000,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+2008,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+2010,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+2017,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+2019,NOBALL.P31,interacts,Stumped / Run out: wicket-keeper taking the ball in front of the wicket,
+1752,NOBALL.P62,interacts,"Bowled (1744 'If the wicket is bowl'd down, it's out')",
+1755,NOBALL.P62,interacts,"Bowled (1744 'If the wicket is bowl'd down, it's out')",
+1806,NOBALL.P48,interacts,Wide ball (bowler law: tossing the ball over the striker's head or so wide he cannot play at it),
+1816,NOBALL.P48,interacts,Wide ball (bowler law: tossing the ball over the striker's head or so wide he cannot play at it),
+1820,NOBALL.P48,interacts,Wide ball (bowler law: tossing the ball over the striker's head or so wide he cannot play at it),
+1823,NOBALL.P48,interacts,Wide ball (bowler law: tossing the ball over the striker's head or so wide he cannot play at it),
+1828,NOBALL.P48,interacts,Wide ball (bowler law: tossing the ball over the striker's head or so wide he cannot play at it),
+1830,NOBALL.P48,interacts,Wide ball (bowler law: tossing the ball over the striker's head or so wide he cannot play at it),
+1835,NOBALL.P48,interacts,Wide ball: same Law 13 gives runs and one-run penalty for 'No Ball' or 'Wide Ball',If the bowler deliver a No Ball or a Wide Ball
+1857,NOBALL.P48,interacts,Wide ball: same Law 13 gives runs and one-run penalty for 'No Ball' or 'Wide Ball',If the bowler deliver a No Ball or a Wide Ball
+1835,NOBALL.P43,cross_reference,Wide ball: call 'Wide Ball' as soon as it passes the striker,Wide Ball as soon as ever it shall pass the striker
+1857,NOBALL.P43,cross_reference,Wide ball: call 'Wide Ball' as soon as it passes the striker,Wide Ball as soon as ever it shall pass the striker
+1884,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1890,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1892,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1896,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1900,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1902,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1906,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1908,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1910,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1911,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1913,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1914,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1918,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1920,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1923,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1932,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1939,NOBALL.P43,cross_reference,Wide ball (call as soon as it has passed the striker),Wide ball as soon as it shall have passed the striker
+1884,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1890,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1892,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1896,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1900,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1902,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1906,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1908,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1910,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1911,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1913,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1914,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1918,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1920,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1923,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1932,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1939,NOBALL.P63,cross_reference,"Laws 26, 27, 29, 30 (handled ball, hit twice, obstructing the field / hindering a catch)","break laws 26, 27, 29, 30"
+1884,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1890,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1892,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1896,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1900,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1902,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1906,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1908,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1910,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1911,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1913,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1914,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1918,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1920,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1923,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1932,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1939,NOBALL.P50,depends_on,Law 2 (scoring: runs for penalties under Law 16),
+1884,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1890,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1892,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1896,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1900,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1902,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1906,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1908,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1910,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1911,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1913,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1914,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1918,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1920,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1923,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1932,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1939,NOBALL.P25,interacts,Law 35 (Dead ball) and run out of a batsman backing up,
+1884,NOBALL.P56,interacts,Law 13 (The Over),
+1890,NOBALL.P56,interacts,Law 13 (The Over),
+1892,NOBALL.P56,interacts,Law 13 (The Over),
+1896,NOBALL.P56,interacts,Law 13 (The Over),
+1900,NOBALL.P56,interacts,Law 13 (The Over),
+1902,NOBALL.P56,interacts,Law 13 (The Over),
+1906,NOBALL.P56,interacts,Law 13 (The Over),
+1908,NOBALL.P56,interacts,Law 13 (The Over),
+1910,NOBALL.P56,interacts,Law 13 (The Over),
+1911,NOBALL.P56,interacts,Law 13 (The Over),
+1913,NOBALL.P56,interacts,Law 13 (The Over),
+1914,NOBALL.P56,interacts,Law 13 (The Over),
+1918,NOBALL.P56,interacts,Law 13 (The Over),
+1920,NOBALL.P56,interacts,Law 13 (The Over),
+1923,NOBALL.P56,interacts,Law 13 (The Over),
+1932,NOBALL.P56,interacts,Law 13 (The Over),
+1939,NOBALL.P56,interacts,Law 13 (The Over),
+1908,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1910,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1911,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1913,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1914,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1918,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1920,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1923,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1932,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1939,NOBALL.P64,cross_reference,Law 23 (Stumped) and Law 28 (Run out),(see Laws 23 and 28)
+1908,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1910,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1911,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1913,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1914,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1918,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1920,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1923,NOBALL.P49,interacts,Law 22 (Caught) / Law 32 (Runs),
+1913,NOBALL.P66,exception_to,Law 28 (Run out),
+1914,NOBALL.P66,exception_to,Law 28 (Run out),
+1918,NOBALL.P66,exception_to,Law 28 (Run out),
+1920,NOBALL.P66,exception_to,Law 28 (Run out),
+1923,NOBALL.P66,exception_to,Law 28 (Run out),
+1932,NOBALL.P66,exception_to,Law 28 (Run out),
+1939,NOBALL.P66,exception_to,Law 28 (Run out),
+1939,NOBALL.P10,cross_reference,Law 13 Note (g) (The Over): change of mode of delivery,
+1947,NOBALL.P66,cross_reference,Law 42 (Stumped),in the circumstances stated in Law 42
+1952,NOBALL.P66,cross_reference,Law 42 (Stumped),in the circumstances stated in Law 42
+1962,NOBALL.P66,cross_reference,Law 42 (Stumped),in the circumstances stated in Law 42
+1968,NOBALL.P66,cross_reference,Law 42 (Stumped),in the circumstances stated in Law 42
+1947,NOBALL.P63,cross_reference,"Laws 36 (Handled the Ball), 37 (Hit the Ball Twice), 40 (Obstructing the Field), 41 (Run Out)",
+1952,NOBALL.P63,cross_reference,"Laws 36 (Handled the Ball), 37 (Hit the Ball Twice), 40 (Obstructing the Field), 41 (Run Out)",
+1962,NOBALL.P63,cross_reference,"Laws 36 (Handled the Ball), 37 (Hit the Ball Twice), 40 (Obstructing the Field), 41 (Run Out)",
+1968,NOBALL.P63,cross_reference,"Laws 36 (Handled the Ball), 37 (Hit the Ball Twice), 40 (Obstructing the Field), 41 (Run Out)",
+1947,NOBALL.P27,cross_reference,Law 46 Note 4 (vii) (batsmen stealing a run),see Law 46 Note 4 (vii)
+1952,NOBALL.P27,cross_reference,Law 46 Note 4 (vii) (batsmen stealing a run),see Law 46 Note 4 (vii)
+1962,NOBALL.P27,cross_reference,Law 46 Note 4 (vii) (batsmen stealing a run),see Law 46 Note 4 (vii)
+1968,NOBALL.P27,cross_reference,Law 46 Note 4 (vii) (batsmen stealing a run),see Law 46 Note 4 (vii)
+1947,NOBALL.P25,cross_reference,Law 46 Note 4 (vii) (attempts to run before the ball is delivered),
+1952,NOBALL.P25,cross_reference,Law 46 Note 4 (vii) (attempts to run before the ball is delivered),
+1962,NOBALL.P25,cross_reference,Law 46 Note 4 (vii) (attempts to run before the ball is delivered),
+1968,NOBALL.P25,cross_reference,Law 46 Note 4 (vii) (attempts to run before the ball is delivered),
+1947,NOBALL.P56,cross_reference,Law 23 (The Over),
+1952,NOBALL.P56,cross_reference,Law 23 (The Over),
+1962,NOBALL.P56,cross_reference,Law 23 (The Over),
+1968,NOBALL.P56,cross_reference,Law 23 (The Over),
+1947,NOBALL.P50,interacts,Law 44 (The Fieldsman): five-run penalty added to No Balls,"to the score of Byes, Leg Byes, No Balls or Wides"
+1952,NOBALL.P50,interacts,Law 44 (The Fieldsman): five-run penalty added to No Balls,"to the score of Byes, Leg Byes, No Balls or Wides"
+1962,NOBALL.P50,interacts,Law 44 (The Fieldsman): five-run penalty added to No Balls,"to the score of Byes, Leg Byes, No Balls or Wides"
+1968,NOBALL.P50,interacts,Law 44 (The Fieldsman): five-run penalty added to No Balls,"to the score of Byes, Leg Byes, No Balls or Wides"
+1947,NOBALL.P43,interacts,Law 28 (Wide Ball),
+1952,NOBALL.P43,interacts,Law 28 (Wide Ball),
+1962,NOBALL.P43,interacts,Law 28 (Wide Ball),
+1968,NOBALL.P43,interacts,Law 28 (Wide Ball),
+1980,NOBALL.P27,cross_reference,Law 42.12 (Batsman Unfairly Stealing a Run); Law 38 (Run Out),See Law 42.12.
+1992,NOBALL.P27,cross_reference,Law 42.12 (Batsman Unfairly Stealing a Run); Law 38 (Run Out),See Law 42.12.
+1980,NOBALL.P25,cross_reference,Law 42.12 (Batsman Unfairly Stealing a Run),
+1992,NOBALL.P25,cross_reference,Law 42.12 (Batsman Unfairly Stealing a Run),
+1980,NOBALL.P45,cross_reference,Law 23.2 (Dead ball),See Law 23.2.
+1992,NOBALL.P45,cross_reference,Law 23.2 (Dead ball),See Law 23.2.
+1980,NOBALL.P56,cross_reference,Law 22.3 (No Ball or Wide Ball),See Law 22.3.
+1992,NOBALL.P56,cross_reference,Law 22.3 (No Ball or Wide Ball),See Law 22.3.
+1980,NOBALL.P63,cross_reference,"Laws 33 (Handled the Ball), 34 (Hit the Ball Twice), 37 (Obstructing the Field), 38 (Run Out)",
+1992,NOBALL.P63,cross_reference,"Laws 33 (Handled the Ball), 34 (Hit the Ball Twice), 37 (Obstructing the Field), 38 (Run Out)",
+1980,NOBALL.P29,cross_reference,Law 40.1 (Position of Wicket-Keeper); Law 41.2-41.3 (Fieldsmen),
+1992,NOBALL.P29,cross_reference,Law 40.1 (Position of Wicket-Keeper); Law 41.2-41.3 (Fieldsmen),
+1980,NOBALL.P07,depends_on,definition used by Law 24.2 (fair delivery - the arm),
+1992,NOBALL.P07,depends_on,definition used by Law 24.2 (fair delivery - the arm),
+1980,NOBALL.P16,depends_on,Law 9 (popping crease),
+1992,NOBALL.P16,depends_on,Law 9 (popping crease),
+1980,NOBALL.P13,depends_on,Law 9 (return crease),
+1992,NOBALL.P13,depends_on,Law 9 (return crease),
+1980,NOBALL.P35,interacts,Law 22.7 (Bowler Incapacitated or Suspended during an Over),
+1992,NOBALL.P35,interacts,Law 22.7 (Bowler Incapacitated or Suspended during an Over),
+1980,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+1992,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+2000,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+2008,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+2010,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+2017,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+2019,NOBALL.P64,interacts,Stumped Law (1980-2010 Law 39; 2017 Law 39),
+2000,NOBALL.P46,interacts,Wide ball Law (2000-2010 Law 25; 2017 Law 22): revoke Wide if No ball called,
+2008,NOBALL.P46,interacts,Wide ball Law (2000-2010 Law 25; 2017 Law 22): revoke Wide if No ball called,
+2010,NOBALL.P46,interacts,Wide ball Law (2000-2010 Law 25; 2017 Law 22): revoke Wide if No ball called,
+2017,NOBALL.P46,interacts,Wide ball Law (2000-2010 Law 25; 2017 Law 22): revoke Wide if No ball called,
+2019,NOBALL.P46,interacts,Wide ball Law (2000-2010 Law 25; 2017 Law 22): revoke Wide if No ball called,
+2000,NOBALL.P63,interacts,"Bowled (Law 30), Caught (Law 32), LBW (Law 36), Hit wicket (Law 35): each excludes a No ball",not being a No ball
+2008,NOBALL.P63,interacts,"Bowled (Law 30), Caught (Law 32), LBW (Law 36), Hit wicket (Law 35): each excludes a No ball",not being a No ball
+2010,NOBALL.P63,interacts,"Bowled (Law 30), Caught (Law 32), LBW (Law 36), Hit wicket (Law 35): each excludes a No ball",not being a No ball
+2017,NOBALL.P63,interacts,"Bowled (Law 32), Caught (Law 33), LBW (Law 36), Hit wicket (Law 35) in the 2017 Code: each excludes a No ball",not being a No ball
+2019,NOBALL.P63,interacts,"Bowled (Law 32), Caught (Law 33), LBW (Law 36), Hit wicket (Law 35) in the 2017 Code: each excludes a No ball",not being a No ball
+2000,NOBALL.P27,cross_reference,Law 42.16 (Batsmen stealing a run),See Law 42.16
+2008,NOBALL.P27,cross_reference,Law 42.16 (Batsmen stealing a run),See Law 42.16
+2010,NOBALL.P27,cross_reference,Law 42.16 (Batsmen stealing a run),See Law 42.16
+2017,NOBALL.P27,cross_reference,Law 41.17 (Batsmen stealing a run),See Law 41.17
+2019,NOBALL.P27,cross_reference,Law 41.17 (Batsmen stealing a run),See Law 41.17
+2000,NOBALL.P56,cross_reference,Law 22.4 / 22.3 (balls not to count in the over),
+2008,NOBALL.P56,cross_reference,Law 22.4 / 22.3 (balls not to count in the over),
+2010,NOBALL.P56,cross_reference,Law 22.4 / 22.3 (balls not to count in the over),
+2017,NOBALL.P56,cross_reference,Law 17.3 (Validity of balls),See Law 17.3
+2019,NOBALL.P56,cross_reference,Law 17.3 (Validity of balls),See Law 17.3
+2000,NOBALL.P50,interacts,"Penalty runs (2000-2010 Law 42.17; 2017 Law 41.18), boundaries, short runs, runner dismissals: the No ball penalty stands",
+2008,NOBALL.P50,interacts,"Penalty runs (2000-2010 Law 42.17; 2017 Law 41.18), boundaries, short runs, runner dismissals: the No ball penalty stands",
+2010,NOBALL.P50,interacts,"Penalty runs (2000-2010 Law 42.17; 2017 Law 41.18), boundaries, short runs, runner dismissals: the No ball penalty stands",
+2017,NOBALL.P50,interacts,"Penalty runs (2000-2010 Law 42.17; 2017 Law 41.18), boundaries, short runs, runner dismissals: the No ball penalty stands",
+2019,NOBALL.P50,interacts,"Penalty runs (2000-2010 Law 42.17; 2017 Law 41.18), boundaries, short runs, runner dismissals: the No ball penalty stands",
+2000,NOBALL.P07,depends_on,definition used by the fair-delivery (arm) rule,
+2008,NOBALL.P07,depends_on,definition used by the fair-delivery (arm) rule,
+2010,NOBALL.P07,depends_on,definition used by the fair-delivery (arm) rule,
+2017,NOBALL.P07,depends_on,definition used by the fair-delivery (arm) rule,
+2019,NOBALL.P07,depends_on,definition used by the fair-delivery (arm) rule,
+2000,NOBALL.P13,depends_on,Law 9 / Law 7 (return crease marking),
+2008,NOBALL.P13,depends_on,Law 9 / Law 7 (return crease marking),
+2010,NOBALL.P13,depends_on,Law 9 / Law 7 (return crease marking),
+2017,NOBALL.P13,depends_on,Law 9 / Law 7 (return crease marking),
+2019,NOBALL.P13,depends_on,Law 9 / Law 7 (return crease marking),
+2000,NOBALL.P42,interacts,Dead ball Law (call Dead ball immediately),
+2008,NOBALL.P42,interacts,Dead ball Law (call Dead ball immediately),
+2010,NOBALL.P42,interacts,Dead ball Law (call Dead ball immediately),
+2017,NOBALL.P42,interacts,Dead ball Law (call Dead ball immediately),
+2019,NOBALL.P42,interacts,Dead ball Law (call Dead ball immediately),
+2000,NOBALL.P29,cross_reference,"Laws 40.3, 41.5, 41.6, 42.6, 42.7, 42.8",
+2008,NOBALL.P29,cross_reference,"Laws 40.3, 41.5, 41.6, 42.6, 42.7, 42.8",
+2010,NOBALL.P29,cross_reference,"Laws 40.3, 41.5, 41.6, 42.6, 42.7, 42.8",
+2017,NOBALL.P29,cross_reference,"Laws 27.3, 28.4, 28.5, 41.6, 41.7, 41.8",
+2019,NOBALL.P29,cross_reference,"Laws 27.3, 28.4, 28.5, 41.6, 41.7, 41.8",
+2017,NOBALL.P45,cross_reference,Law 20.4.2 (Umpire calling and signalling Dead ball),
+2019,NOBALL.P45,cross_reference,Law 20.4.2 (Umpire calling and signalling Dead ball),
+2017,NOBALL.P30,interacts,Law 41.16 (Non-striker leaving his/her ground early) and Appendix A.12,
+2019,NOBALL.P30,interacts,Law 41.16 (Non-striker leaving his/her ground early) and Appendix A.12,
+2017,NOBALL.P41,depends_on,Law 6.1 (Area of pitch),as defined in Law 6.1
+2019,NOBALL.P41,depends_on,Law 6.1 (Area of pitch),as defined in Law 6.1
+2017,NOBALL.P59,cross_reference,Law 18.10.3 (runs debited to the bowler),
+2019,NOBALL.P59,cross_reference,Law 18.10.3 (runs debited to the bowler),
+2019,NOBALL.P67,interacts,Law 34.3 (Ball lawfully struck more than once),
+2019,NOBALL.P68,interacts,Law 37 (Obstructing the field) and Law 33 (Caught),
+2000,NOBALL.P39,interacts,Law 22.8 (bowler suspended during an over),
+2008,NOBALL.P39,interacts,Law 22.8 (bowler suspended during an over),
+2010,NOBALL.P39,interacts,Law 22.8 (bowler suspended during an over),

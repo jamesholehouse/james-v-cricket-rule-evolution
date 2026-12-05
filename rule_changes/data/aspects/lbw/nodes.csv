@@ -1,0 +1,33 @@
+node_id,label,kind,first_edition,last_edition,description
+LBW,Leg before wicket,root,1774,,The leg-before-wicket dismissal: when the striker is out for intercepting with his person a ball that would have hit the wicket.
+LBW.C01,Part of the batsman that intercepts,concept,1774,,"Which part of the striker (leg, foot, person, dress, equipment, hand) may count for an L.B.W."
+LBW.C02,Line and pitch of the delivery,concept,1788,,"Where the ball must be delivered or pitch (in line, off side, full toss) and how the line is judged."
+LBW.C05,Bat or hand first; first interception,concept,1939,,Sequence of contacts: no L.B.W. if the ball first touched the bat (or hand holding it); only the first interception counts.
+LBW.C06,Umpire's judgement,concept,1788,1992,"The umpire's opinion as the test of the conditions, and the umpire's checklist of considerations."
+LBW.C07,Relation to other calls and dismissals,concept,1952,,How L.B.W. stands against the no-ball and against Bowled.
+LBW.P01,Striker out leg before wicket,provision,1774,,The striker is out if he stops/intercepts the ball with his body under the conditions of the Law (from 1884 named 'Leg before wicket').
+LBW.P23,Design to stop the ball,provision,1774,1786,The striker had to put his leg before the wicket 'with a design to stop the ball' (intent requirement).
+LBW.P02,"Body part: leg, then whole person",provision,1774,,"The part of the striker that stops the ball: leg (1774), foot or leg (1788), any part of his person (1823, 1835 on)."
+LBW.P03,Hand (holding the bat) excluded,provision,1908,,To 1968 an exclusion from the person: a ball hitting the hand does not give L.B.W.; from 1980 a bat-first rule: contact with the hand (glove) holding the bat counts as touching the bat.
+LBW.P04,Only the bat-holding hand is excluded,provision,1962,,The excluded 'hand' is the hand holding the bat; a hand not holding the bat is part of the person.
+LBW.P05,Person includes dress and equipment,provision,1939,,Definition: the striker's 'person' includes his dress (and equipment as worn).
+LBW.P06,Hat deflecting the ball,provision,1932,1939,Note: the striker may be out L.B.W. if his hat blew off and deflected a ball that would have hit the wicket.
+LBW.P07,Ball pitched (or delivered) in line,provision,1788,,The ball must have pitched (1823-c.1839: been delivered) in a straight line between wicket and wicket.
+LBW.P08,Ball pitching on the off side,provision,1939,,Extension (1937): a ball pitching on the off side of the striker's wicket also qualifies.
+LBW.P09,Ball intercepted full pitch,provision,1947,,"A full toss intercepted by the striker can give L.B.W. (pitch condition applied hypothetically, from 1992 not at all)."
+LBW.P10,Off side fixed by striker's stance,provision,2000,,Definition: the off side is determined by the striker's stance when the ball comes into play.
+LBW.P11,Bowling round the wicket,provision,1902,1939,Note: the striker may be out L.B.W. although the bowler bowls round the wicket.
+LBW.P12,Break of the ball immaterial,provision,1902,1939,Note: it does not matter whether the ball breaks; from round the wicket a breaking ball may be needed.
+LBW.P13,Impact between wicket and wicket,provision,1939,,The part of the person hit must be (in a straight line) between wicket and wicket.
+LBW.P14,Impact above the bails allowed,provision,1947,,The point of impact may be above the level of the bails.
+LBW.P15,No stroke: impact outside off allowed,provision,1980,,"If the striker makes no genuine attempt to play the ball with the bat, impact outside the line of the off stump can still give L.B.W."
+LBW.P16,Ball would have hit the wicket,provision,1774,,The ball would (but for the interception) have hit the wicket; 1774: the leg actually prevented it hitting the wicket.
+LBW.P17,Projected path continues unchanged,provision,2000,,"In judging whether the ball would have hit the wicket, its path before interception is assumed to continue."
+LBW.P18,Not out if bat or hand touched first,provision,1939,,The striker is not out L.B.W. if the ball first touched his bat (or the hand holding it).
+LBW.P19,Only the first interception counts,provision,1980,,Only the first interception of the ball is considered.
+LBW.P20,Simultaneous bat and person contact,provision,2017,,Contact with person and bat at the same time counts as the ball first touching the bat.
+LBW.P21,Decided in the umpire's opinion,provision,1788,1992,The conditions are decided in the opinion of the umpire (to 1939: the umpire at the bowler's wicket).
+LBW.P22,Umpire's checklist of questions,provision,1902,1968,"Note listing the questions (three, later four) the umpire must answer in the affirmative before giving the striker out."
+LBW.P24,Fair ball stated in the L.B.W. Law,provision,1980,,"The L.B.W. Law itself requires a fair ball / not a No ball (from 1980). The older rule that a striker cannot be out L.B.W. off a no-ball (No-ball Law, printed from 1806) belongs to the No-ball aspect and is recorded in links.csv."
+LBW.P26,Bat-holding hand counts as the bat,provision,1947,1968,"1947-1968 Note to the Handled-the-ball Law: a hand holding the bat is regarded as part of the bat for Laws 36, 37 and 39 (L.B.W.)."
+LBW.P25,Bowled takes precedence over L.B.W.,provision,1952,,A ball deflected off the person on to the wicket is out Bowled even if L.B.W. would be justified.

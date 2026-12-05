@@ -80,6 +80,35 @@ def apply_override(l, e, ov, problems):
 
 
 
+SUMMARY_FILES = sorted((ROOT / "rule_changes/labels").glob("summaries_*.json"))
+NAC_SUMMARY = {
+    "format_artefact": "Not a real change: the wording is the same and only punctuation, capitalisation, hyphenation or layout differ.",
+    "segmentation_artefact": "Not a real change: the text is the same but the two editions were split into sentences or Laws differently, so it looks as if something moved or changed.",
+    "ocr_noise": "Not a real change: a scanning (OCR) error in one edition makes the text look different.",
+    "edition_artefact": "Not a real change to the Laws: the difference comes from an unreliable, misdated or unofficial printing of one edition.",
+    "cleaning_artefact_numeric": "Not a real change: a number was misread or invented when the scan was cleaned up; independent sources show the Law did not change.",
+}
+
+
+def load_summaries():
+    """Hand-written plain-English summaries (labels/summaries_*.json, one per event, guarded by the event signature)."""
+    out = {}
+    for f in SUMMARY_FILES:
+        for o in json.load(open(f)):
+            out[o["event_id"]] = o
+    return out
+
+
+def summary_for(e, l, SUM):
+    o = SUM.get(e["event_id"])
+    if o and o["sig"] == sig(e):
+        return o["summary"]
+    if l["category"] == "NOT_A_CHANGE":
+        first = re.split(r"(?<=[.!?])\s", l["what_changed"].strip())[0][:240]
+        return NAC_SUMMARY.get(l["subtype"], "Not a real change.") + (" Detail: " + first if first and l["subtype"] not in ("format_artefact",) or (first and len(first) < 200) else "")
+    return ""
+
+
 RELOC_FILES = sorted((ROOT / "rule_changes/labels").glob("relocations*.json"))
 
 
@@ -300,6 +329,7 @@ def main():
     keys = json.load(open(KEYFILE)) if KEYFILE.exists() else {}
     OV = load_overrides()
     RL = load_relocations()
+    SUM = load_summaries()
     rows, missing, problems = [], [], []
     for p in sorted((ROOT / "rule_changes/data/events").glob("*.jsonl"), key=lambda p: int(p.stem.split("_")[0])):
         if int(p.stem.split("_")[0]) < FIRST_YEAR:
@@ -319,7 +349,7 @@ def main():
             l = apply_override(l, e, OV, problems)
             l = apply_relocation(l, e, RL, problems)
             check(l, e)
-            rows.append(dict(event_id=e["event_id"], sig=sig(e), pair=pair, section=e["section"], canonical_law=e["canonical_law"],
+            rows.append(dict(event_id=e["event_id"], sig=sig(e), summary=summary_for(e, l, SUM), pair=pair, section=e["section"], canonical_law=e["canonical_law"],
                              law_title=e["law_title"], law_from=e["law_from"], law_to=e["law_to"], event_type=e["event_type"],
                              n_records=e["n_records"], numeric_audit=e["numeric_audit"]["verdict"],
                              what_changed=l["what_changed"], category=l["category"], subtype=l["subtype"],

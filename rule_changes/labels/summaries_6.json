@@ -1,0 +1,727 @@
+[
+ {
+  "event_id": "2008_2010_E090",
+  "sig": "dd26727bc7e4",
+  "summary": "In Law 42 (Fair and unfair play), the sentence telling umpires not to interfere with play gains the words 'without appeal' ('umpires shall not interfere with the progress of play without appeal except as required to do so by the Laws'), and a repeated 'shall' is dropped from the dead-ball sentence. Mostly a tidy-up, but the labels treat the added 'without appeal' as a real change to the umpires' duty. No source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E091",
+  "sig": "0cc02486485f",
+  "summary": "Law 42 (Fair and unfair play), the match ball: a wet ball may now be dried 'on a piece of cloth' instead of 'on a towel', and the tampering test is rewritten so that, if the umpires together agree the ball's deterioration is 'greater than is consistent with the use it has received', they treat it as a breach (previously the text spoke of a fielder changing the ball's condition unfairly). The replacement-ball procedure is reworded around this. No source gives a reason; MCC's general aim of modernising the Laws in this edition does not explain it."
+ },
+ {
+  "event_id": "2008_2010_E092",
+  "sig": "eb1d9f902769",
+  "summary": "A large rewrite of the unfair-play procedures in Law 42 (Fair and unfair play). Unfair play is now reported by both umpires together after the match; the ball-tampering test speaks of 'a greater deterioration' in the ball's condition; 'the umpire at the bowler's end' becomes 'the bowler's end umpire' throughout; the rule that a caution and final warning still apply after the bowler changes ends is removed; and the time-wasting procedure starts when 'either umpire considers' there is time wasting. No source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E093",
+  "sig": "1ca5201185ad",
+  "summary": "Law 42 (Fair and unfair play) gains new definitions: a player is deemed to cause avoidable damage to the pitch if either umpire considers his presence on it to be without reasonable cause, and a bowler breaches the protected-area rule if he runs on to it after delivering. The umpire who sees the breach informs the other umpire, and warnings for dangerous or fast short-pitched bowling are now directed at 'both batsmen' rather than 'the batsman'. No source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E094",
+  "sig": "381aacc4ee40",
+  "summary": "In Law 42 (Fair and unfair play), the 5 'penalty extras' become '5 penalty runs ... added to the score in its next innings', the players' conduct clause is extended to cover 'an unfair action not covered by the Laws', and offences are to be reported 'as soon as possible after the match' to the club Executive and any Governing Body. No source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E096",
+  "sig": "ba6fa4dc4e11",
+  "summary": "Law 5 (The ball): instead of 'the umpires' indicating to the batsmen and scorers when a new ball is taken, 'the umpire' now informs the other umpire and gives the indication. A small reallocation of the duty to one umpire; no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E098",
+  "sig": "44600fd2d96d",
+  "summary": "Law 6 (The bat): 'Grade A and Grade B bats' are renamed 'Type A and Type B bats'. A change of name only; the rule is unchanged."
+ },
+ {
+  "event_id": "2008_2010_E099",
+  "sig": "bc235f9c7ad8",
+  "summary": "Law 6 (The bat): 'Grades B and C' becomes 'Types B and C', following the renaming of bat grades as types in this edition. A change of name only."
+ },
+ {
+  "event_id": "2008_2010_E100",
+  "sig": "f294c22f8411",
+  "summary": "Law 7 (The pitch): the umpires become the 'sole judges' rather than the 'final judges' of the pitch's fitness for play, and cross-reference titles and word order ('dangerous or unreasonable') are tidied. The labels treat it as a rewording that leaves the rule as it was; no source gives a specific reason beyond MCC's general aim of making the Laws easier to understand."
+ },
+ {
+  "event_id": "2010_2017_E001",
+  "sig": "5678a1b2a6d5",
+  "summary": "Appendix A (Definitions) gains new and re-ordered definitions, notably A.8 'Substitutes, Replacements and Runners' (a substitute's activities are limited to fielding; a replacement becomes a full nominated player), material taken from the old Law 2, with renumbering throughout. Part of MCC's 2017 reorganisation; no source explains the new definitions themselves, and not every definition was checked individually against the 2010 text."
+ },
+ {
+  "event_id": "2010_2017_E002",
+  "sig": "b94cc4413b21",
+  "summary": "Appendix A (Definitions, formerly Appendix D) adds definitions of off side, on side, and 'in front of' and 'behind' the popping crease, and rewrites existing definitions in gender-neutral form ('he/she'). MCC says the 2017 Code was written in gender-neutral form to reflect and encourage the game's growing popularity among women and girls. No source says why the new definitions were added."
+ },
+ {
+  "event_id": "2010_2017_E003",
+  "sig": "5d5a502f5e2d",
+  "summary": "The bat appendix (formerly Appendix E, now Appendix B) is restructured by section (general guidance, handle, blade, grip, covering) and takes in detailed bat rules moved out of the bat Law (handle glue and twine, grip, blade inserts, Type C covering, surface treatment). It also carries real changes: a new Type D bat, new handle and covering limits for Types C and D, a changed Type B/C rule and a toe-insert thickness limit. MCC's stated aim was a more logical Code; no source explains the new bat type or limits, and not every one of the many text pieces was compared."
+ },
+ {
+  "event_id": "2010_2017_E004",
+  "sig": "d847bd7ef3e0",
+  "summary": "Appendix A (Definitions, formerly Appendix D) is reorganised into numbered groups such as 'The match' and 'Implements and equipment', with the playing-time and ground definitions regrouped under new numbering. Part of MCC's 2017 reorganisation of the Code into a more logical order."
+ },
+ {
+  "event_id": "2010_2017_E005",
+  "sig": "a1a6c7aaeebb",
+  "summary": "The Preamble on the Spirit of Cricket is rewritten: it now opens 'Cricket owes much of its appeal and enjoyment to the fact that it should be played not only according to the Laws, but also within the Spirit of Cricket', and restates the responsibilities of captains, players, umpires, coaches and parents. No source gives a reason for the rewording."
+ },
+ {
+  "event_id": "2010_2017_E006",
+  "sig": "8bb9fd4e4dc6",
+  "summary": "Law 1 (The players) gains a new rule that if a side is reduced during the match to fewer than its nominated players, the match continues as long as that is possible under the Laws. Players are now 'replaced' rather than 'changed' after nomination, anyone associated with the team may deputise for an absent captain to nominate the players, and the captains' responsibility now refers to 'The Spirit of Cricket'. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E007",
+  "sig": "8007d902a7cf",
+  "summary": "Law 9 (Preparation and maintenance of the playing area, formerly Law 10): the rolling cross-references become '9.1.1 and 9.1.2'. Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E008",
+  "sig": "57026846396e",
+  "summary": "Law 10 (Covering the pitch, formerly Law 11): the default on covers is reversed. In 2010 the pitch 'shall not be completely covered' unless agreed otherwise; in 2017, unless determined otherwise, the whole pitch and 4 ft/1.22 m beyond it is covered every night. The Ground Authority must also let the captains inspect the pitch before the players are nominated. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E009",
+  "sig": "23383954979d",
+  "summary": "Law 11 (Intervals, formerly Law 15) is rearranged: what counts as 'an interval' is given first as a bulleted list (now including drinks), cross-references are renumbered, and the declaration provisos now apply only 'provided that at least 10 minutes remains' of the interruption or interval. Labelled mainly as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E010",
+  "sig": "9eed45c1e46b",
+  "summary": "Several changes to Law 11 (Intervals, formerly Law 15). The early-lunch rule after a late stoppage now applies 'whether or not agreement is reached' on changing the time; the special rule when 9 wickets are down just before the interval uses a 3-minute rather than 2-minute window and now covers lunch as well as tea; drinks intervals and their times are 'determined' by the umpires instead of agreed by the captains; and 'length' becomes 'duration', with renumbered cross-references. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E011",
+  "sig": "e411fb4bb1e3",
+  "summary": "Law 11 (Intervals, formerly Law 15): the times of drinks and other intervals are now set by the umpires alone ('the umpires shall determine') instead of being agreed by captains and umpires together. This continues the 2010 shift of authority to the umpires, but no source gives a reason for this step."
+ },
+ {
+  "event_id": "2010_2017_E012",
+  "sig": "757c26deed86",
+  "summary": "Law 12 (Start of play; cessation of play, formerly Law 16): 'Play' is called before the first ball of the match, 'cessation of play' becomes 'end of any session', and the interval is taken at once if a wicket falls with less than 3 minutes (previously 2) before it. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E013",
+  "sig": "f87ec7813df2",
+  "summary": "Law 12 (Start of play; cessation of play, formerly Law 16), last hour: the calculation of overs remaining is replaced by a simpler rule that, once the minimum overs of the last hour have been bowled, further overs may be started only if the original close-of-play time has not been reached. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E014",
+  "sig": "85735472165f",
+  "summary": "Law 12 (Start of play; cessation of play, formerly Law 16): the cross-reference 'as set out in 7 above' becomes 'as set out in 12.7'. Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E015",
+  "sig": "09af42afe18e",
+  "summary": "Law 12 (Start of play; cessation of play, formerly Law 16): the last-hour calculation's cross-references are renumbered and the text moved within the Law. Only renumbering and rearrangement after the 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E016",
+  "sig": "e85a7f9853f1",
+  "summary": "Law 13 (Innings, formerly Law 12): the provisions for agreeing to limit innings by time or overs are set out as bullet lists, 'one-innings'/'two-innings' are hyphenated, and cross-references follow the new numbering. Layout and renumbering only, as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E017",
+  "sig": "d13d76967438",
+  "summary": "Law 13 (Innings, formerly Law 12): the toss is now described as the captains tossing 'a coin', with the winner required to decide whether to bat or field. A rewording that leaves the rule as it was."
+ },
+ {
+  "event_id": "2010_2017_E018",
+  "sig": "02ff53e5350a",
+  "summary": "Law 14 (The follow-on, formerly Law 13): the run margins (200/150/100/75) are unchanged, but a new sentence says that once notified the decision to enforce the follow-on cannot be changed. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E019",
+  "sig": "e3ab5ddeda21",
+  "summary": "Law 15 (Declaration and forfeiture, formerly Law 14): the reference to there being insufficient time to complete rolling is removed, and a new sentence says that once notified a declaration cannot be changed. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E020",
+  "sig": "ad1dddc6b6e0",
+  "summary": "Law 16 (The result, formerly Law 21): mostly re-laid-out and renumbered ('two-innings'/'one-innings' hyphenated); the rule that a side conceding defeat or refusing to play loses the match is restated with new pointers to 16.6 and to Law 42.6.1 (captain refusing to remove a player). Part of MCC's 2017 reorganisation of the Code into a more logical order."
+ },
+ {
+  "event_id": "2010_2017_E021",
+  "sig": "0df8f0b47a1f",
+  "summary": "Law 16 (The result, formerly Law 21): cross-references are renumbered and the condition for a draw now spells out that 'all innings have been completed'. Labelled as a consequence of the 2017 renumbering."
+ },
+ {
+  "event_id": "2010_2017_E022",
+  "sig": "fe9bf05a9b6b",
+  "summary": "Law 16 (The result, formerly Law 21): the cross-reference '10 below' becomes a numbered reference. Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E023",
+  "sig": "275ec00e0a0b",
+  "summary": "Law 17 (The over, formerly Law 22): 'when the bowler starts his run up or ... his action' becomes 'starts his/her run-up or, if there is no run-up, starts his/her action'. Only a gender-neutral rewording. MCC says the 2017 Code was written in gender-neutral form to reflect and encourage the game's growing popularity among women and girls."
+ },
+ {
+  "event_id": "2010_2017_E024",
+  "sig": "df992095983b",
+  "summary": "Law 17 (The over, formerly Law 22): the list of Laws under which a ball does not count in the over is renumbered (e.g. 42.4 becomes 41.4) and reworded from 'when 5 penalty runs are awarded under' to 'when any of ... is applied'. Labelled as a consequence of the 2017 renumbering."
+ },
+ {
+  "event_id": "2010_2017_E025",
+  "sig": "f4933079c55f",
+  "summary": "Law 17 (The over, formerly Law 22): the provisions on the bowler changing ends are reworded and made gender-neutral. Labelled as a consequence of the 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E026",
+  "sig": "7709086969e4",
+  "summary": "Law 18 (Scoring runs): for deliberate short running, the first-and-final warning is replaced by an immediate penalty: the umpire returns the batsmen to their original ends, signals any No ball or Wide, and awards 5 Penalty runs to the fielding side. Listed by New Zealand Cricket among the major 2017 changes, but no source gives a reason."
+ },
+ {
+  "event_id": "2010_2017_E027",
+  "sig": "4ebfbbd32083",
+  "summary": "Law 18 (Scoring runs): 'his first run ... his popping crease' becomes 'the first run ... the popping crease'. Only a gender-neutral rewording. MCC says the 2017 Code was written in gender-neutral form to reflect and encourage the game's growing popularity among women and girls."
+ },
+ {
+  "event_id": "2010_2017_E028",
+  "sig": "d4df709bc401",
+  "summary": "Law 18 (Scoring runs): short-run cross-references ('subject to (b) and (c) above') become '18.4.2 and 18.4.3'. Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E029",
+  "sig": "4189e911bba9",
+  "summary": "Law 18 (Scoring runs): the rule that runs completed before an Obstructing the field dismissal count was already here, but it now also takes over from the old Law 37 the exception that only penalty runs are scored when the obstruction prevented a catch; the provision on runs after a dismissal is restated. A partial move of an existing rule, following the merger of Handled the ball into Obstructing the field."
+ },
+ {
+  "event_id": "2010_2017_E030",
+  "sig": "a0cd89d9cfcc",
+  "summary": "Law 18 (Scoring runs): the 'Runs scored for Lost ball' clause is replaced by a list of runs debited to the bowler (runs scored by the striker, No ball extras, Wides), and the clause on a striker with a runner being dismissed is restated ('the not out batsman shall return to his/her original end'). Follows the removal of the separate Lost ball Law, which news reports say is now covered under Dead ball; no reason is given beyond MCC's aim of a more logical Code."
+ },
+ {
+  "event_id": "2010_2017_E031",
+  "sig": "dbf63d052982",
+  "summary": "Law 18 (Scoring runs): the Lost ball runs provision gives way to a list of runs debited to the bowler (runs scored by the striker, No ball extras, Wides), following the removal of the separate Lost ball Law. News reports say Lost ball is now covered under Dead ball; no reason is given beyond MCC's aim of a more logical Code."
+ },
+ {
+  "event_id": "2010_2017_E032",
+  "sig": "12e6a30e901d",
+  "summary": "Law 19 (Boundaries): the boundary is now 'determined' by the umpires before the toss and 'fixed for the duration of the match', rather than agreed with both captains. The rules for marking the boundary are also rewritten (a continuous white line or an object in contact with the ground, the edge nearest the pitch being the boundary, separate wording for ropes dropped). No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E033",
+  "sig": "da51948dce50",
+  "summary": "Law 2 (The umpires, formerly Law 3): a replacement umpire still acts only at the striker's end unless the captains agree otherwise, but the pre-match 'agreement with captains' becomes 'consultation', with the umpires determining the hours of play and intervals; in a one-day match no tea time need be fixed, and the dispute and decision paragraphs are rewritten. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E034",
+  "sig": "f0d315a30b1e",
+  "summary": "Law 2 (The umpires, formerly Law 3): 'the implements of the game' becomes 'the implements used in the match', a pointer to Appendix A.2 is added, and the cross-references on creases and on marking the boundary are updated. Wording and cross-reference changes only."
+ },
+ {
+  "event_id": "2010_2017_E035",
+  "sig": "6bdf56e57f11",
+  "summary": "Law 2 (The umpires): play is now suspended at once if either umpire considers conditions dangerous or unreasonable, instead of when both together agree, and a new sentence says that wet grass and a wet ball do not by themselves make conditions dangerous or unreasonable. This continues the 2010 transfer of control over ground, weather and light to the umpires, but no source gives a reason for this step."
+ },
+ {
+  "event_id": "2010_2017_E036",
+  "sig": "25b1c57891e1",
+  "summary": "Law 2 (The umpires, formerly Law 3): 'Each umpire shall stand where he can best see' becomes 'The umpires shall stand where they can best see', a gender-neutral rewording. The same change also rewrites the umpires' dispute clause ('the umpires together shall make the final decision') and drops 'of his intention to do so'; no source gives a reason for those parts."
+ },
+ {
+  "event_id": "2010_2017_E037",
+  "sig": "5a1e82b27327",
+  "summary": "Law 20 (Lost ball) is abolished as a separate Law: a ball that cannot be recovered is now simply called Dead ball under the Dead ball Law, and ball replacement stays under the ball Law. This also changes the rule: the fielders' call of 'Lost ball' and the award of 6 runs (or the runs completed, if more) disappear. News reports note the merger without a reason; MCC's general aim was a more logical Code."
+ },
+ {
+  "event_id": "2010_2017_E038",
+  "sig": "1625665977d4",
+  "summary": "Law 20 (Dead ball, formerly Law 23): a 2013 clause makes explicit that the ball is dead at the end of the match, which MCC said was already implicit. In 2017 the ball lodging in a fielder's helmet stops being a dead-ball case, 'Lost ball is called' is removed, 'a serious injury' becomes 'a possibly serious injury', and pronouns are made gender-neutral; no source gives a reason for those 2017 parts."
+ },
+ {
+  "event_id": "2010_2017_E039",
+  "sig": "33e85df16bc5",
+  "summary": "Law 20 (Dead ball, formerly Law 23): a 2013 clarification says the umpire calls Dead ball if the bowler fails to release the ball, unless there is an attempt to run out the non-striker; MCC's 2013 notes state this. Other wording changes ('within the match' for 'within the game', a new pointer to 20.4.2.7) follow the 2017 rewrite."
+ },
+ {
+  "event_id": "2010_2017_E040",
+  "sig": "16e7c9283aaa",
+  "summary": "Law 20 (Dead ball, formerly Law 23): the exception for a ball leaving the bowler's hand in a run-out attempt on the non-striker is re-expressed by reference to the new Law 41.16 instead of 'before entering his delivery stride', and a new dead-ball case is added when the umpire is 'satisfied that the ball in play cannot be recovered' (replacing Lost ball). No source gives a reason for either."
+ },
+ {
+  "event_id": "2010_2017_E041",
+  "sig": "7c6e9e7a14c2",
+  "summary": "Law 20 (Dead ball, formerly Law 23): the 'valid ball' clause is re-ordered and its cross-references renumbered. The rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E042",
+  "sig": "9640515a1475",
+  "summary": "Law 21 (No ball, formerly Law 24) bundles several changes. From 2013, a bowler who breaks the wicket during the delivery stride is called No ball; this followed the 2012 Steven Finn case, and MCC said it removes any doubt over whether the striker was distracted and the need for a subjective judgement. From 2017 come new No-ball rules for underarm deliveries, a fielder intercepting a delivery, bouncers over head height, deliberate front-foot no-balls, and a 'caution' becoming a 'warning'; no source gives a reason for those."
+ },
+ {
+  "event_id": "2010_2017_E043",
+  "sig": "26d863c7973c",
+  "summary": "Law 21 (No ball, formerly Law 24): a delivery is a No ball if it bounces 'more than once' (previously 'more than twice') before the popping crease, or if it pitches off the pitch. Listed by New Zealand Cricket among the 2017 changes, but no source gives a reason."
+ },
+ {
+  "event_id": "2010_2017_E044",
+  "sig": "e381748018a5",
+  "summary": "Law 21 (No ball, formerly Law 24): the list of related Laws is renumbered, and the rule on cancelling a No-ball call changes from 'if the ball does not leave the bowler's hand for any reason' to 'if Dead ball is called under any of Laws 20.4.2.4 to 20.4.2.9'. No source gives a reason (the clause is amended again in 2019)."
+ },
+ {
+  "event_id": "2010_2017_E045",
+  "sig": "0d17bc0c7534",
+  "summary": "Law 21 (No ball, formerly Law 24): cross-references to the wicket-keeper, fielder and short-pitched delivery Laws are updated. Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E046",
+  "sig": "da5a6dc4f74b",
+  "summary": "Law 22 (Wide ball, formerly Law 25): the definition's cross-references are renumbered ('22.1.2') with minor wording changes. Labelled as a consequence of the 2017 renumbering."
+ },
+ {
+  "event_id": "2010_2017_E047",
+  "sig": "9ac7936356d5",
+  "summary": "Law 17 (The over, formerly Law 22): a bare cross-reference title, '(Umpire calling and signalling Dead ball)', is dropped. No rule text is removed."
+ },
+ {
+  "event_id": "2010_2017_E048",
+  "sig": "fb4fd574ecbc",
+  "summary": "Law 22 (Wide ball, formerly Law 25): 'Handled the ball' is removed from the ways a batsman can be out off a Wide. MCC (2013) explains that Handled the ball now applies only while the striker is playing at the ball, so it cannot happen off a Wide."
+ },
+ {
+  "event_id": "2010_2017_E049",
+  "sig": "8b015ac179de",
+  "summary": "Law 23 (Bye and leg bye, formerly Law 26): byes can now be scored off a No ball ('not being a Wide' replaces 'not being a No ball or a Wide'), with the No-ball penalty and additional-run provisions restated. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E050",
+  "sig": "914c126746ab",
+  "summary": "In the Dead ball Law (formerly Law 23), the heading 'The ball becomes dead when' is dropped in the 2017 re-layout, and the boundary provision is retitled. Layout only, as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E051",
+  "sig": "44813a67c108",
+  "summary": "Law 23 (Bye and leg bye, formerly Law 26), leg byes: the rules on how runs are credited are restated, and when leg byes are disallowed the umpire now follows a list (disallow runs, return the batsmen, signal any No ball, award any applicable 5-run penalty except for the fielding side's helmet), instead of 'no other penalties ... shall be awarded'. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E052",
+  "sig": "fa18711223c0",
+  "summary": "A new Law 24 (Fielder's absence; substitutes) is split off from the old Law 2 (Substitutes and runners): the umpires allow a substitute fielder if satisfied a fielder was injured or became ill during the match. It also changes the rules: a substitute may now keep wicket with the umpires' consent, and Penalty time is changed (e.g. a 90-minute cap). The split serves MCC's aim of a more logical Code; no source gives a reason for the substitute-wicket-keeper change."
+ },
+ {
+  "event_id": "2010_2017_E053",
+  "sig": "157ea5561115",
+  "summary": "The batting and runner half of the old Law 2 (Substitutes and runners) becomes the new Law 25 (Batsman's innings; runners), with the eligibility rule restated: only a nominated player may bat or act as a runner. It also adds new restrictions stopping a batsman with unserved Penalty time from batting or running. The split serves MCC's aim of a more logical Code; no source explains the rule changes."
+ },
+ {
+  "event_id": "2010_2017_E054",
+  "sig": "4b1b71484a6d",
+  "summary": "Law 25 (Batsman's innings; runners, formerly part of Law 2): the provisions on unscheduled stoppages and Penalty time are rewritten, so that stoppage time after a player tells an umpire he/she is able to take part counts as time on the field. One news report notes Penalty time now starts as soon as a player leaves the field and can affect when he/she may bat. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E055",
+  "sig": "0e55e44c1f32",
+  "summary": "Law 25 (Batsman's innings; runners, formerly part of Law 2): the runner rules are rewritten: the runner is chosen from the nominated players, a dismissed batsman may act as runner if circumstances change, and a runner may be changed only with the umpires' permission. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E056",
+  "sig": "775b44396931",
+  "summary": "Law 25 (Batsman's innings; runners, formerly Law 2): 'notwithstanding (i) above' becomes 'even though out of the match as in 25.6.7.1', with gender-neutral wording. Only renumbering and rewording."
+ },
+ {
+  "event_id": "2010_2017_E057",
+  "sig": "2d62d85e3fb6",
+  "summary": "Law 26 (Practice on the field, formerly Law 17) is rewritten: practice on the pitch and the square stays restricted, but from 2013 practice deliveries and outfield practice are allowed again, subject to conditions (fielders only, no time wasting, no damage to the ball or pitch). MCC (2013) says the 2010 ban on such practice had become widely overridden by playing regulations, as a bowler bowling to a fielder had become commonplace."
+ },
+ {
+  "event_id": "2010_2017_E058",
+  "sig": "7e415a1e1957",
+  "summary": "Law 27 (The wicket-keeper, formerly Law 40): the gloves-webbing rule is reworded and cross-refers to the appendix, and new paragraphs allow the wicket-keeper limited lateral movement 'in response to the direction in which the ball is delivered'. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E059",
+  "sig": "4aba4160329c",
+  "summary": "Law 27 (The wicket-keeper, formerly Law 40): 'his wicket' becomes 'his/her wicket' and a Dead ball cross-reference is renumbered. Only a gender-neutral rewording. MCC says the 2017 Code was written in gender-neutral form to reflect and encourage the game's growing popularity among women and girls."
+ },
+ {
+  "event_id": "2010_2017_E060",
+  "sig": "2de174e55f11",
+  "summary": "Law 28 (The fielder, formerly Law 41): the rules on fielding the ball are restated, with a fielder allowed to field with any part of his/her person (now defined in Appendix A.12). The helmet penalty for a ball hitting a helmet behind the wicket-keeper already existed in 2010 and is not new here. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E061",
+  "sig": "68d9b58974ac",
+  "summary": "Law 28 (The fielder, formerly Law 41): it is no longer illegal fielding if the ball hits clothing, equipment or anything else that has accidentally fallen from a fielder, and the illegal-fielding rule is restated. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E062",
+  "sig": "13f55ca978a3",
+  "summary": "Law 28 (The fielder, formerly Law 41): the rule against fielders moving before the ball reaches the striker is recast as a ban on 'any movement' (excluding the wicket-keeper) with listed exceptions: minor adjustments by close fielders and outfielders moving in without significantly changing position. The limit on on-side fielders is also restated. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E063",
+  "sig": "a459fcc3ec8c",
+  "summary": "Law 28 (The fielder, formerly Law 41): a pointer 'See also Law 27.4 (Movement by wicket-keeper)' is added. Only a cross-reference following the 2017 renumbering."
+ },
+ {
+  "event_id": "2010_2017_E064",
+  "sig": "362404653c1c",
+  "summary": "Law 29 (The wicket is down, formerly Law 28): how the wicket is put down is restated (by the ball, by the striker's bat if held, or by the bat even when not held, for this Law only). A rewording that keeps the Law's meaning."
+ },
+ {
+  "event_id": "2010_2017_E065",
+  "sig": "105a754b22f6",
+  "summary": "Law 29 (The wicket is down, formerly Law 28): cross-references are renumbered and the ways fielders may remake the wicket are set out as a bulleted list. Only renumbering and layout."
+ },
+ {
+  "event_id": "2010_2017_E066",
+  "sig": "989a0b973c47",
+  "summary": "Law 3 (The scorers) now follows The umpires as the third Law in the new 2017 order. Most of the text attached to it here (the umpire's decision being final and the umpires' signals) actually belongs to the umpires' Law and appears here because of where the two Laws divide in the digitised text. Part of MCC's 2017 reorganisation of the Code into a more logical order."
+ },
+ {
+  "event_id": "2010_2017_E067",
+  "sig": "4141b816fb19",
+  "summary": "The appointment of scorers moves from old Law 4 to the new Law 3 (The scorers) as the Laws are re-ordered. Only a move and renumbering, as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E068",
+  "sig": "a7ceba8fb23e",
+  "summary": "The 'Umpire's decision' clause (an umpire may alter a decision if done promptly; otherwise it is final) moves from the Appeals Law (2010 Law 27) to the umpires' Law (2017 Law 2.12; the digitised text shows it under Law 3). The only wording change is 'his decision' becoming 'any decision'. Only a move, as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E069",
+  "sig": "dfdaf5513b87",
+  "summary": "The umpires' code of signals is regrouped within the umpires' Law, with a renumbered cross-reference and the short-run signal reworded ('if more than one run is short'). The signals themselves are unchanged; a move and re-layout only."
+ },
+ {
+  "event_id": "2010_2017_E071",
+  "sig": "438553faacfd",
+  "summary": "In the umpires' Law (formerly Law 3), the pointer 'See Laws 4.2 (Correctness of scores), 21.8 ... and 21.10 ...' is dropped in the 2017 re-ordering. No rule text is removed."
+ },
+ {
+  "event_id": "2010_2017_E072",
+  "sig": "7b455d5bc600",
+  "summary": "Law 30 (Batsman out of his/her ground, formerly Law 29): a running or diving batsman who has grounded the bat beyond the popping crease is no longer out of his/her ground if the bat then bounces up as the wicket is broken; the wording is also made gender-neutral. Listed among the 2017 changes in news reports, but no source gives a reason."
+ },
+ {
+  "event_id": "2010_2017_E073",
+  "sig": "ce34f4b17c7d",
+  "summary": "Law 30 (Batsman out of his/her ground): new numbered cross-references ('30.2.1, 30.2.2') and a spelling change to 'non-striker'. Only renumbering and spelling."
+ },
+ {
+  "event_id": "2010_2017_E074",
+  "sig": "f6a160acc6da",
+  "summary": "Law 31 (Appeals, formerly Law 27): cross-references now point to numbered sub-clauses ('31.7'). Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E075",
+  "sig": "377020d2d8e8",
+  "summary": "Law 31 (Appeals, formerly Law 27): 'in accordance with 3 above' becomes 'in accordance with 31.3', with gender-neutral wording. Only renumbering and rewording."
+ },
+ {
+  "event_id": "2010_2017_E076",
+  "sig": "f4d26a55e58f",
+  "summary": "Law 31 (Appeals, formerly Law 27): a batsman who leaves the wicket under a misunderstanding may be recalled at any time until the ball comes into play for the next delivery or, for the last wicket, until the umpires leave the field. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E077",
+  "sig": "805c8c81b3d7",
+  "summary": "Law 32 (Bowled, formerly Law 30): the exception referring to Handled the ball is removed, cross-references are renumbered and the wording is made gender-neutral. MCC (2013) explains the removal: Handled the ball now applies only while the batsman is playing at the ball; the gender-neutral wording dates from the 2017 Code."
+ },
+ {
+  "event_id": "2010_2017_E078",
+  "sig": "c255beb803af",
+  "summary": "Law 33 (Handled the ball) is deleted and its content merged into Law 37 (Obstructing the field), cutting the ways of being out from ten to nine: handling the ball while receiving a delivery and returning the ball to a fielder become offences under Obstructing the field. News reports give no reason; MCC's 2013 notes had recorded confusion over which of the two Laws applied, so the reason is inferred, not stated."
+ },
+ {
+  "event_id": "2010_2017_E079",
+  "sig": "e9facca60804",
+  "summary": "Law 33 (Caught, formerly Law 32) is restructured: MCC's 2013 rewrite clarifies what makes a fair catch, especially near the boundary. In 2017 the rule that a ball lodging in a fielder's helmet cannot be caught is removed and the wording becomes gender-neutral; no source gives a reason for the helmet change."
+ },
+ {
+  "event_id": "2010_2017_E080",
+  "sig": "3bc2d5b0368e",
+  "summary": "Law 34 (Hit the ball twice): wording made gender-neutral, the reference to Handled the ball removed, and the clause on runs 'credited to the striker' dropped. Labelled as a consequence of the 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E081",
+  "sig": "95e32116f6d6",
+  "summary": "Law 34 (Hit the ball twice): the striker's right to strike the ball again 'solely in order to guard his/her wicket' is restated, and after a lawful second strike the umpire now calls Dead ball (delayed to allow a catch), replacing the old scheme for scoring runs off such strikes; Handled the ball references go. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E082",
+  "sig": "15fa998ae2e0",
+  "summary": "Law 35 (Hit wicket): restated in terms of the ways of putting the wicket down, 'after the bowler has entered the delivery stride and while the ball is in play'. It now lists explicitly that the striker is not out Hit wicket off a No ball, which was already the effect of the 2010 No ball Law; the wording is also gender-neutral. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E083",
+  "sig": "3aa358ef7015",
+  "summary": "Law 36 (Leg before wicket): 'if all the circumstances set out in 36.1.1 to 36.1.5 apply' replaces the lettered conditions (b) to (e). Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E084",
+  "sig": "495ce326ba8d",
+  "summary": "Law 36 (Leg before wicket): 'in assessing points in 36.1.3, 36.1.4 and 36.1.5' replaces '(c), (d) and (e) in 1 above'. Only a renumbering of cross-references after the 2017 reorganisation; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E085",
+  "sig": "cdbeaeacd9bf",
+  "summary": "Law 37 (Obstructing the field) is rewritten to absorb the old Handled the ball Law: a batsman who attempts to obstruct or distract the fielding side while the ball is in play is out, and the rule on obstructing a catch is restated with a reference to Hit the ball twice. The merger follows the deletion of Handled the ball; MCC's 2013 notes had already tightened this Law's wording and allowed self-defence."
+ },
+ {
+  "event_id": "2010_2017_E086",
+  "sig": "292d4b11f81a",
+  "summary": "Law 38 (Run out) is restructured: 'Either batsman is out Run out, except as in 38.2, if at any time while the ball is in play ...', including 'even though No ball has been called'. Labelled as a restatement following the 2017 renumbering."
+ },
+ {
+  "event_id": "2010_2017_E087",
+  "sig": "29e87221c2a6",
+  "summary": "Law 38 (Run out): the pointer to Laws 2.8 and 29.2 and the clause that no runs count when a striker with a runner is himself run out are removed. That clause duplicated a rule already in Law 18 (Scoring runs), so this only removes a duplicate."
+ },
+ {
+  "event_id": "2010_2017_E088",
+  "sig": "3067118c9830",
+  "summary": "Law 39 (Stumped): restated with a new exception structure ('except as in 39.3') and gender-neutral wording. Labelled as a consequence of the 2017 renumbering."
+ },
+ {
+  "event_id": "2010_2017_E091",
+  "sig": "79c0376149ad",
+  "summary": "Law 4 (The ball, formerly Law 5): balls used are now 'determined by the umpires' rather than approved by umpires and captains, and the number of overs before a new ball is counted 'excluding any part overs'. The old note on who decides the new-ball minimum moves into the Law in its 2013 form, which MCC says makes it the Governing Body for the match rather than for the country. The apparent change in ball size is a scanning error in both texts, not a rule change; no source gives a reason for the approval and part-over changes."
+ },
+ {
+  "event_id": "2010_2017_E092",
+  "sig": "fc9fa2c780bd",
+  "summary": "Law 40 (Timed out, formerly Law 31): 'for his partner to be ready' becomes 'for the other batsman to be ready'. Only a gender-neutral rewording. MCC says the 2017 Code was written in gender-neutral form to reflect and encourage the game's growing popularity among women and girls."
+ },
+ {
+  "event_id": "2010_2017_E093",
+  "sig": "abcd6b19c449",
+  "summary": "Law 41 (Unfair play, formerly Law 42): the captains' responsibility is now to ensure play is conducted 'within The Spirit of Cricket, as described in the Preamble', replacing the reference to 'the spirit and traditions of the game'. Labelled as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E094",
+  "sig": "d140dcc94500",
+  "summary": "Law 41.3 (The match ball, formerly in Law 42): umpires must inspect the ball at once if they suspect anyone of trying to change its condition; it becomes an offence for any player to take any action that changes the ball's condition, and batsmen may not wilfully damage the ball beyond normal play. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E095",
+  "sig": "36a10f417246",
+  "summary": "Several 2017 changes in Law 41 (Unfair play, formerly Law 42). A cloth used to dry the ball must be approved by the umpires; when the ball has been unfairly changed, the opposing captain chooses whether to have a replacement ball, and a repeat offence counts across the match rather than the innings; deliberate distraction brings 5 Penalty runs at the first offence, and 'deceive' (fake fielding) is added to the offence; reports go to the offending side; the wording is gender-neutral. The cloth rule is listed among the 2017 changes without a reason, and no source gives reasons for the others."
+ },
+ {
+  "event_id": "2010_2017_E096",
+  "sig": "97d7608df7ba",
+  "summary": "A long restructuring of Law 41 (Unfair play, formerly Law 42). Damage to the pitch by batsmen now covers 'deliberate or avoidable' damage, with warnings to both batsmen and to each incoming batsman; short-pitched bowling is redefined so that any speed can count, with the striker's skill considered and protective equipment disregarded; the procedures for time wasting, deliberate front-foot no-balls and the protected area are renumbered; 5 Penalty runs are awarded in the ball-tampering procedure; reports go to the offending side. Part of the apparent difference just pairs up parallel fielder and batsman paragraphs; no source gives reasons for the real changes."
+ },
+ {
+  "event_id": "2010_2017_E097",
+  "sig": "29e1b7b88a21",
+  "summary": "Law 41.16 (Non-striker leaving his/her ground early, formerly in Law 42) and its warning provisions: the umpire informs the non-striker and each incoming batsman of a warning, calling Dead ball at once if the bowler has not yet entered the delivery stride, otherwise waiting until the ball is dead. MCC's summary, relayed by a news report, is that the non-striker is the one seeking an advantage and should stay in his/her ground until the ball is released."
+ },
+ {
+  "event_id": "2010_2017_E098",
+  "sig": "6cb8a4d95cca",
+  "summary": "Law 41 (Unfair play, formerly Law 42): the heading 'Batsman stealing a run' is dropped, offences are reported jointly by the umpires, and penalties are applied to 'the offending side'. Labelled as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E099",
+  "sig": "323e77df73eb",
+  "summary": "Law 41 (Unfair play, formerly Law 42), penalty runs: restated as bulleted rules; 'Notwithstanding the provisions of Law 21.6' becomes 'even if a result has already been achieved', and 5 Penalty runs to the fielding side are added to its most recently completed innings. Labelled as part of MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E100",
+  "sig": "b93ae4178570",
+  "summary": "Law 41 (Unfair play, formerly Law 42): for a second or later unfair action by a side, the bowler's end umpire awards 5 Penalty runs to 'the opposing side' (previously 'to the fielding side'), and the umpires report the incident together. No source gives a reason, and the change may come from the 2013 or 2015 editions rather than the 2017 Code itself."
+ },
+ {
+  "event_id": "2010_2017_E101",
+  "sig": "26b300cc69a1",
+  "summary": "A new Law 42 (Players' conduct) replaces the short players' conduct clause in the old Law 42 (Fair and unfair play). It sets four levels of offence with rising sanctions: warnings and 5 Penalty runs, suspension from the field for part of an innings, and removal for the rest of the match. MCC's 2017 objectives include giving umpires more ways to deal with poor player behaviour."
+ },
+ {
+  "event_id": "2010_2017_E102",
+  "sig": "ca761a9319f6",
+  "summary": "Law 5 (The bat, formerly Law 6) is rewritten: the handle is principally cane and/or wood, solid material may be inserted in the blade, and new limits are set on edge thickness and overall depth (depth 2.64 in/6.7 cm, edges 1.56 in/4.0 cm, checked with a bat gauge). One of MCC's 2017 aims was a fair balance between bat and ball, which these limits bear on, though MCC's preface does not tie the limits to it explicitly."
+ },
+ {
+  "event_id": "2010_2017_E103",
+  "sig": "1afe64bbd9d5",
+  "summary": "Law 5 (The bat, formerly Law 6): the grip, covering and blade provisions now point to Appendix B (e.g. 'a grip as defined in Appendix B.2.2'). Cross-referencing as the detail moves to the appendix in MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E104",
+  "sig": "82cb00bb6d2d",
+  "summary": "Law 5 (The bat, formerly Law 6): 'unacceptable damage is deterioration greater than normal wear and tear' becomes 'any change that is greater than normal wear and tear'. A rewording; the rule is unchanged."
+ },
+ {
+  "event_id": "2010_2017_E105",
+  "sig": "e992fe66c562",
+  "summary": "Law 5 (The bat, formerly Law 6): the Type C cloth-covering paragraph leaves the Law (its content goes to Appendix B) and cross-references are renumbered. Labelled as a consequence of the 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E106",
+  "sig": "c258d94198d5",
+  "summary": "Law 6 (The pitch): a new sentence says that if the pitch is next to an artificial pitch less than 5 ft/1.52 m from the middle stumps, the pitch on that side extends only to where the two surfaces meet. No source gives a reason."
+ },
+ {
+  "event_id": "2010_2017_E107",
+  "sig": "151a0664f3ce",
+  "summary": "Law 6 (The pitch, formerly Law 7), non-turf pitches: the minimum length and width (58 ft/17.68 m; 6 ft/1.83 m) are unchanged; only the pointer changes from Law 10.8 to Law 9.8."
+ },
+ {
+  "event_id": "2010_2017_E108",
+  "sig": "1a3a877889c7",
+  "summary": "Law 7 (The creases, formerly Law 9): the opening sentence now says the bowling, popping and return creases are marked by white lines 'as set out in 7.2, 7.3 and 7.4'. Renumbering and layout only."
+ },
+ {
+  "event_id": "2010_2017_E109",
+  "sig": "7aed7bff4a3c",
+  "summary": "Law 8 (The wickets): the wickets are now described as pitched 'in the centres of the bowling creases' and the specifications are re-set, and a new clause 8.3.4 allows devices that limit how far a bail can fly off the stumps (tethered bails). The Law itself gives the purpose as protecting player safety; a news report adds, in its own words, that this follows injuries such as Mark Boucher's eye injury from a bail in 2012."
+ },
+ {
+  "event_id": "2010_2017_E110",
+  "sig": "d2eeceecab75",
+  "summary": "Law 9 (Preparation and maintenance of the playing area, formerly Law 10): the provision on insufficient time to complete rolling before a late declaration is removed from this clause. A real removal, not only a renumbering; no specific reason is given beyond MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2010_2017_E111",
+  "sig": "a731aad92ea2",
+  "summary": "Law 9 (Preparation and maintenance of the playing area): the cross-references on clearing debris and rolling are renumbered ('9.2.1'), and the 2010 'Insufficient time to complete rolling' provision no longer appears. No source gives a reason for the removal beyond MCC's 2017 reorganisation."
+ },
+ {
+  "event_id": "2017_2019_E001",
+  "sig": "52e0f97e933d",
+  "summary": "Appendix A (Definitions) gains, for the first time, a definition of 'waist height', alongside minor re-ordering. MCC says it added this at the request of umpires because the waist had long been a point of contention, especially in the recreational game; it supports the reworked rule on full tosses above waist height."
+ },
+ {
+  "event_id": "2017_2019_E002",
+  "sig": "f9659a095f06",
+  "summary": "Appendix A.2 (Implements and equipment): the definitions are re-laid out, and A.2.4 gains a sentence defining a fielder's equipment as 'any external protective equipment that he/she is wearing'. The new sentence is not on MCC's list of 2019 changes and no source gives a reason."
+ },
+ {
+  "event_id": "2017_2019_E013",
+  "sig": "927f73e52f70",
+  "summary": "The Preamble (Spirit of Cricket): its reach 'extends to all players, match officials and ... parents' instead of 'umpires'. A change of term only, listed by MCC among its April 2019 changes."
+ },
+ {
+  "event_id": "2017_2019_E014",
+  "sig": "50d84db4d73b",
+  "summary": "Law 11 (Intervals): the cross-references in Law 11.2.2 are corrected from '11.4, 11.6 and 11.7' to '11.3, 11.5 and 11.6'. MCC says it was simply an error; the rule is unchanged."
+ },
+ {
+  "event_id": "2017_2019_E015",
+  "sig": "695186b3c69b",
+  "summary": "Law 11 (Intervals), changing agreed times of intervals: a cross-reference number is updated (to 11.8). A cross-reference change only."
+ },
+ {
+  "event_id": "2017_2019_E016",
+  "sig": "31ed915ea588",
+  "summary": "Law 11 (Intervals), 9 wickets down: 'at a time up to and including' becomes 'at any time up to and including'. A one-word rewording; the rule is unchanged."
+ },
+ {
+  "event_id": "2017_2019_E018",
+  "sig": "e1c4bce4becc",
+  "summary": "Law 15 (Declaration and forfeiture): a sentence is added that 'a declared innings shall be considered to be a completed innings'. MCC says this was already true and mattered for Law 16 (The result), but the Law had not stated it."
+ },
+ {
+  "event_id": "2017_2019_E019",
+  "sig": "d3bac62715dd",
+  "summary": "Law 16 (The result), 16.3.3: playing time lost is now counted from the call of Time to the call of Play, excluding intervals and suspensions of play. MCC made this to match the time-adding procedure written into the new Law 42.1.5 (Players' conduct), which had borrowed from this clause."
+ },
+ {
+  "event_id": "2017_2019_E021",
+  "sig": "9c33bbffe19e",
+  "summary": "Law 16 (The result), 16.7: a side can win by Penalty runs when 'the innings of the side batting last has been completed' instead of when it 'has lost all its wickets'. MCC explains that losing all wickets is only one way an innings ends, so the old wording wrongly implied a side with players suspended or retired could not win by Penalty runs."
+ },
+ {
+  "event_id": "2017_2019_E022",
+  "sig": "840f0c5a7d5b",
+  "summary": "Law 17 (The over): when an umpire has let an over run past six valid balls, he/she 'must' rather than 'may' later call Over. This may not be a real change: the scanned text at that word is garbled in both editions, it is not on MCC's 2019 list, and later text reads 'shall', so it should be checked against an MCC copy."
+ },
+ {
+  "event_id": "2017_2019_E023",
+  "sig": "56a9a38507e0",
+  "summary": "Law 18 (Scoring runs), 18.3.2: 'the latter if completed shall not be regarded as short' becomes 'the run if completed ...'. A clarifying rewording; not on MCC's 2019 list and no source gives a reason."
+ },
+ {
+  "event_id": "2017_2019_E024",
+  "sig": "bfcf42db6e4e",
+  "summary": "Law 18.6 (Runs awarded for penalties): the list of occasions on which the umpire must disallow runs is completed (eight instead of four) and put in Law order. MCC says the old clause named only four of the eight occasions."
+ },
+ {
+  "event_id": "2017_2019_E036",
+  "sig": "ee3d91730d2b",
+  "summary": "Law 21 (No ball): in 21.6, the idea of the bowler 'attempting' to run out the non-striker is removed to match the 2019 rewrite of Law 41.16, which now covers an accidental run-out of the non-striker. In 21.12, Dead ball called for deliberate distraction no longer cancels a No-ball call, because MCC felt it unfair that the batting side lost the No-ball run."
+ },
+ {
+  "event_id": "2017_2019_E041",
+  "sig": "ec719bb84777",
+  "summary": "Law 26 (Practice on the field): 'any further contravention by any player of that team' becomes '... by a player of that team', with punctuation changes. A one-word rewording; the penalty is unchanged."
+ },
+ {
+  "event_id": "2017_2019_E045",
+  "sig": "e79bd25bb5f6",
+  "summary": "Law 29 (The wicket is down), 29.1.1.6: 'in the same manner' becomes 'as in 29.1.1.5'. MCC says the old wording was unclear because all the clauses above describe how the wicket is put down; the fix makes clear it refers back only to 29.1.1.5."
+ },
+ {
+  "event_id": "2017_2019_E049",
+  "sig": "9783b36de9f3",
+  "summary": "Law 30 (Batsman out of his/her ground), 30.1.2: the proviso 'provided that the batsman has continued movement in the same direction' is removed. MCC says it duplicated wording from the 2017 change and was unnecessary given the requirement to be running or diving towards and beyond the ground."
+ },
+ {
+  "event_id": "2017_2019_E050",
+  "sig": "f18a87ab476e",
+  "summary": "Law 33 (Caught), 33.4: a wrong cross-reference to Law 18.11 is corrected to Law 18.12 (batsman returning to the wicket he/she has left). MCC says it was simply an error; the rule is unchanged."
+ },
+ {
+  "event_id": "2017_2019_E051",
+  "sig": "7dc1d74cfbff",
+  "summary": "Law 34 (Hit the ball twice): a new sentence says the striker may guard his/her wicket even if the delivery is a No ball. MCC says the No-ball call may not have been heard (or even made) and the defensive stroke may be instinctive, so a lawful second strike should still be allowed."
+ },
+ {
+  "event_id": "2017_2019_E052",
+  "sig": "676e3965f93e",
+  "summary": "Law 37 (Obstructing the field), 37.3: the striker is out for obstructing a catch only if the delivery is not a No ball, and new clauses say whichever batsman causes the obstruction is out. MCC's reason is consistency with the rule that a striker cannot be out Caught off a No ball, whether or not the batsmen knew it was a No ball."
+ },
+ {
+  "event_id": "2017_2019_E055",
+  "sig": "1e594ba9be3b",
+  "summary": "Law 39 (Stumped), 39.3.1: the striker is protected for leaving the ground to avoid injury only if this happens 'after having received the delivery', and a wrong reference to Law 25.6.5 in 39.3.2 is corrected. MCC says the old wording did not make clear that avoidance caused by the delivery itself (e.g. falling out of the ground while ducking a bouncer) is not a defence."
+ },
+ {
+  "event_id": "2017_2019_E058",
+  "sig": "45e08b9cec30",
+  "summary": "Law 41 (Unfair play): Law 41.19 (procedure for unfair actions not covered by the Laws) is merged into a rewritten Law 41.2, which now holds the whole procedure (warning to the captain, then 5 Penalty runs, now also spelling out summoning the captain), and 41.19 is removed. MCC also dropped the final sentence of 41.2 telling umpires not to intervene unless the Laws direct them, judging it umpire guidance rather than Law."
+ },
+ {
+  "event_id": "2017_2019_E062",
+  "sig": "772893a7eccf",
+  "summary": "Law 41.7 (dangerous and unfair non-pitching deliveries) is reworked: any full toss passing above waist height is 'unfair' whatever its speed, and it is also 'dangerous' only if the bowler's end umpire judges there is a risk of injury, considering speed, height, direction, the striker's skill and repetition, and disregarding protective equipment. MCC says feedback from around the world found the 2017 rule overly harsh, especially on young bowlers, so it handed more control to umpires while keeping the aim of player safety."
+ },
+ {
+  "event_id": "2017_2019_E063",
+  "sig": "e390982e8473",
+  "summary": "Law 41.7: the warning and action sequences are renumbered ('41.7.3 and 41.7.4 are independent of those in 41.6'), and 'dangerous and' is dropped from the clause on deliberate non-pitching deliveries. A follow-on from MCC's rework of Law 41.7; no separate reason is given."
+ },
+ {
+  "event_id": "2017_2019_E064",
+  "sig": "d33c4b069310",
+  "summary": "Law 41 (Unfair play): the real change here is the removal of Law 41.19.1, whose content is now in the rewritten Law 41.2. The apparent move of the time-wasting paragraph is a text-matching artefact; it stays in Law 41.9 in both editions."
+ },
+ {
+  "event_id": "2017_2019_E066",
+  "sig": "3689d49b5852",
+  "summary": "Law 41.16 (Non-striker leaving his/her ground early) is rewritten: instead of 'the bowler is permitted to attempt to run him/her out', the non-striker 'is liable to be Run out' whether or not the ball is then delivered, with two new sub-clauses. MCC says this clarifies its interpretation after TV replays highlighted accidental run-outs of the non-striker by the bowler. The same change also covers the dropped last sentence of 41.2, which MCC judged umpire guidance rather than Law; the neighbouring Law 41.15 text is only re-laid-out."
+ },
+ {
+  "event_id": "2017_2019_E067",
+  "sig": "adc091cb5085",
+  "summary": "Law 42 (Players' conduct): new 42.1.5 adds on playing time lost to each Level 1 to 4 offence, extending the close of play. MCC says that without it a side could commit an offence knowing the time lost would work in its favour, which was unfair."
+ },
+ {
+  "event_id": "2017_2019_E068",
+  "sig": "e5add5a23106",
+  "summary": "Law 42 (Players' conduct), suspension of a player: the sentence that balls left in the over in progress do not count towards the suspension now also appears in 42.4.2.3.1, alongside the rule for overs-limited matches. MCC says there was a lack of clarity over suspending a player for 10 overs in a match limited by time; the digitised text is jumbled here, so the exact wording change is hard to read."
+ },
+ {
+  "event_id": "2017_2019_E069",
+  "sig": "0f48ff928dd1",
+  "summary": "Law 42 (Players' conduct), 42.7: if a batsman's runner is removed for a Level 4 offence, the batsman is barred only from the current innings, not the whole match; and a nominated player whose substitute or runner commits a Level 3 or 4 offence bears the penalty. MCC felt it unfair that the batting side was left two players down because of one player's actions; a substitute, by contrast, is treated as the embodiment of the player replaced."
+ }
+]

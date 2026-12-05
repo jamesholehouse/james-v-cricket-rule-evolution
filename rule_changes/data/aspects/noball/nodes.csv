@@ -1,0 +1,83 @@
+node_id,label,kind,first_edition,last_edition,description
+NOBALL,No-ball,root,1752,,"Everything about the no-ball: what makes a delivery a no-ball, the call and signal, and its consequences (runs, penalty, over, dismissals)."
+NOBALL.C01,Fair delivery: the arm,concept,1806,,"Rules on the bowler's arm action (underhand, round-arm, over-arm limits; not thrown or jerked) and the umpire's call for an unfair action."
+NOBALL.C02,Fair delivery: the feet,concept,1752,,"Rules on where the bowler's feet must be at delivery (bowling, return and popping creases) and the call for a foot fault."
+NOBALL.C03,Mode of delivery,concept,1902,,"Notification of the bowler's mode of delivery (arm, side of wicket, over/underarm) and its sanction, and the underarm restriction."
+NOBALL.C04,Bowler's throw before delivery,concept,1884,,"What happens when the bowler, before delivering, throws at a wicket to run a batsman out."
+NOBALL.C05,Other deliveries called no-ball,concept,1980,,"Deliveries that are no-balls for reasons other than the arm, the feet or the mode of delivery."
+NOBALL.C06,Fielding-side positions,concept,1980,,No-balls called because the wicket-keeper or a fielder is out of position or intercepts the delivery.
+NOBALL.C07,Dangerous and unfair bowling,concept,1980,,"Short-pitched, head-high and full-pitched (beamer) deliveries that are called no-ball."
+NOBALL.C08,Irregular path of the ball,concept,2000,,"Deliveries called no-ball because of how the ball travels (bounces, rolls, stops, pitches off the pitch)."
+NOBALL.C09,The call and signal,concept,1835,,"How and when the umpire calls and signals no-ball, revoking the call, and the ball remaining in play."
+NOBALL.C10,Runs and penalty,concept,1806,,"The striker's right to hit a no-ball, the penalty run and how runs from a no-ball are scored."
+NOBALL.C12,Recording and bowler's analysis,concept,1835,,How no-balls are entered in the score and charged to the bowler.
+NOBALL.P01,"Arm-height limit (underhand, then shoulder)",provision,1806,1857,"The bowler's hand must be below the elbow (underhand, 1806-1830), then not above the shoulder (round-arm, 1835-1857); no limit after over-arm was legalised."
+NOBALL.P02,"Ball must be bowled, not thrown",provision,1816,,"The basic fairness rule for the arm: the ball must be bowled, not thrown (or jerked)."
+NOBALL.P03,Umpire calls no-ball for unfair arm,provision,1816,,"The call of no-ball for an unfair arm action: for a jerk or horizontal arm (1816), when the action is too close to judge (1835), for a throw or jerk (1884), when not entirely satisfied (1947), in the umpire's opinion (2000)."
+NOBALL.P04,Call unless satisfied of absolute fairness,provision,1884,1939,Separate Law (1884-1939) directing the umpire (from 1900 either umpire) to call no-ball unless satisfied of the absolute fairness of any delivery; merged into the arm rule in 1947.
+NOBALL.P05,Instruction: special attention to Law 48,provision,1900,1939,Instruction to umpires drawing special attention to the absolute-fairness Law.
+NOBALL.P06,Striker's-end umpire primarily judges throws,provision,2000,,"Since 2000 the striker's-end umpire has primary responsibility for judging the arm, though the bowler's-end umpire may also call."
+NOBALL.P07,Definition of a throw,provision,1980,,"Definition of a throw: straightening of the arm before release (1980), then elbow not straightened after the arm reaches shoulder level (2000)."
+NOBALL.P08,"Caution, warning and suspension for throwing",provision,2000,,"Procedure against a bowler who throws: caution, final warning, removal from the attack and report (2000); one first and final warning from 2017."
+NOBALL.P09,Striker entitled to know mode of delivery,provision,1902,,"The bowler's mode of delivery (over/round the wicket, arm, over/underarm) must be made known to the striker."
+NOBALL.P10,No-ball for failing to notify a change,provision,1939,,A change of mode of delivery not notified may be (1939-1968) or must be (1980-) called no-ball.
+NOBALL.P11,Underarm only by special agreement,provision,2000,,Underarm bowling is not permitted unless agreed before the match.
+NOBALL.P12,Underarm delivery called no-ball,provision,2017,,"An underarm delivery not permitted by agreement is called no-ball, with the warning/suspension procedure used for throwing."
+NOBALL.P13,Delivery foot behind crease / within return crease,provision,1752,,"Where the bowler's (back) foot must be at delivery: behind the bowling crease (1744), within the return crease (1774), grounded (1835), not touching either crease (1947), back foot within the return crease (1980)."
+NOBALL.P14,Umpire calls no-ball for a foot fault,provision,1752,,"The umpire's call of no-ball when the foot rule is broken (from 1774 printed among the umpires' Laws, from 1884 in the bowler's-foot Law, from 1947 in the No Ball Law)."
+NOBALL.P15,Call made unasked (no appeal needed),provision,1752,1857,The foot-fault no-ball is called by the umpire without any appeal.
+NOBALL.P16,Front foot behind popping crease,provision,1980,,Front-foot rule: in the delivery stride some part of the front foot must be behind the popping crease.
+NOBALL.P17,Front foot on same side as return crease,provision,2010,,Third foot condition (2010): the front foot must land on the same side of the middle-stump line as the return crease used.
+NOBALL.P18,Deliberate front-foot no-ball sanctioned,provision,2017,,A deliberate front-foot no-ball is called and the bowler is suspended for the innings at once.
+NOBALL.P19,Both feet behind crease permitted,provision,1902,1968,Note that a bowler may deliver with both feet behind the bowling crease.
+NOBALL.P20,Foot on or outside return crease is no-ball,provision,1902,1939,Note that (back) foot grounded on or outside the return crease is a no-ball (1939: unless the other foot is legal).
+NOBALL.P21,Heel over the return crease,provision,1902,1939,"Note on bowlers delivering with the heel over the return crease: a no-ball if the heel is grounded, fair if raised."
+NOBALL.P22,One foot must be grounded,provision,1902,1939,Note that one foot must be grounded behind the bowling crease and within the return crease when the ball is delivered.
+NOBALL.P23,Foot rule judged at bowler's end,provision,1913,1939,Note that the umpire in the foot Law is the umpire at the bowler's wicket.
+NOBALL.P24,Breaking the wicket in delivery not a no-ball,provision,1902,1968,Note that a bowler knocking the wicket (removing a bail) in delivery does not in itself make the ball a no-ball.
+NOBALL.P25,Runs from bowler's throw before delivery scored no-balls,provision,1884,1992,"If the bowler, about to deliver, throws at the batsman's wicket at his own end and runs result, they are scored as no-balls."
+NOBALL.P26,That throw is not itself a no-ball,provision,1939,1992,Such a throw at the bowler's-end wicket is not called no-ball and does not count in the over.
+NOBALL.P27,Throw at striker's end before delivery is no-ball,provision,1939,,"If the bowler throws the ball at the striker's wicket (from 2000: towards the striker's end) before delivering, it is a no-ball."
+NOBALL.P28,No throwing sanctions for that throw,provision,2000,,The throwing caution/warning procedure does not apply to such a throw.
+NOBALL.P29,List of other Laws requiring a no-ball call,provision,1980,,"The No ball Law's cross-reference to infringements of other Laws (wicket-keeper, fielders, dangerous bowling) that require a no-ball call."
+NOBALL.P30,Bowler breaking wicket in delivery is no-ball,provision,2017,,Since 2013 (dataset 2017) the bowler breaking the wicket during delivery (except in running out the non-striker) is a no-ball.
+NOBALL.P31,Wicket-keeper in front of wicket,provision,1980,,The wicket-keeper must stay behind the wicket until the ball passes the bat/wicket or a run is attempted; otherwise no-ball.
+NOBALL.P32,More than two on-side fielders behind popping crease,provision,1980,,No more than two on-side fielders (other than the keeper) may be behind the popping crease at delivery; otherwise no-ball.
+NOBALL.P33,Fielder on or over the pitch,provision,1980,,No fielder other than the bowler may stand on or reach over the pitch before the ball reaches the bat; otherwise no-ball.
+NOBALL.P34,Fielder intercepting a delivery,provision,2017,,A delivery touching a fielder before reaching the striker's bat/person or wicket is a no-ball and dead ball.
+NOBALL.P35,Short-pitched bowling called no-ball,provision,1980,,Intimidatory / dangerous short-pitched bowling: the umpire calls no-ball and starts the caution procedure.
+NOBALL.P36,Ball bouncing over head height,provision,2000,,A delivery that after pitching passes over head height of the striker is a no-ball.
+NOBALL.P37,Full-pitched (beamer) deliveries,provision,1980,,"High full-pitched deliveries: unfair (1980), dangerous and unfair above waist (fast) / shoulder (slow) (2000), any non-pitching ball above waist (2017)."
+NOBALL.P38,Guide: deliberate head-high full pitch,provision,1980,1992,"Note defining an unfair fast high full pitch as deliberate, at the striker and above shoulder height."
+NOBALL.P39,Deliberate beamer: immediate suspension,provision,2000,,A deliberately bowled high full pitch is called no-ball and the bowler is taken off without warnings.
+NOBALL.P40,Ball bouncing repeatedly or rolling,provision,2000,,A delivery bouncing more than twice (2017: more than once) or rolling along the ground before the popping crease is a no-ball.
+NOBALL.P41,Ball pitching off the pitch,provision,2017,,A delivery pitching wholly or partly off the pitch before the striker's wicket is a no-ball.
+NOBALL.P42,Ball coming to rest in front of striker,provision,2000,,A delivery that stops in front of the striker's wicket untouched is a no-ball and dead ball.
+NOBALL.P43,Call no-ball instantly upon delivery,provision,1835,1992,The umpire must call no-ball immediately on delivery.
+NOBALL.P44,Signal: one arm extended horizontally,provision,1902,,The umpire signals a no-ball to the scorers by extending one arm horizontally.
+NOBALL.P45,Revoking the call,provision,1902,,When the no-ball call is revoked (ball not delivered / not leaving the hand; from 2017 listed dead-ball cases).
+NOBALL.P46,No-ball overrides wide,provision,2000,,A call of no-ball takes precedence over a call of wide.
+NOBALL.P47,Ball not dead on the call,provision,1947,,The call of no-ball does not make the ball dead; play continues.
+NOBALL.P48,Striker may hit a no-ball and keep the runs,provision,1806,,The striker may play at a no-ball and runs he makes from the bat count to him.
+NOBALL.P49,Runs count though ball caught off no-ball,provision,1908,1939,Note that a run made off a no-ball counts although the ball was caught (no dismissal).
+NOBALL.P50,One-run penalty,provision,1835,,The penalty of one run for a no-ball: only if no other run is made (1829-1992); awarded in every case (2000-).
+NOBALL.P51,Runs off the bat replace the penalty,provision,1902,1939,"Note that when runs are made off the bat only those runs are scored, not the no-ball as well."
+NOBALL.P52,Penalty stands if a batsman is out,provision,1902,,"The no-ball penalty counts even when a batsman is dismissed off it (run out attempting a run, 1902; any dismissal, 1980/2000)."
+NOBALL.P53,Other runs from a no-ball scored as no-balls,provision,1884,,Runs not made from the bat off a no-ball are scored as no-balls (extras); from 2017 as byes or leg-byes.
+NOBALL.P54,Byes and leg-byes scored off a no-ball,provision,2017,,"From 2017 byes (and leg-byes) can be scored off a no-ball, in addition to the one-run penalty (before 2017 the bye Law excluded no-balls; recorded as links)."
+NOBALL.P55,Leg-byes off a no-ball scored as no-ball extras,provision,2000,2010,Runs that would be leg-byes off a no-ball are scored with the penalty as no-ball extras.
+NOBALL.P56,No-ball not counted in the over,provision,1884,,A no-ball is not reckoned as one of the balls of the over (so an extra ball must be bowled).
+NOBALL.P57,"Note: runs off no-ball, still not in over",provision,1902,1939,Note that although runs can be scored off a no-ball it is still not counted in the over.
+NOBALL.P58,Bowler allowed another delivery,provision,1902,1939,Note that even when runs are scored off a no-ball the bowler bowls an extra ball.
+NOBALL.P59,No-balls charged to the bowler,provision,1835,,No-balls (and runs off them) are attributed to the bowler in the score/analysis.
+NOBALL.P60,No-balls recorded on the score sheet,provision,1902,1939,"Note that no-balls, though not counted in the over, are recorded on the score sheet."
+NOBALL.P61,Recommended scoring method for no-balls,provision,1939,1968,"Scorers' note recommending how to enter no-balls (extras, circled dot in the bowling analysis)."
+NOBALL.P62,Call stands though struck or bowled,provision,1752,1755,1744 Laws: the no-ball stands even if the ball is struck or the batsman bowled (bowled not out; per Rait Kerr the ball was dead and no runs scored).
+NOBALL.P63,Out only run out (and listed Laws),provision,1806,,"Off a no-ball the striker can be out only run out (1806); later also handled ball, hit twice, obstructing."
+NOBALL.P64,Not stumped off a no-ball,provision,1908,,The striker cannot be out stumped off a no-ball.
+NOBALL.P65,Umpire decides stumping vs run out,provision,1908,1939,Note that after a no-ball call the umpire decides on the facts whether a wicket-keeper's breaking of the wicket is a stumping (not out) or a run out.
+NOBALL.P66,No run out by keeper off no-ball unless running,provision,1913,,A striker playing at a no-ball who is out of his ground (not running) is not run out by the wicket-keeper (1912 proviso; 1947 'unless he attempt to run').
+NOBALL.P67,Striker may guard wicket off a no-ball,provision,2019,,The striker may strike the ball a second time to guard the wicket even off a no-ball.
+NOBALL.P68,Obstructing a catch off a no-ball,provision,2019,,"If a catch is obstructed off a no-ball, the batsman who obstructed (not necessarily the striker) is out obstructing the field."
+NOBALL.P69,Guide: what is a fast short-pitched ball,provision,1980,1992,Note defining a fast short-pitched ball as one pitching short and passing above the striker's shoulder height.
+NOBALL.P70,Definition of waist height,provision,2019,,"Appendix definition of waist height (top of the trousers, standing upright at the popping crease) used to judge non-pitching no-balls."

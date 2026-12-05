@@ -1,0 +1,742 @@
+[
+ {
+  "event_id": "1939_1947_E090",
+  "sig": "42b03c8bf5af",
+  "summary": "In the 1947 Code the old Laws 7 (bowling and return creases) and 8 (popping crease) are merged into a single new Law 9 (The Bowling and Popping Creases). The popping crease is still 4 feet in front of the bowling crease, both the return and popping creases are now 'deemed unlimited in length', a Note explains measuring from the centre of the stumps, the old Note that the return crease is 'shortened for convenience' is dropped, and numbers are written as figures. All the dimensions are unchanged, so this is a merge, not a change of rule."
+ },
+ {
+  "event_id": "1947_1952_E001",
+  "sig": "aa58c188dcce",
+  "summary": "A new Note on Law 1 (Sides) says that no match with more than eleven a side can count as first-class, and that no side should field more than eleven. It replaces the older Note that a side should not field more than eleven players. No source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E002",
+  "sig": "457c6e1c3785",
+  "summary": "The Note on Law 10 (Rolling, mowing and watering) is revised: normal rolling before each day's play may start no earlier than half an hour before play, and the batting captain may delay it to 10 minutes before. 'The West Indies' is also added to the list of countries in the after-rain rolling Note. No source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E003",
+  "sig": "6f43c0a5f101",
+  "summary": "Further revisions to the Notes on Law 10 (Rolling, mowing and watering): rolling is qualified as 'before the start of play', mowing is set on alternate days rather than by named days ('may' becomes 'shall'), and a rest day now counts as a day. No source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E005",
+  "sig": "d8b82e0b4c6b",
+  "summary": "The Note on Law 14 (the follow-on) saying that in Australia a follow-on needs a lead of 200 runs in matches of three days or more is removed. The ACS records that in September 1951 the Australian Board of Control agreed to use the Law's own 150-run margin, after which the Note was no longer printed, so the removal follows directly from that decision."
+ },
+ {
+  "event_id": "1947_1952_E006",
+  "sig": "e79fedde56f2",
+  "summary": "The old Note 2 on Law 1 (Sides), 'A side should not field with more than eleven players', is removed as a separate Note. Its substance reappears in the new Note on Law 1 about eleven-a-side first-class matches, so this is a reorganisation rather than a loss of the rule."
+ },
+ {
+  "event_id": "1947_1952_E007",
+  "sig": "1e5f97e3cb27",
+  "summary": "A new Note on Law 20 (Boundaries): where flags or posts mark the boundary, the line joining them is the boundary, and it should be marked with a white line if possible. This clarifies how the existing Law is applied; no source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E009",
+  "sig": "15257cc04e0b",
+  "summary": "A new Note 4 on Law 25 (Dead ball) defines 'dress' as the equipment and clothing of players and umpires as normally worn. This defined term is then used by other Laws, such as Law 31 (The wicket is down)."
+ },
+ {
+  "event_id": "1947_1952_E012",
+  "sig": "db004501599c",
+  "summary": "Law 30 (Bye and leg bye) gains a Note that deliberately kicking or 'kneeing' the ball is unfair: the umpire calls Dead ball and no runs count. The older wording about wilful deflection goes, and the umpire's leg-bye signal changes from raising the leg to touching a raised knee. No source gives a reason; a link to the pad-play debate is plausible but unsourced."
+ },
+ {
+  "event_id": "1947_1952_E014",
+  "sig": "25966c430a17",
+  "summary": "Law 31 (The wicket is down) now defines a player's 'person' by pointing to the new definition of dress in Law 25, Note 4, instead of spelling out 'dress and equipment as normally worn'. This is a cross-referencing change with no real effect. The ACS and the 1952 text in this dataset differ slightly in the wording, which is unresolved."
+ },
+ {
+  "event_id": "1947_1952_E016",
+  "sig": "45a893ddaea2",
+  "summary": "A new Note on Law 34 (Bowled): a striker is out bowled when the ball is deflected on to his wicket off his person, even if an LBW decision might also be justified. This settles which dismissal applies; no source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E018",
+  "sig": "40e3b0fba539",
+  "summary": "A new Note on Law 37 (Hit the ball twice): a batsman may not try to hit the ball a second time if doing so baulks the wicket-keeper or a fielder trying to make a catch. No source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E023",
+  "sig": "d4311649469d",
+  "summary": "The Note on Law 43 (The wicket-keeper) that the striker may not be penalised for legitimately defending his wicket now adds 'except as provided for in Law 37, Note 2'. This is only a cross-reference to the new Note on hitting the ball twice."
+ },
+ {
+  "event_id": "1947_1952_E024",
+  "sig": "f6d15e70d297",
+  "summary": "The page-layout pointer '(The notes to this Law are overleaf)' after Law 46 (umpires' duties and fair and unfair play) is dropped. No rule is affected."
+ },
+ {
+  "event_id": "1947_1952_E025",
+  "sig": "2bcfcc62b0bc",
+  "summary": "A new Note on Law 46 (umpires' duties and fair and unfair play): no player may leave the field for a rub-down or shower while play is in progress. No source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E026",
+  "sig": "2915ca7deaf6",
+  "summary": "Only a rewording in the Note on unfit ground in Law 46 (umpires' duties and fair and unfair play): 'fieldsmen' becomes 'fieldsman', and the sentence that play should not stop merely because the grass is wet and the ball slippery becomes its own sentence. The rule is unchanged."
+ },
+ {
+  "event_id": "1947_1952_E030",
+  "sig": "04c2c461b532",
+  "summary": "The umpire's signal for a leg bye changes from 'raising the leg and touching it with the hand' to 'touching a raised knee with the hand'. It belongs with the 1952 revision of Law 30 (Bye and leg bye); no source gives a reason."
+ },
+ {
+  "event_id": "1947_1952_E032",
+  "sig": "8317b08f2a98",
+  "summary": "In the drying regulations appended to Law 47 (Appeals), 'other grades of English Cricket' becomes 'other grades of Cricket in the United Kingdom', and 'wicket' becomes 'pitch' throughout. The labels treat it as a terminology change: the 1947 Code had defined 'pitch' and kept 'wicket' for the stumps and bails, and these regulations are brought into line."
+ },
+ {
+  "event_id": "1947_1952_E033",
+  "sig": "62f95908aef3",
+  "summary": "Only a rewording in the drying regulations appended to Law 47 (Appeals): 'have the wicket dried' becomes 'have the pitch dried', matching the 1947 Code's defined term. The regulation is unchanged."
+ },
+ {
+  "event_id": "1947_1952_E034",
+  "sig": "6ed92ac34f50",
+  "summary": "Within the drying regulations appended to Law 47 (Appeals), the sentence that the drier is removed when the umpires are satisfied the pitch is fit for play moves to an earlier paragraph, and a cross-reference to Law 46, Note 5 (i) is completed. Throughout the passage 'wicket' also becomes 'pitch'. This is a reordering with no change to the regulations."
+ },
+ {
+  "event_id": "1947_1952_E037",
+  "sig": "fda295f3bb8d",
+  "summary": "The Note on Law 5 (The ball) changes when a new ball may be taken: in United Kingdom first-class matches it is now after 65 six-ball overs instead of after 200 runs, while elsewhere (or where local rules differ) the 200-run rule stays. Rait Kerr counts the new ball among measures to help bowlers and describes the overs-based rule as experimental, but does not say why it was adopted."
+ },
+ {
+  "event_id": "1952_1962_E001",
+  "sig": "72a95ca347a0",
+  "summary": "The after-rain rolling Note on Law 10 (Rolling, mowing and watering), which allows a rain-damaged pitch to be swept and rolled for up to ten minutes, is widened from 'Australia, South Africa, the West Indies, and New Zealand' to 'Except in the United Kingdom'. No source gives a reason. The ACS dates the change to late 1962 or early 1963, which sits awkwardly with a 1962 edition."
+ },
+ {
+  "event_id": "1952_1962_E002",
+  "sig": "11c00128155a",
+  "summary": "Law 15 (Declarations) drops the old limits on when a captain may declare (only from the second day of a three-day or longer match; in a two-day match, not on the first day later than 1 hour 40 minutes before close). A captain may now declare 'at any time during a match irrespective of its duration'. The ACS dates this to 1 May 1957; no source gives a reason, though cutting down draws is a plausible guess."
+ },
+ {
+  "event_id": "1952_1962_E003",
+  "sig": "837c18defb69",
+  "summary": "Law 16 (start of play delayed by weather) now says only 'Law 14 shall apply' (the follow-on) instead of 'Laws 14 and 15', according to the days' play remaining. It was amended on the same day in 1957 as the declarations Law, which no longer depends on the day of the match, so it looks like a knock-on change, though no source says so."
+ },
+ {
+  "event_id": "1952_1962_E004",
+  "sig": "b241f2ea223a",
+  "summary": "Two Notes are added to Law 18 (Cessation of play): if players leave the field during the last over of a session the umpires call Time, and in the last over of the match play does not resume and the match ends; and the last over before an interval or close is started if the square-leg umpire has reached his place behind the stumps before time. The ACS dates the first to 1957 (amended 1959/60) and the second to late 1962 or early 1963, so the dating may run past the edition. No source gives a reason."
+ },
+ {
+  "event_id": "1952_1962_E005",
+  "sig": "42b5c2b6234d",
+  "summary": "The Notes on Law 19 (Scoring) are expanded: a boundary from extras joins the exceptions where batsmen do not return, a 'short' run is defined (a batsman fails to make good his ground when turning for another run), only one run is deducted when both batsmen are short in the same run, and deliberate short running now makes the ball dead with the runs disallowed. The ACS dates parts to 1953-54 and the deliberate-short-running rule to late 1962 or early 1963; no source gives a reason."
+ },
+ {
+  "event_id": "1952_1962_E007",
+  "sig": "93bbb73082ee",
+  "summary": "Only a rewording in the Note on Law 23 (The over): 'In default of any agreement to the contrary, in the United Kingdom the over shall be 6 balls' becomes 'In the United Kingdom the over shall be 6 balls, unless an agreement to the contrary has been made.' The rule is the same."
+ },
+ {
+  "event_id": "1952_1962_E008",
+  "sig": "8c86a7be455a",
+  "summary": "A new Note on Law 28 (Wide ball): if the fielding side interferes with a wide, the umpire may replace the ball where it stopped and order the fielders back to where they were when it was bowled. The ACS dates it to late 1962 or early 1963; no source gives a reason."
+ },
+ {
+  "event_id": "1952_1962_E010",
+  "sig": "7140c7879689",
+  "summary": "Two changes to Law 30 (Bye and leg bye). The Law now excludes only the striker's 'hand holding the bat' rather than any hand (amended 5 May 1954). The 1952 Note calling deliberate kicking or kneeing unfair is replaced by one saying leg byes from unintentional deflection are fair and the umpire calls Dead ball unless he is sure it was unintentional (late 1955 or early 1956). No source gives a reason."
+ },
+ {
+  "event_id": "1952_1962_E011",
+  "sig": "f204e982b761",
+  "summary": "Law 31 (The wicket is down) now speaks of 'if both bails be off' instead of 'if either or both of the bails be previously off', and a Note adds that with one bail off it is enough to remove the other or strike a stump out of the ground. The ACS dates an amendment of this Law to 5 May 1954, though it is not certain this text is that amendment. No source gives a reason."
+ },
+ {
+  "event_id": "1952_1962_E013",
+  "sig": "d95dd3b8a70f",
+  "summary": "A new Note 1 on Law 39 (L.B.W.) says 'hand' in this Law means the hand holding the bat; the old Note 1 becomes Note 2. The ACS dates it to late 1955 or early 1956, matching the similar change to Law 30; no further reason is given."
+ },
+ {
+  "event_id": "1952_1962_E015",
+  "sig": "b20a01231071",
+  "summary": "The Note on fast short-pitched bowling in Law 46 (umpires' duties and fair and unfair play) is revised. Such bowling is now unfair only if it 'constitutes a systematic attempt at intimidation' (before: 'persistent and systematic bowling'), with a fixed procedure: caution, final warning, then directing the captain to take the bowler off. Umpires also now have a 'duty' (not merely 'justified') to stop damage to the pitch. The intimidation wording follows a 1953 MCC statement after an Australian experiment, with roots in the bodyline episode; the later tightening is undated and unexplained."
+ },
+ {
+  "event_id": "1952_1962_E016",
+  "sig": "a968943d2843",
+  "summary": "The intimidatory-bowling Note in Law 46 (umpires' duties and fair and unfair play) gains the sentence 'The captain shall take the bowler off as directed.' It is part of a later, undated tightening of that Note, and no source gives a reason."
+ },
+ {
+  "event_id": "1952_1962_E017",
+  "sig": "c111cc197168",
+  "summary": "The drying regulations for first-class matches in England, appended to Law 47 (Appeals), are revised to say who controls drying. Before the toss the groundsman may dry the pitch and outfield; after it he may dry the outfield but the pitch only on the umpires' instructions, and footholds may be dried as the umpires direct. No source gives a reason or a date."
+ },
+ {
+  "event_id": "1952_1962_E018",
+  "sig": "4f71a8cb9168",
+  "summary": "More changes to the drying regulations appended to Law 47 (Appeals): footholds may be dried at any time as the umpires direct, the groundsman may use sawdust against bowlers' marks only if the umpires say so, and the paragraph on removing the drier is dropped. No source gives a reason or a date."
+ },
+ {
+  "event_id": "1952_1962_E020",
+  "sig": "b2a7223e2dde",
+  "summary": "The sentence 'The latter may demand a new ball at the start of each innings' is dropped from the Note on Law 5 (The ball). The Law itself still lets either captain demand a new ball at the start of each innings, so the sentence was a duplicate, though no source says that was the reason."
+ },
+ {
+  "event_id": "1962_1968_E001",
+  "sig": "3d2045218db0",
+  "summary": "The Notes on Law 10 (Rolling, mowing and watering) now separate matches of under three days (no mowing unless 'Special Regulations' provide for it) from matches of three days or more (mown before play on alternate days). The long explanatory Notes on what Special Regulations are, and that they do not bind touring teams, are removed. The ACS dates this to late 1966 or early 1967; no source gives a reason."
+ },
+ {
+  "event_id": "1962_1968_E003",
+  "sig": "b527c3cf315c",
+  "summary": "Law 13 (Innings) gains only a 'see also' cross-reference; no rule changes."
+ },
+ {
+  "event_id": "1962_1968_E004",
+  "sig": "b24fe0aa307c",
+  "summary": "A new Note on Law 15 (Declarations) lets a captain forfeit his second innings; the interval is then 10 minutes and the decision must be made in time for seven minutes' rolling. The ACS dates it to late 1968 or early 1969, so the source dating may lag the edition. No reason is given."
+ },
+ {
+  "event_id": "1962_1968_E005",
+  "sig": "b168bd7215a8",
+  "summary": "Only a renumbered cross-reference in Law 17 (start and close of play and intervals): '(but see Law 10, Note 3)' becomes 'Note 2', because the Notes on Law 10 were rewritten in this edition."
+ },
+ {
+  "event_id": "1962_1968_E006",
+  "sig": "a94797eefa69",
+  "summary": "The last-over Note on Law 18 (Cessation of play) is extended: it also applies when a batsman is out off, or retires after, the last ball of an over when less than two minutes remain in the match. The ACS dates it to late 1968 or early 1969, so the source dating may lag the edition. No reason is given."
+ },
+ {
+  "event_id": "1962_1968_E007",
+  "sig": "5de6bd8d48d5",
+  "summary": "No real change in Law 22 (The result): the 1968 text reads 'arc' where it should read 'are' in the tie rule for one-day matches, a printing or scanning slip."
+ },
+ {
+  "event_id": "1962_1968_E008",
+  "sig": "8906f1518be6",
+  "summary": "In the Notes on Law 26 (No ball), the sentence that an umpire may treat failure to notify a change in bowling action as unfair and call No ball is moved from after the Note on throwing at the wicket to before it. The wording is unchanged; it is only a move."
+ },
+ {
+  "event_id": "1962_1968_E011",
+  "sig": "f4469e17f28c",
+  "summary": "The Note on Law 30 (Bye and leg bye) is replaced again. Instead of 'leg byes from unintentional deflection are fair', it now says deliberately deflecting the ball with any part of the body other than the hand holding the bat is unfair, judged by whether the batsman tried to play the ball with his bat; the umpire then calls Dead ball. The ACS dates this to May 1965; no reason is given."
+ },
+ {
+  "event_id": "1962_1968_E015",
+  "sig": "dfb455997c4b",
+  "summary": "A new Note 2 on Law 43 (The wicket-keeper): if the wicket-keeper's encroachment gained no advantage, did not interfere with the striker and did not affect a dismissal, the umpire ignores it. No source gives a reason. The Note is in the 1968 scan but not in the ACS text of the 1970 edition, so it may have been dropped soon after or the ACS page may omit it."
+ },
+ {
+  "event_id": "1962_1968_E016",
+  "sig": "9531183a5869",
+  "summary": "Only a rewording in Law 45 (umpires' duties before the toss): the pointer '(see Law 10, Note 1)' becomes the lead-in 'Apart from Special Regulations', because the Special Regulations Notes were removed from Law 10. The Law has the same effect."
+ },
+ {
+  "event_id": "1962_1968_E019",
+  "sig": "a20d3efafec0",
+  "summary": "The N.B. to the drying regulations appended to Law 47 (Appeals) drops the words 'in the United Kingdom', so ground authorities may apply them at their discretion in 'other grades of Cricket' generally. No source gives a reason."
+ },
+ {
+  "event_id": "1962_1968_E020",
+  "sig": "a273e2cc1414",
+  "summary": "In United Kingdom first-class cricket, the new ball under Law 5 (The ball) may now be taken after 85 six-ball overs instead of 65. The ACS dates the change to late 1966 or early 1967; no source gives a reason."
+ },
+ {
+  "event_id": "1968_1980_E001",
+  "sig": "7b3108aed234",
+  "summary": "Law 1 (The players) is reorganised into headed sections (number of players and captain; nomination of players). The old Note that no match with more than eleven a side can be first-class becomes a rule that sides of more or fewer than eleven may play by agreement, but no more than eleven may field. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E002",
+  "sig": "395f88d6625b",
+  "summary": "The rolling rules in Law 10 (Rolling, sweeping, mowing, watering the pitch and re-marking of creases) are reorganised and partly changed: 7 minutes' rolling is allowed before each innings other than the first and before each day's play, the batting captain may have the pitch rolled if the start is delayed after the toss, and the rule on time lost through late declarations (15 minutes) is reworded. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E003",
+  "sig": "592172b3a9ef",
+  "summary": "Mowing under Law 10 (Rolling, sweeping, mowing, watering the pitch and re-marking of creases) changes: in any match of two or more days the pitch is now mown daily before play, replacing mowing on alternate days in matches of three days or more and none in shorter matches. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E004",
+  "sig": "6ac0f0e2f2f5",
+  "summary": "The old Law 12 (Maintenance of the pitch: the batsman may beat the pitch with his bat, and footholds may be secured with sawdust) is absorbed into Law 10 as a section 'Securing of Footholds and Maintenance of Pitch'. The condition 'provided Law 46 be not thereby contravened' becomes 'provided that no damage to the pitch is so caused', with a pointer to the new Law 42. This is mainly a merge, part of the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E005",
+  "sig": "159b8dd1167d",
+  "summary": "New provision in Law 10 (Rolling, sweeping, mowing, watering the pitch and re-marking of creases): in matches of two or more days, if the outfield cannot be fully mown each day for reasons other than ground and weather conditions, the ground authority must tell the captains and umpires before the toss which parts will be mown. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E006",
+  "sig": "1dd02b3bd511",
+  "summary": "Law 11 (Covering the pitch) is rewritten: the pitch may be fully covered before the match but not during it unless agreed, the run-up covers may now extend 4 ft (1.22 m) in front of the popping crease instead of 3 1/2 ft, and the Notes about removing covers each morning are dropped. The '8 feet' in the 1968 text is a clean-up error, so the real change is 3 1/2 ft to 4 ft. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E007",
+  "sig": "e02d1b272687",
+  "summary": "The old Law 12 (Maintenance of the pitch) disappears as a separate Law; its content (beating the pitch, securing footholds with sawdust) reappears in Law 10 as 'Securing of Footholds and Maintenance of Pitch'. This is a merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E008",
+  "sig": "171fbb2aee09",
+  "summary": "Law 12 (Innings) now says a match is of one or two innings a side by agreement before play, with innings taken alternately. The toss must take place no later than 15 minutes before the scheduled start and the winner must give his decision no later than 10 minutes before, replacing the old 'may not alter his decision once notified'. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E009",
+  "sig": "64230275fb02",
+  "summary": "The follow-on Law (old Law 14, now Law 13) gets a sliding scale: a lead of 200 runs in a match of five days or more, 150 in three or four days, 100 in two days and 75 in one day (before, 150 for any match of three days or more). A new 'Day's play lost' clause, absorbing the old Law 16 on weather-delayed starts, applies the figures by days remaining if the first day is lost. No source gives a reason for the new five-day tier."
+ },
+ {
+  "event_id": "1968_1980_E010",
+  "sig": "60cbcaa0508d",
+  "summary": "Declarations (old Law 15, now Law 14) are reorganised into 'Time of Declaration' and 'Forfeiture of Second Innings'; the forfeiture rule (10-minute interval, notice in time for 7 minutes' rolling) moves from a Note into the Law, with a pointer to Law 10. This is a consolidation with no real change. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E011",
+  "sig": "4e2bbd2e10cc",
+  "summary": "A new Law 15 (Start of play) gathers the rules on calling Play at the start of each innings, each day and after intervals, together with the ban on practice on the pitch, which had been split across the old intervals Law 17 and its Notes. It also adds that there may be no practice on the field if it would waste time, and a rule on trial run-ups. Mainly a split and consolidation within the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E012",
+  "sig": "8f20ed6c53ad",
+  "summary": "The old Law 16 (start of play delayed by weather, under which the follow-on and declaration rules apply by days remaining) disappears as a Law and is merged into the follow-on Law 13 as the 'Day's play lost' clause. A merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E013",
+  "sig": "c4bac976d44a",
+  "summary": "The intervals Law (old Law 17, now Law 16) is reorganised: the umpires allow agreed meal intervals and 10 minutes between innings, and the old material on trial balls, use of the bat and awarding a match leaves this Law. New rules cover lunch and tea when an innings ends or play stops within 10 minutes of the interval (the time is added on), continuing to tea when nine wickets are down, and drinks intervals; the 2-minute allowance for an incoming batsman moves to Law 31. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E014",
+  "sig": "82b9e1f8e100",
+  "summary": "Cessation of play (old Law 18, now Law 17) is rewritten: the umpire at the bowler's end calls Time, removing the bails is a separate step, and the last-over Notes of 1957-1968 become Law text. The major new rule is that at least 20 six-ball (or 15 eight-ball) overs must be bowled in the last hour of the match, with a formula for deducting overs lost to interruptions. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E015",
+  "sig": "299d74784376",
+  "summary": "Scoring (old Law 19, now Law 18) is reorganised under headings (a run, boundaries, short runs and so on), and the short-run rules are restated. It also brings some real changes: an injured striker who is run out scores no runs, and runs after obstruction are provided for. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E016",
+  "sig": "ba05e35312f0",
+  "summary": "Boundaries (old Law 20, now Law 19): the boundary must be agreed with both captains before the toss and marked if possible by a white line, rope or fence; flags or posts alone mark an imaginary line; an obstacle or person inside the field is a boundary only if so decided before the toss; sight-screens inside the field count as boundary, and a boundary is scored if the ball passes within, under or over them. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E017",
+  "sig": "aa728b670f17",
+  "summary": "Law 2 (Substitutes and runners and related matters) is reorganised under headings and also changed. Substitutes are allowed by right for illness or injury but need the opposing captain's consent for any other reason; there is no right to object to a substitute or where he fields, though he may not keep wicket; a runner should be someone who has already batted and must wear pads and gloves; and a fielder absent for more than 15 minutes may not bowl until back for that long. The old Law 33 (Batsman retiring) is also merged in. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E018",
+  "sig": "2ae33d38f0f9",
+  "summary": "Lost ball (old Law 21, now Law 20) is set out under headings ('Runs Scored'); the six-run allowance is unchanged. Only a restructuring within the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E019",
+  "sig": "488de712bc34",
+  "summary": "The result (old Law 22, now Law 21) is rewritten under headings for a win in two-innings matches, one-innings matches decided on the first innings (play may continue by agreement), a tie, a draw and a result not determinable. The clause letting a match be 'given up as lost' is dropped. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E020",
+  "sig": "cb1608a2e566",
+  "summary": "The over (old Law 23, now Law 22): 'overs of either 8 or 6 balls according to the agreed conditions' becomes 'either 6 or 8 balls according to agreement before the match', so both lengths remain allowed, and the United Kingdom six-ball Note is dropped. New provisions cover an umpire miscounting balls, finishing an incomplete over on resumption, a bowler incapacitated mid-over, and where the non-striker stands. Wikipedia notes six-ball overs became standard worldwide from 1979, but no source says that explains the reordering; the new provisions are unexplained."
+ },
+ {
+  "event_id": "1968_1980_E021",
+  "sig": "bb2698d75bbe",
+  "summary": "The rule that a bowler may change ends as often as he likes, provided he does not bowl two overs in a row, moves from old Law 24 into Law 22 (The over) under 'Bowler Changing Ends'. Only a move, made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E022",
+  "sig": "becdce5c4203",
+  "summary": "Dead ball (old Law 25, now Law 23) is restructured as a list headed 'The Ball Becomes Dead when:' (settled in the hands of the wicket-keeper or bowler, reaching the boundary, lodging in clothing or equipment, and so on). A restructuring in the 1980 consolidation. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E023",
+  "sig": "6f7a7ee3734d",
+  "summary": "In the Dead ball Law (old Law 25, now Law 23), the ball lodging in a batsman's clothing or equipment or an umpire's clothing becomes a numbered item, and the old Note defining 'dress' is dropped because the equipment is now named in the clause. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E024",
+  "sig": "e151f78a67cd",
+  "summary": "In the Dead ball Law (old Law 25, now Law 23), the provisions letting the umpire hold up play before the striker receives the ball become listed dead-ball items, e.g. when, for an adequate reason, the striker is not ready and makes no attempt to play it. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E025",
+  "sig": "5346bf9ac3e8",
+  "summary": "In the Dead ball Law (old Law 25, now Law 23), 'The ball ceases to be Dead on the bowler starting his run or bowling action' becomes the numbered item 'The Bowler starts his run up or bowling action'. Only a rewording within the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E026",
+  "sig": "7d68bd279a0e",
+  "summary": "In the Dead ball Law (old Law 25, now Law 23), 'Ball Finally Settled' becomes its own headed paragraph: whether the ball is finally settled is for the umpire alone to decide. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E027",
+  "sig": "ac68debe1d3f",
+  "summary": "The old Law 24 (a bowler must finish an over in progress unless incapacitated or suspended) disappears as a separate Law and is merged into Law 22 (The over). A merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E028",
+  "sig": "8239635e19d0",
+  "summary": "No ball (old Law 26, now Law 24, absorbing old Law 27) is rewritten under headings such as 'Mode of Delivery' and 'Fair Delivery - The Arm'. The key change is the foot-fault test: instead of the back-foot rule (part of one foot behind the bowling crease), it becomes the front-foot rule (part of the front foot behind the popping crease, with the back foot inside the return crease). There is also a new definition of a throw, the bowler's failure to notify a change of action is a no-ball, and a bowler trying to run out the non-striker before delivery is covered. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E029",
+  "sig": "d10563722556",
+  "summary": "Wide ball (old Law 28, now Law 25, absorbing old Law 29) is reorganised under headings such as 'Judging a Wide'. It also changes in substance: a ball is not judged wide if the striker moves out of or into its reach, and there is a procedure for a ball that comes to rest in front of the striker. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E030",
+  "sig": "ce3f3f8c7cbd",
+  "summary": "Byes and leg-byes (old Law 30, now Law 26) are reorganised under headings, and leg-byes may now be scored when the striker 'tried to avoid being hit by the ball' as well as when he tried to play it with his bat. No source gives a reason (a safety motive is conceivable but unsourced)."
+ },
+ {
+  "event_id": "1968_1980_E031",
+  "sig": "07daedd8ba19",
+  "summary": "The old Law 27 (No ball continued: the ball is not dead on the call of No ball, runs can be scored and the striker may hit it) disappears as a separate Law and is merged into Law 24 (No ball). A merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E032",
+  "sig": "75596be1ca56",
+  "summary": "The Appeals Law moves from the end of the Code (Law 47) to Law 27, before the dismissal Laws, and is reorganised: appeals must be made before the bowler begins his run-up, an appeal may be withdrawn, and the umpire's decision is final; the scorers' Notes and signals leave it (signals go to Law 3). It is mainly a move and consolidation with some real changes. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E033",
+  "sig": "c3b9e50782c1",
+  "summary": "The wicket is down (old Law 31, now Law 28) is restructured as a list 'The wicket is down if:' with explanatory paragraphs, and an 'All the Stumps Out of the Ground' provision is added. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E034",
+  "sig": "64313a104176",
+  "summary": "The old Law 29 (Wide continued: the ball is not dead on a wide, runs from a wide) disappears as a separate Law and is merged into Law 25 (Wide ball). A merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E035",
+  "sig": "eb65c2aa5ac8",
+  "summary": "Batsman out of his ground (old Law 32, now Law 29) gets a heading and light rewording: 'shall be held to be' becomes 'shall be considered to be out of his ground', and 'bat in hand' becomes 'bat in his hand'. Only a rewording."
+ },
+ {
+  "event_id": "1968_1980_E036",
+  "sig": "8f1359c751cc",
+  "summary": "Law 3 (The umpires) is reorganised under headings (appointment, change of umpire, special conditions and so on) and absorbs old Law 45. In substance, the umpires become sole judges of whether ground, weather and light are fit (in 1968 the captains decided unless agreed otherwise); only the batting side may choose to go on in poor light; and appeals against the light and 'Exceptional Circumstances' are covered. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E037",
+  "sig": "f5e182212e88",
+  "summary": "The old Law 46 Notes on resuming play after interruptions and inspecting the ground (with umpires' positions, changing ends and wet grass) move into Law 3 (The umpires). In the move, 'the responsible parties' becomes 'the Umpires' as the deciders of when play resumes, and 'should' becomes 'shall'. Mainly a merge within the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E038",
+  "sig": "ae6007f58ad8",
+  "summary": "The umpires' signals move from the appendix of old Law 47 into Law 3 (The umpires) as its 'Signals' paragraph, with only small wording changes ('One Short' becomes 'Short Run', 'nearest' becomes 'nearer' shoulder). Only a move."
+ },
+ {
+  "event_id": "1968_1980_E039",
+  "sig": "fcf067084213",
+  "summary": "Law 3 (The umpires) gains explicit duties gathered from old Laws 45-47 and their Notes: calling 'not out' on appeal, consulting the scorers, signals, and fitness of ground, weather and light. In substance, the umpires rather than the captains are now responsible for the correctness of the scores, and unfit ground is defined to cover the batsmen's strokes and running as well. Mainly a merge within the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E040",
+  "sig": "f985d53716f2",
+  "summary": "Bowled (old Law 34, now Law 30) is restructured under 'Out Bowled': the striker is out if the wicket is bowled down, even if the ball first touches his bat or person. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E041",
+  "sig": "749932bb558e",
+  "summary": "A new Law 31 (Timed out) makes a new mode of dismissal: an incoming batsman who wilfully takes more than two minutes to come in (timed from the fall of the wicket to his stepping on to the field) is out on appeal. Under earlier editions such delay could lose the match or end the innings, and the 2-minute allowance is split off from old Law 17. Secondary sources confirm Timed out became a dismissal in 1980, but no source gives a reason."
+ },
+ {
+  "event_id": "1968_1980_E042",
+  "sig": "502de9a33cac",
+  "summary": "The old Law 17 Note that captains must make sure the incoming batsman passes the outgoing one before he leaves the field moves into the new Law 31 (Timed out) as 'Batsmen Crossing on the Field of Play'. Only a move."
+ },
+ {
+  "event_id": "1968_1980_E043",
+  "sig": "4d192cbe2c1d",
+  "summary": "Caught (old Law 35, now Law 32) is restructured under 'Out Caught' (the ball touches the bat, or the hand holding it below the wrist, and is held before it touches the ground). New rules say there is no catch if the ball lodges in or has touched a fielder's protective helmet, and add boundary-catch provisions. The arrival of helmets is a plausible context but no source states it, so no reason is given."
+ },
+ {
+  "event_id": "1968_1980_E044",
+  "sig": "9ae51df2f63f",
+  "summary": "The old Law 33 (Batsman retiring) disappears as a separate Law and is merged into Law 2, whose title now covers 'Batsman Retiring; Batsman Commencing Innings'. A merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E045",
+  "sig": "090f52a27564",
+  "summary": "Handled the ball (old Law 36, now Law 33) is restructured under 'Out Handled the Ball': on appeal, a batsman is out if he wilfully touches the ball in play with a hand not holding the bat, without the other side's consent. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E046",
+  "sig": "870a9451328d",
+  "summary": "Hit the ball twice (old Law 37, now Law 34) gets new headed paragraphs on returning the ball to a fielder (doing so with bat or body without consent is out on appeal) and on runs from a ball lawfully struck twice, including penalty runs. The rule that a hand holding the bat counts as part of the bat moves here from the old Handled the ball Law. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E047",
+  "sig": "8028b5154fb4",
+  "summary": "Hit wicket (old Law 38, now Law 35) is restructured as a list of ways the batsman breaks his wicket while preparing to receive, receiving or setting off for a run, which absorbs the old rule about a falling cap or hat. One real change: a batsman who breaks his wicket while avoiding a throw-in is not out hit wicket. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E048",
+  "sig": "43d073045073",
+  "summary": "Leg before wicket (old Law 39, now Law 36) is rewritten into two cases, 'striker attempting to play the ball' and 'striker making no attempt to play the ball'. Under the second the striker can be out even if the ball hits him outside the line of off stump, if he made no genuine attempt to play it with the bat, replacing the 1968 'four questions' wording. This brings in the 1972 amendment, which came after a long controversy over pad play and raised the LBW rate, though no source says the controversy caused it."
+ },
+ {
+  "event_id": "1968_1980_E049",
+  "sig": "9ac742a9e3dc",
+  "summary": "Obstructing the field (old Law 40, now Law 37) is restructured under 'Wilful Obstruction' and 'Obstructing a Batsman Attempting to Run', and either batsman may be out on appeal. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E050",
+  "sig": "84eb9ba0e0e4",
+  "summary": "Run out (old Law 41, now Law 38) is restructured under 'Out Run Out' with headings such as 'Which Batsman is Out'. One real change: a batsman who leaves his ground to avoid injury is not run out. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E051",
+  "sig": "a5f65fc6b913",
+  "summary": "Stumped (old Law 42, now Law 39) is restructured under 'Out Stumped', 'Action by the Wicket-Keeper' and 'Ball Rebounding from Wicket-Keeper's Person'. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E052",
+  "sig": "af40dc82d3ef",
+  "summary": "Law 4 (The scorers) is restructured into 'Recording Runs' and 'Acknowledging Signals': scorers record all runs and must acknowledge signals 'immediately', and the instruction that umpires wait for a reply is dropped. The rule that scorers check their sheets agree moves here from the old Law 47 appendix of notes for scorers and umpires. Mainly a move."
+ },
+ {
+  "event_id": "1968_1980_E053",
+  "sig": "d9b9e94eadfb",
+  "summary": "The wicket-keeper (old Law 43, now Law 40) is restructured under headings such as 'Position of Wicket-Keeper'. One real change: if the wicket-keeper breaks the rules on his position, the ball is now a no-ball. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E054",
+  "sig": "09bb56f0a377",
+  "summary": "The fieldsman (old Law 44, now Law 41): the 5 penalty runs for wilfully stopping the ball illegally stay, but the run in progress now also counts if the batsmen had crossed. A new rule allows no more than two fielders on the on side behind the popping crease when the ball is bowled, and the Note forbidding fielding with a cap is dropped. No source gives a reason; a link to the 1930s bodyline debate is plausible but unsourced."
+ },
+ {
+  "event_id": "1968_1980_E055",
+  "sig": "482cc8f0f203",
+  "summary": "A new Law 42 (Unfair play) is built from the old Law 46 Notes on fair and unfair play, with umpires as sole judges of fairness and powers to intervene. It also newly states that captains are responsible at all times for play being conducted within the spirit of the game as well as within the Laws. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E056",
+  "sig": "247f37cae398",
+  "summary": "The unfair-play Notes of old Law 46 (fast short-pitched bowling, damaging the pitch, time wasting, stealing runs) move into the new Law 42 under headings such as 'Intervention by the Umpire'. One real change: short-pitched bowling is now unfair if it 'constitutes an attempt to intimidate', a looser test than the old 'persistent ... systematic attempt at intimidation', and the first caution goes through the captain. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E057",
+  "sig": "6ab7a75fa2de",
+  "summary": "The old Law 45 (umpires' duties before the toss: special regulations, conditions, wickets, the watch or clock) disappears as a Law and is folded into Law 3 (The umpires). A merge made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E058",
+  "sig": "34e34b6a04d6",
+  "summary": "The old Law 46 (umpires' conduct, fitness of the ground and unfair play) is dissolved, its content going mainly to Law 3 (The umpires) and the new Law 42 (Unfair play). A reorganisation made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E059",
+  "sig": "aea08b94928d",
+  "summary": "The appendix material after old Law 47 (Appeals) is removed: the signals move to Law 3, and the regulations for drying the pitch in first-class matches in England are no longer part of the Laws at all. A reorganisation made in the 1980 consolidation."
+ },
+ {
+  "event_id": "1968_1980_E060",
+  "sig": "669b11cef2c8",
+  "summary": "Law 5 (The ball) gains metric sizes, and the new-ball rule changes: the governing body now sets the number of overs before a new ball in matches of three days or more, replacing the United Kingdom 85-over rule and the 200-run option. All balls (not just first-class ones) must be approved, a replacement ball must have similar wear, and specifications for women's and junior balls are added. The weight and size limits are unchanged. No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E061",
+  "sig": "864000b55d8c",
+  "summary": "Law 6 (The bat) now requires the blade to be made of wood, with maximum width 4 1/4 in (10.8 cm), overall length 38 in (96.5 cm), and a protective covering up to 1/16 in thick allowed. The apparent '4 1/2 in' width in the 1968 text is a clean-up error; the limit had been 4 1/4 in since 1771. Some sources link the wood-only rule to Dennis Lillee's aluminium bat in December 1979, but the Code was approved in November 1979 and the order of events is unresolved, so no cause is asserted."
+ },
+ {
+  "event_id": "1968_1980_E062",
+  "sig": "61f74404469c",
+  "summary": "Law 7 (The pitch) gives the pitch area in metric and adds rules for non-turf pitches (playing surface at least 58 ft / 17.68 m long and 6 ft wide). No source gives a reason for this particular change beyond the general aims of the 1980 revision."
+ },
+ {
+  "event_id": "1968_1980_E063",
+  "sig": "6e1da95a7b77",
+  "summary": "Law 8 (The wickets) is restructured under headings with metric equivalents (22 yards / 20.12 m; stumps 28 in high; bails 4 3/8 in). Real changes: the umpires, not the captains, now decide whether to do without bails, and junior-cricket wicket sizes are added. The 1968 text's '4 5/16 in' for the bails is a clean-up error. MCC says the 1980 revision aimed to remove anomalies, consolidate amendments and Notes, and achieve greater clarity and simplicity."
+ },
+ {
+  "event_id": "1968_1980_E064",
+  "sig": "a75d6f0cc6bc",
+  "summary": "Law 9 (The bowling, popping and return creases) is restructured under a heading for each crease, with metric equivalents: the popping crease's back edge is 4 ft (1.22 m) from the centre of the stumps and extends at least 6 ft either side, and the return crease extends at least 4 ft behind the wicket. A restructuring in the 1980 consolidation."
+ },
+ {
+  "event_id": "1980_1992_E001",
+  "sig": "f08cdca9a06f",
+  "summary": "Law 10 (Rolling, sweeping, mowing, watering the pitch and re-marking of creases): after a delayed start the batting captain 'may request' a 7-minute roll instead of having 'the right to' one, and the umpires must refuse if the delay has had no significant effect on the pitch. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason."
+ },
+ {
+  "event_id": "1980_1992_E002",
+  "sig": "faed7dcd3d21",
+  "summary": "A 'See Law 27' cross-reference is removed from Law 17 (Cessation of play). No rule changes."
+ },
+ {
+  "event_id": "1980_1992_E003",
+  "sig": "ad3ddb74fe77",
+  "summary": "Law 17 (Cessation of play): the rule on finishing an over interrupted by a stoppage now applies to 'any over of the minimum number to be played' in the last hour. A clarification of which overs must be completed. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason."
+ },
+ {
+  "event_id": "1980_1992_E004",
+  "sig": "3961b949160d",
+  "summary": "Only a cross-reference change in Law 18 (Scoring): 'See Law 2.7' becomes 'See Law 2'. No rule changes."
+ },
+ {
+  "event_id": "1980_1992_E005",
+  "sig": "c69e0b446cd2",
+  "summary": "Law 2 (Substitutes and runners) tightens when a substitute is allowed: normally only for a player who satisfies the umpires he has been injured or become ill during the match, and in very exceptional circumstances for another wholly acceptable reason with the opposing captain's consent (1980: by right for illness or injury, with consent for anything else). A player may leave to change shirt or boots but gets no substitute, and a substitute may no longer keep wicket. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason."
+ },
+ {
+  "event_id": "1980_1992_E006",
+  "sig": "e7684058ab58",
+  "summary": "Law 2 (Substitutes and runners): a runner must now wear 'the same external protective equipment as the injured batsman', instead of just batting gloves and pads if the batsman has them. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason. The spread of helmets is a possible context, but unsourced."
+ },
+ {
+  "event_id": "1980_1992_E008",
+  "sig": "f56de7c916d7",
+  "summary": "Law 23 (Dead ball): a ball that does not leave the bowler's hand is dead 'other than in an attempt to run out the Non-Striker', with a new pointer to Law 24.5 on that kind of run-out attempt. It adds an explicit exception to a rule that already existed. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason."
+ },
+ {
+  "event_id": "1980_1992_E009",
+  "sig": "e564aa95e411",
+  "summary": "Two single-word differences in Law 28 (The wicket is down): the 1992 text says a bail must be removed with 'the bail' (not 'the ball') held in that hand, and speaks of 'pulling' rather than 'putting' the wicket down. Both look like printing or scanning slips in the 1992 text rather than real changes, though this has not been checked against an independent 1992 copy."
+ },
+ {
+  "event_id": "1980_1992_E012",
+  "sig": "e3a388fc9f87",
+  "summary": "Law 36 (Leg before wicket): for a ball that hits the batsman full pitch, the requirement that it 'would have pitched in a straight line between wicket and wicket' is dropped; it now only needs to have been 'intercepted full pitch'. This changes the conditions for full tosses, not just the wording. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason."
+ },
+ {
+  "event_id": "1980_1992_E014",
+  "sig": "6131d9881173",
+  "summary": "A new provision in Law 38 (Run out): if the ball, after being played by or hitting a batsman, rebounds directly from a fielder's helmet on to the stumps while either batsman is out of his ground, the batsman is not out. It was made between the 1980 Code and its 1992 edition; the exact date is not documented and no source gives a reason. (The 2017 Code later reversed this.)"
+ },
+ {
+  "event_id": "1980_1992_E015",
+  "sig": "5a0f9a59663a",
+  "summary": "Law 39 (Stumped): a ball rebounding on to the stumps from the wicket-keeper's person or equipment still counts, but now 'other than a protective helmet'. No source gives a reason. The date is unresolved: the ACS text of the 1980 Code already has this exception, though the 1980 text used here does not."
+ },
+ {
+  "event_id": "1980_1992_E016",
+  "sig": "e49ffef0d1b2",
+  "summary": "New provisions in Law 41 (The fieldsman): protective helmets not in use must be placed on the ground behind the wicket-keeper, and if the ball strikes one there five penalty runs are awarded. No source gives a reason. The date is unresolved: the ACS text of the 1980 Code already has the clause, though the 1980 text used here does not."
+ },
+ {
+  "event_id": "1980_1992_E017",
+  "sig": "82ed50da3df4",
+  "summary": "Only a cross-reference is added in Law 42 (Unfair play), on time wasting: 'as set out in 8 above'. The procedure itself is unchanged."
+ },
+ {
+  "event_id": "1980_1992_E018",
+  "sig": "a86fbcdb131f",
+  "summary": "Only a cross-reference is added in Law 42 (Unfair play): 'reporting as set out in 8. above'. The procedure is unchanged."
+ },
+ {
+  "event_id": "1992_2000_E001",
+  "sig": "d95c6d7092e4",
+  "summary": "The 2000 Code adds a new Appendix A, 'Definitions and explanations of words or phrases not defined in the text' (for example the toss, before the match, implements, playing time), gathering definitions that had been scattered through the Laws and Notes. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible."
+ },
+ {
+  "event_id": "1992_2000_E002",
+  "sig": "5eb45c40300b",
+  "summary": "The 2000 Code adds a new Preamble, 'The Spirit of Cricket': the game should be played within the Spirit of Cricket as well as the Laws, setting out the responsibilities of captains, umpires and players and respect for opponents, umpires and traditions. MCC calls it the major innovation of the Code: the spirit of the game had been assumed to be understood, and MCC wanted to put it into words to keep the game's character and enjoyment."
+ },
+ {
+  "event_id": "1992_2000_E003",
+  "sig": "c567ef97505d",
+  "summary": "Law 1 (The players) is rewritten in plain English: a match is between two sides of eleven, one of whom is captain, and by agreement sides may have more or fewer than eleven but no more than eleven may field. The rule is the same. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible."
+ },
+ {
+  "event_id": "1992_2000_E004",
+  "sig": "ffa6ed97063c",
+  "summary": "The rolling rules in Law 10 (Preparation and maintenance of the playing area) are rewritten under headings for permitted rolling, how often and how long, and rolling after a delayed start. In substance, both umpires must now agree that a delay had no significant effect before refusing a roll, and several time limits (7, 10, 15, 30 minutes) are restated. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the substantive details."
+ },
+ {
+  "event_id": "1992_2000_E005",
+  "sig": "ee1846e7310d",
+  "summary": "Mowing in Law 10 (Preparation and maintenance of the playing area) is rewritten: the outfield is to be mown on each day of the match on which play is expected, and the time limits and notification rules are restated. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the substantive details."
+ },
+ {
+  "event_id": "1992_2000_E006",
+  "sig": "aabf9ffd1325",
+  "summary": "Law 11 (Covering the pitch) is rewritten: covering before the match is the ground authority's responsibility, the rules for covering during the match are recast, and the run-up covers may now extend 5 ft (1.52 m) in front of the popping crease instead of 4 ft (1.22 m). MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the change of distance."
+ },
+ {
+  "event_id": "1992_2000_E007",
+  "sig": "988159b12195",
+  "summary": "Law 12 (Innings) is rewritten: a match is one or two innings a side by agreement before the match, and it may now also be agreed to limit any innings by overs or by time; the toss and choice of innings are restated. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the new option to limit innings."
+ },
+ {
+  "event_id": "1992_2000_E008",
+  "sig": "5ecebae4948c",
+  "summary": "The follow-on, Law 13, is restated in the new style: in a two-innings match of five days or more a lead of at least 200 runs gives the option, 150 for three or four days, 100 for two days and 75 for one day, with the 'day's play lost' rule kept. The thresholds are unchanged; it is a rewording in the 2000 rewrite."
+ },
+ {
+  "event_id": "1992_2000_E009",
+  "sig": "9c857311076c",
+  "summary": "Law 14 (Declaration and forfeiture): the batting captain may declare at any time during a match, but now only 'when the ball is dead', and forfeiture of an innings is restated without the reference to 7 minutes' rolling. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the 'ball is dead' condition."
+ },
+ {
+  "event_id": "1992_2000_E010",
+  "sig": "00b82fa6e00f",
+  "summary": "The old Law 15 (Start of play) is dissolved: its 'Call of Play' paragraph goes into the new Law 16 (Start of play; cessation of play, combined with old Law 17), and its practice and trial run-up paragraphs into the new Law 17 (Practice on the field). A merge and split in the 2000 rewrite."
+ },
+ {
+  "event_id": "1992_2000_E011",
+  "sig": "a033f5b16daa",
+  "summary": "Law 15 (Intervals) is rewritten, defining what counts as an interval (end of a day, between innings, meals, drinks) and absorbing the old Notes. Interval lengths and the adjustments to the lunch interval (10 and 30 minutes and so on) are restated, with some substantive changes. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the details."
+ },
+ {
+  "event_id": "1992_2000_E012",
+  "sig": "35c3d8360e68",
+  "summary": "Start of play and cessation of play are combined in the new Law 16 (formerly Law 17 on cessation): the bowler's-end umpire calls Play and Time, and the rules on completing the last over before an interval or the close are restated with minute figures (5, 7, 10, 2). MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the substantive details."
+ },
+ {
+  "event_id": "1992_2000_E013",
+  "sig": "a2d2099f927e",
+  "summary": "In the new Law 16 (Start of play; cessation of play), the last over of the match in progress at the close is now completed unless a result has been reached or the players leave the field, rather than at either captain's request. A bowler unable to finish an over in the last hour is now dealt with under the Law on incapacitated or suspended bowlers. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible."
+ },
+ {
+  "event_id": "1992_2000_E014",
+  "sig": "35bdb4f823e2",
+  "summary": "Practice on the field becomes its own Law 17, instead of a paragraph under Start of play (formerly Law 15.2). It now has fuller rules: no bowling or batting practice on the pitch or the strip beside it at any time, practice elsewhere on the square only before or after play, and rules for the outfield. No source says why it became a separate Law, though it fits MCC's aim of folding everything into the Laws."
+ },
+ {
+  "event_id": "1992_2000_E015",
+  "sig": "bc7b925c0ebd",
+  "summary": "Only a rewording in Law 18 (Scoring runs): a run is scored when the batsmen cross 'at any time while the ball is in play', dropping the words 'after a hit or'. The rule is unchanged in effect; it is part of the 2000 rewrite."
+ },
+ {
+  "event_id": "1992_2000_E016",
+  "sig": "e6c5f7d4eee8",
+  "summary": "Law 18 (Scoring runs) is rewritten into numbered sections on the definition of a run, short runs, runs scored, boundaries and penalty runs. The rules on short runs and penalty runs are restated with some substantive changes. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the details."
+ },
+ {
+  "event_id": "1992_2000_E017",
+  "sig": "92bffabad6a1",
+  "summary": "Law 19 (Boundaries) is rewritten. The boundary must be agreed so that no sight-screen is inside the field (before, a sight-screen inside the field counted as boundary), the boundary edge is defined in detail for lines, ropes and fences, a boundary is scored if a fielder in contact with the ball touches or is grounded beyond the boundary, and the batting side gets the greater of the boundary allowance and the runs actually completed. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the substantive changes."
+ },
+ {
+  "event_id": "1992_2000_E018",
+  "sig": "7b764989cfe9",
+  "summary": "Law 2 (Substitutes and runners) is rewritten: if the umpires are satisfied a player has been injured or become ill after the players were nominated, they must allow him a substitute and/or a runner, and the rules on objecting to substitutes, where they field, keeping wicket and runners are restated. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the substantive details."
+ },
+ {
+  "event_id": "1992_2000_E019",
+  "sig": "d8a96a1a6384",
+  "summary": "Law 20 (Lost ball) is rewritten and stays a separate Law. The ball is now dead on the call of Lost ball, a replacement ball is used, and the batting side scores the greater of 6 runs or the runs completed plus the run in progress. No source explains these changes beyond MCC's general aim of rewriting the Code to remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E020",
+  "sig": "41952de6c7d0",
+  "summary": "Law 21 (The result) is rewritten under headings for a win in a two-innings match, one-innings matches, a tie, a draw, the umpires awarding a match, and the correctness of the result. The rules on awarding a match are restated in substance. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the details."
+ },
+ {
+  "event_id": "1992_2000_E021",
+  "sig": "271f8ca1b210",
+  "summary": "Law 22 (The over): the option of 6- or 8-ball overs by agreement goes, and the over is simply 'six balls'. A definition of the start of an over is added and the balls not counting in an over are listed. Wikipedia describes six-ball overs as standard worldwide since 1979, so the change writes existing practice into the Laws, though no source says that was MCC's reason."
+ },
+ {
+  "event_id": "1992_2000_E022",
+  "sig": "06f514877b92",
+  "summary": "Law 23 (Dead ball) is rewritten under 'Ball is dead', 'Ball finally settled', 'Call of Dead ball' and 'Ball not dead'. It includes substantive points such as a ball trapped in a batsman's or umpire's clothing or equipment and a striker being distracted. MCC says the 2000 Code was rewritten to do away with the Notes, fold all their points into the Laws and remove ambiguities where possible. No source explains the details."
+ }
+]

@@ -1,0 +1,742 @@
+[
+ {
+  "event_id": "1992_2000_E023",
+  "sig": "f37f4fd65963",
+  "summary": "Law 24 (No ball) is rewritten as numbered sections: the umpire must find out whether the bowler will bowl right- or left-handed, over or round the wicket, and tell the striker, and the fair-delivery rules for the arm and the feet are restated. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the restated mode-of-delivery and foot-fault provisions are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E024",
+  "sig": "004944fc7e7b",
+  "summary": "Law 25 (Wide ball) is rewritten: the area the ball must pass to be a Wide is now defined, the 'judging a Wide' test is restated, and metric figures are added to the guidelines. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the restated definition of a Wide is substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E025",
+  "sig": "d8db61464a52",
+  "summary": "Law 26 (Byes and leg byes) is rewritten, restating what counts as byes, leg byes and when leg byes are not to be awarded; leg byes off a No ball are now scored as No-ball extras. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; that scoring point is substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E026",
+  "sig": "144c5fc3fa87",
+  "summary": "Law 27 (Appeals) is rewritten: 'Neither umpire shall give a batsman out, even though he may be out under the Laws, unless appealed to', with the timing of appeals, withdrawal of an appeal and consultation between umpires restated. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E027",
+  "sig": "5ffc6a19cff8",
+  "summary": "Law 28 (The wicket is down) is rewritten under a new 'Wicket put down' heading, listing the ways it happens: by the ball, by the striker's bat (held or let go), by his person or detached clothing or equipment, or by a fielder's hand or arm holding the ball. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E028",
+  "sig": "54a63d3bc87c",
+  "summary": "Law 28 (The wicket is down): the rule that a fielder may put the wicket down by removing a bail with the hand or arm holding the ball is restated in the new list ('any player' becomes 'a fielder'), and the clauses on a disturbed bail, one bail off and remaking the wicket are reworded. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the rule itself is essentially unchanged."
+ },
+ {
+  "event_id": "1992_2000_E029",
+  "sig": "20f4914ca84c",
+  "summary": "Law 28 (The wicket is down): dispensing with bails is now simply 'if the umpires have agreed' (the old text tied it to the strength of the wind), with the umpire concerned deciding whether the wicket is down; the 'all the stumps out of the ground' clause becomes 'Any fielder may replace a stump or stumps ... in order to have an opportunity of putting the wicket down'. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E030",
+  "sig": "cd2b7d780310",
+  "summary": "Law 29 (Batsman out of his ground) is rewritten: 'a batsman shall be considered to be out of his ground unless his bat or some part of his person is grounded behind the popping crease'. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; largely a restatement."
+ },
+ {
+  "event_id": "1992_2000_E031",
+  "sig": "5334c116e878",
+  "summary": "The rule on where the non-striker stands (on the opposite side of the wicket to the striker) moves from the Law on the over (Law 22.8 in 1992) to Law 29.3 (Batsman out of his ground) in the 2000 Code. Only a move: the wording is modernised ('shall normally stand' becomes 'should be positioned') but the rule is the same. Part of the 2000 rewrite."
+ },
+ {
+  "event_id": "1992_2000_E032",
+  "sig": "4f94a17cf599",
+  "summary": "Law 3 (The umpires) is rewritten and much extended, bringing the 1992 Notes to Law 3 (attendance, consultation, fitness of ground, weather and light) into the Law itself and setting out the umpires' duties before and during the match: appointment and attendance, clocks, signals and checking the correctness of the scores. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the new attendance, signals and score-checking provisions are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E033",
+  "sig": "1366df62bdee",
+  "summary": "Law 30 (Bowled) is rewritten: 'The striker is out Bowled if his wicket is put down by a ball delivered by the bowler, not being a No ball, even if it first touches his bat or person'; he is not out Bowled if the ball first touched another player or an umpire. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; that exception is substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E034",
+  "sig": "1cf8f2eb4e7f",
+  "summary": "Law 31 (Timed out): instead of being out for wilfully taking more than two minutes to step on to the field, the incoming batsman must now be in position to take guard (or his partner ready to receive the next ball) within 3 minutes of the fall of the previous wicket; protracted delay is linked to the umpires awarding the match. Wikipedia records the change to three minutes in the 2000 Code, but no source says why."
+ },
+ {
+  "event_id": "1992_2000_E035",
+  "sig": "eea2d8c4acdd",
+  "summary": "Law 31 (Timed out): the clause on the scorebook entry ('timed out', bowler not credited) is cut down to 'Bowler does not get credit for the wicket'. A tidying in the 2000 rewrite; the bowler still gets no credit."
+ },
+ {
+  "event_id": "1992_2000_E036",
+  "sig": "9296b73bbc51",
+  "summary": "Law 32 (Caught) is rewritten with definitions of a fair catch, of the field of play and of the fielder's position, including when the ball touches the bat without previous contact with the striker's person. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the rules on which catch takes precedence and on catching beyond the boundary while airborne are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E037",
+  "sig": "c13c0d6e4e72",
+  "summary": "Law 33 (Handled the ball) is rewritten: either batsman is out if he wilfully touches the ball while in play with a hand not holding the bat, with listed exceptions; he is not out if he touched it to avoid injury. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the injury exception is substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E038",
+  "sig": "cf6c88c7d280",
+  "summary": "Law 34 (Hit the ball twice) is rewritten: the striker is out if, after the ball has struck his person or bat and before a fielder touches it, he wilfully strikes it again, and the provisions on lawfully striking the ball twice (to guard his wicket) are restated with new rules on runs scored. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; those run rules are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E039",
+  "sig": "878a12904971",
+  "summary": "Law 35 (Hit wicket) is rewritten: the striker is out if, while the ball is in play, his wicket is put down by his bat or person in any of the listed actions (preparing to receive, receiving, setting off for a run, and so on). Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; largely a restatement."
+ },
+ {
+  "event_id": "1992_2000_E040",
+  "sig": "f82281db4105",
+  "summary": "Law 36 (L.B.W.) is rewritten as a numbered list of conditions: the ball is not a No ball, it pitches in line between wicket and wicket or on the off side (if not intercepted full pitch), and so on. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; largely a restatement of the existing test."
+ },
+ {
+  "event_id": "1992_2000_E041",
+  "sig": "bdc2e2631383",
+  "summary": "Law 36 (L.B.W.): a new definition says that the off side of the striker's wicket is determined by his stance at the moment the ball comes into play for that delivery. Added in the 2000 rewrite, whose stated aim included removing ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E042",
+  "sig": "491e09299331",
+  "summary": "Law 37 (Obstructing the field) is rewritten: a batsman is out if he wilfully obstructs or distracts the opposing side by word or action, including obstructing a catch; returning the ball to a fielder without consent now counts as obstruction. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; that last point is substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E043",
+  "sig": "ec65f4191083",
+  "summary": "A cross-reference in the Law on obstruction is renumbered from 'See Law 42.12' to 'See Law 42.17(b)' to follow the new numbering of Law 42 (Fair and unfair play) in the 2000 Code. Only a renumbering."
+ },
+ {
+  "event_id": "1992_2000_E044",
+  "sig": "6cea48eb38fa",
+  "summary": "Law 38 (Run out) is rewritten with explicit 'Batsman not Run out' provisions (for example, he is not out if the ball has not been touched again by a fielder after certain events). Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E045",
+  "sig": "c3e2d1f89733",
+  "summary": "Law 39 (Stumped) is rewritten as a set of conditions: the striker is out of his ground, receiving a ball that is not a No ball, not attempting a run, and his wicket is put down by the wicket-keeper. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; largely a restatement."
+ },
+ {
+  "event_id": "1992_2000_E046",
+  "sig": "fafb936cf512",
+  "summary": "Law 4 (The scorers) is rewritten: two scorers are appointed to record all runs, wickets and, where appropriate, overs bowled, and they must acknowledge umpires' signals and check the correctness of the scores. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E047",
+  "sig": "678bd3c4df0e",
+  "summary": "Law 40 (The wicket-keeper) gains a 'Protective equipment' clause: the wicket-keeper is the only fielder allowed gloves and external leg guards, which count as part of his person for fielding the ball, and a keeper who plainly cannot do his job loses that status under several Laws. It also adds rules on movement by the wicket-keeper and on glove webbing. No source gives a reason."
+ },
+ {
+  "event_id": "1992_2000_E048",
+  "sig": "cecf971b500b",
+  "summary": "Law 41 (The fielder) is rewritten: no fielder other than the wicket-keeper may wear gloves or external leg guards, and the rules on fielding the ball, the limit on on-side fielders and encroachment on the pitch are restated with their measurements re-set. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the restated fielding restrictions are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E049",
+  "sig": "8926cb8463eb",
+  "summary": "Law 42 (Fair and unfair play) is rewritten at great length: the responsibility of captains and umpires, unfair actions, changing the condition of the ball, time wasting, dangerous and unfair bowling (fast short-pitched and non-pitching deliveries), batsmen damaging the pitch, the protected area, penalty runs, and a caution/final-warning/report procedure. The rule on a bowler attempting to run out the non-striker before delivery also moves here from Law 24 (No ball), and changes as it moves (resulting runs are no longer scored as No balls, and the ball becomes dead if the attempt fails). Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities, and the new Spirit of Cricket preamble frames it; the penalty-run and unfair-play procedures are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E051",
+  "sig": "bc9df6b604ce",
+  "summary": "Law 5 (The ball) is rewritten with sections on weight and size, approval of balls, new ball, ball lost or unfit, and specifications for women's and junior balls. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities. The 2000 text seems to lower the minimum circumference from 8 13/16 in to 8 3/4 in, but that is a slip in the text used here (MCC's own 2010 text still gives 8 13/16 in), so the size limits did not really change."
+ },
+ {
+  "event_id": "1992_2000_E052",
+  "sig": "99d410b165d8",
+  "summary": "Law 6 (The bat) is rewritten: length at most 38 in/96.5 cm, the blade made solely of wood and at most 4 1/4 in/10.8 cm wide, with the provisions on covering material and damage restated. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the covering provisions are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E053",
+  "sig": "7791a47dde3a",
+  "summary": "Law 7 (The pitch) now defines the pitch as a rectangle 22 yards/20.12 m long and 10 ft/3.05 m wide, instead of 'the area between the bowling creases', 5 ft either side of the middle-stump line. The dimensions are effectively the same as before; the change is in how the pitch is defined. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E054",
+  "sig": "43d1c7e842f7",
+  "summary": "Law 7 (The pitch): the Ground Authority (formerly the 'Executive of the Ground') selects and prepares the pitch before the match (formerly before the toss), and the pitch may be changed only if the umpires decide play on it is unreasonable or dangerous and both captains agree (formerly 'unfit for play' with the captains' consent). Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities."
+ },
+ {
+  "event_id": "1992_2000_E055",
+  "sig": "cf5fbd535c08",
+  "summary": "Law 8 (The wickets) is rewritten in numbered sections covering width and pitching, size of stumps and size of bails, with metric equivalents and newly added spigot and bail specifications. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the added bail/spigot specifications are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "1992_2000_E056",
+  "sig": "3884028fb237",
+  "summary": "Law 9 (The bowling, popping and return creases) is rewritten: the creases are to be marked in white, and the extents of the return crease (2.44 m) and popping crease (1.32 m) are set out. Part of MCC's full rewrite for the 2000 Code, whose stated aims were to fold the Notes into the Laws and remove ambiguities; the restated crease dimensions are substantive, but no source gives a reason for this particular provision."
+ },
+ {
+  "event_id": "2000_2008_E001",
+  "sig": "480980f5ccd9",
+  "summary": "A new definition is added to the definitions appendix: 'conduct of the game' includes any action relevant to the match at any time on any day of the match. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E003",
+  "sig": "209909511a01",
+  "summary": "The bat Law is replaced by a much more prescriptive version with a new appendix: bats are graded A, B and C, other bats are not recognised, Grade A may be used at any level and lower grades only at levels set by the national governing body, and each part of the bat (blade, handle, face, back, shoulders, sides, toe) is defined. It took effect on 1 October 2008 according to a single anonymous forum post (weak dating); the Mongoose bat came after the new Law so cannot have caused it, and no source says why the Law was rewritten."
+ },
+ {
+  "event_id": "2000_2008_E005",
+  "sig": "ce26db4ae71a",
+  "summary": "Law 15 (Intervals): the tea rule when nine wickets are down changes. Previously play continued for up to 30 minutes if nine wickets were down at the agreed tea time; now, if nine wickets are down 2 minutes before tea or the ninth falls in or after those 2 minutes, tea is not taken until the end of the over in progress 30 minutes after the agreed time (unless the innings ends sooner). The drinks-interval 5-minute limit is merely moved into the preceding sentence. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E007",
+  "sig": "75436d5cec99",
+  "summary": "Law 17 (Practice on the field): the penalty for a bowler who breaks the practice rules changes from not being allowed to bowl until his side has bowled at least 5 complete overs to not bowling until at least one hour has elapsed or at least 30 minutes of playing time has passed since the offence; the provision about a part-over is dropped. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E008",
+  "sig": "2b967968c079",
+  "summary": "Law 18 (Scoring runs): after a warning for deliberate short running, the warning now applies for the rest of the innings and the umpire must tell each incoming batsman about it. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E009",
+  "sig": "454cb065e932",
+  "summary": "Law 18 (Scoring runs): the penalty for a further instance of deliberate short running is now triggered by 'any batsman' in that innings rather than only 'either of the same batsmen'. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E010",
+  "sig": "6fb42ad36bb4",
+  "summary": "A cross-reference to Law 42.17(b) (Penalty runs) is removed from Law 18 (Scoring runs). Only a cross-reference; the penalty-run rule itself is unchanged."
+ },
+ {
+  "event_id": "2000_2008_E011",
+  "sig": "ec66cbbc075c",
+  "summary": "In Law 18 (Scoring runs) the word 'below.' appears as a separate fragment split from a neighbouring sentence in the 2008 text. No change to the rule."
+ },
+ {
+  "event_id": "2000_2008_E013",
+  "sig": "da1c22e42be6",
+  "summary": "Law 19 (Boundaries): the list of Laws whose penalty runs stand alongside a boundary is shortened, from 'any of Laws 2.6, 18.5(b), ...' to 'either of Laws 18.5(b) and ...', so Law 2.6 (a player returning to the field without permission) is no longer named. It is unclear whether this changes the rule in practice, and no source gives a reason; amended between the 2000 Code and the 2008 edition."
+ },
+ {
+  "event_id": "2000_2008_E014",
+  "sig": "2d00572b1a5e",
+  "summary": "Law 19 (Boundaries): the boundary-allowance wording is re-pointed ('these runs' becomes 'the runs in (b)(ii) above') and uses the same shortened list of penalty Laws that no longer names Law 2.6 (player returning without permission). Mostly a rewording; whether dropping Law 2.6 changes anything is not shown, and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E015",
+  "sig": "49160c21d969",
+  "summary": "Law 2 (Substitutes and runners, etc.): the sentence 'The ball shall not count as one of the over' is added to a substitute/runner provision. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E017",
+  "sig": "87e099befb3c",
+  "summary": "Law 20 (Lost ball): the list of Laws whose penalty runs stand is shortened from 'any of Laws 2.6, 18.5(b), ...' to 'either of Laws 18.5(b) and ...', dropping Law 2.6 (player returning without permission), the same edit as in Law 19. Whether this changes the rule is not shown, and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E018",
+  "sig": "b97e8e978f99",
+  "summary": "Law 21 (The result): the statement that nothing after the end of the match counts as part of it gains an exception for Law 42.17(b) (Penalty runs). Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E019",
+  "sig": "c3ce4b52931e",
+  "summary": "Law 21 (The result): how a result is stated is revised; a side batting last that wins without losing all its wickets wins by the wickets in hand, and a new provision covers a side that has lost all its wickets but wins through an award of 5 penalty runs at the end of the match (a win 'by Penalty runs'). Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E020",
+  "sig": "ee3e9cd22cef",
+  "summary": "Law 22 (The over): balls that do not count in the over are restated (a ball called dead under Law 23.3(b), or when 5 penalty runs are awarded under Law 2.6 and others), and a reference to a closed list of Laws under which play may be suspended becomes 'any of the Laws', which broadens the rule. Amended between the 2000 Code and the 2008 edition; no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E023",
+  "sig": "30843f3b325b",
+  "summary": "Law 26 (Leg byes): runs from a ball that first hits the striker's person are scored only if the umpire is satisfied he tried to play it with his bat or tried to avoid being hit; if so, and the ball does not then touch the bat, completed runs or a boundary are scored as leg byes. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E024",
+  "sig": "dd65033e64c4",
+  "summary": "Law 27 (Appeals): the heading 'Appeal “How's That?”' now stands on its own in the 2008 text. Only a heading; no rule text is added."
+ },
+ {
+  "event_id": "2000_2008_E027",
+  "sig": "79b66409e6d7",
+  "summary": "In Law 3 (The umpires) the word 'above.' appears as a separate fragment split from a neighbouring sentence in the 2008 text. No change to the rule."
+ },
+ {
+  "event_id": "2000_2008_E035",
+  "sig": "2ed2e6f01596",
+  "summary": "Law 35 (Hit wicket): the striker can now be out Hit wicket only once the bowler has entered his delivery stride (and while the ball is in play), not at any time the ball is in play. This ties in with the new 'delivery stride' wording used in later No-ball changes. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E036",
+  "sig": "edb4343481be",
+  "summary": "Law 35 (Hit wicket): the exception for a bowler who does not deliver the ball now starts 'after entering his delivery stride' rather than 'after starting his run up, or his bowling action if he has no run up'. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E039",
+  "sig": "18cd04b9339b",
+  "summary": "Law 39 (Stumped): 'his wicket is put down by the wicket-keeper' becomes 'his wicket is fairly put down by the wicket-keeper'. Adding 'fairly' makes explicit that the stumping must be done lawfully, which could affect how a doubtful stumping is judged, though no source says the rule changed; undated, between the 2000 Code and the 2008 edition."
+ },
+ {
+  "event_id": "2000_2008_E040",
+  "sig": "2c971698c29e",
+  "summary": "Law 40 (The wicket-keeper): the gloves rule is restated: if the keeper wears gloves they may have no webbing between the fingers except between index finger and thumb, and new wording specifies what that webbing may be like if used. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E041",
+  "sig": "a6582ee2410a",
+  "summary": "Law 40 (The wicket-keeper): if either umpire thinks the keeper interferes with the striker's right to play the ball, Dead ball under Law 23.3(b)(vi) applies, and if the interference was wilful, Law 42.4 (Deliberate attempt to distract the striker) applies as well. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E042",
+  "sig": "c75af71c6cc6",
+  "summary": "Law 41 (The fielder): the sentence 'The ball shall not count as one of the over' is added to a fielder provision. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E044",
+  "sig": "b575995adbdd",
+  "summary": "Law 42 (Fair and unfair play): when the ball is called dead for certain unfair acts, it does not count in the over and the batsmen at the wicket decide which of them faces the next ball. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E045",
+  "sig": "7dd7a95dee6b",
+  "summary": "Law 42 (Fair and unfair play): deliveries that pass over head height after pitching are now explicitly included among the dangerous and unfair deliveries, with the wording extended. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E046",
+  "sig": "b5058d0d435c",
+  "summary": "Law 42 (Fair and unfair play): the procedure for dangerous or unfair bowling is rewritten so that it starts as soon as the bowler's-end umpire decides that fast short-pitched bowling has become dangerous and unfair, or as soon as there is an instance of dangerous and unfair bowling as defined; 'second instance' becomes 'any further instance' and 'further instance' becomes 'any further repetition'. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E048",
+  "sig": "8f4c41b5ba3c",
+  "summary": "Law 42 (Fair and unfair play): after certain penalty incidents the batsmen are now to return to their original ends. Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E049",
+  "sig": "dd53bcf7d6f6",
+  "summary": "Law 42.17 (Penalty runs): the 2000 rule that penalty runs are not awarded once the match is over is replaced by 'Notwithstanding ... Law 21.6 (Winning hit or extras), penalty runs shall be awarded in each case where the Laws require the award', with a list of exceptions (Laws 26.3, 34.4(d), 41.4 and others). Made between the 2000 Code and its 2008 edition; the individual amendment is not dated and no source gives a reason."
+ },
+ {
+  "event_id": "2000_2008_E053",
+  "sig": "e8a51b83e21e",
+  "summary": "Law 6 (The bat) is rewritten: the bat consists of a handle and a blade, with separate sections on the handle, the blade, grades of bat and covering/damage; the measurements (38 in length, 4 1/4 in width) move into the new Appendix E rather than being dropped. Same new bat Law as the graded-bats change, said to take effect on 1 October 2008 by a single anonymous forum post (weak dating); no source says why it was rewritten."
+ },
+ {
+  "event_id": "2000_2008_E054",
+  "sig": "18d390ede9b8",
+  "summary": "Law 8 (The wickets): the pointer 'See Appendix A' and list numbers are dropped from the stumps clause. Only a tidying; the stump specification is unchanged."
+ },
+ {
+  "event_id": "2008_2010_E001",
+  "sig": "6acb535799ec",
+  "summary": "Appendix D (Before the toss): 'one day match' becomes 'one-day match' and 'on the day that match' becomes 'on the day the match'. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E002",
+  "sig": "ead700dee6fb",
+  "summary": "The definitions appendix gains several new or fuller definitions: the outfield (the part of the field between the square and the boundary edge, supporting the new outfield-practice rules in Law 17), the striker's end (identifying one half of the field regardless of where the striker moves, also called the wicket-keeper's end in some situations), original end, wicket he has left, over/round the wicket, and fielder versus member of the fielding side. Apart from the outfield link, no source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E003",
+  "sig": "f065beff2720",
+  "summary": "The definitions appendix adds definitions of a 'protective helmet' and of the ball rebounding or striking 'directly' (without touching any fielder, though contact with the ground does not count against it). No source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E004",
+  "sig": "9f5380d98b42",
+  "summary": "Appendix E (the bat): the three bat 'Grades' A, B and C are renamed 'Types' A, B and C, with a note that all Law references are to sections of Law 6; bats outside the three types are still not recognised, and Type A may still be used at any level. Largely a renaming that follows the 2008 rewrite of the bat Law. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E005",
+  "sig": "c3d80aa30cc3",
+  "summary": "Appendix E (the bat): 'Grades' become 'Types' in the handle-materials clause. Only a change of term; the limit on other handle materials (one-tenth of the volume for Types A and B, one-fifth for Type C) was already in the 2008 text."
+ },
+ {
+  "event_id": "2008_2010_E006",
+  "sig": "2d2fcbc9a8ce",
+  "summary": "Appendix E (the bat), covering of the blade: 'Grade C bats' becomes 'Type C bats'. The apparent change of thickness unit (0.012 m to 0.012 in/0.3 mm) is only a misreading in the 2008 text, which is unreliable here; the limit did not change."
+ },
+ {
+  "event_id": "2008_2010_E007",
+  "sig": "1d075891790e",
+  "summary": "Appendix E (the bat): the thickness limit for commercial identification reads '0.08 in/0.2 mm' in 2008 (an internally inconsistent figure) and '0.008 in/0.2 mm' in 2010, matching MCC's text. This corrects a printed error rather than changing the limit; the toe-insert and side-insert limits were already in the 2008 text."
+ },
+ {
+  "event_id": "2008_2010_E009",
+  "sig": "8cda36f096bb",
+  "summary": "Law 1 (The players): 'sides of more or less than eleven players' becomes 'sides of fewer than, or more than, eleven players'. Only a rewording; New Zealand Cricket's general remark that MCC 'modernised the Laws to make them easier to understand' for the 2010 edition is the only context, not a stated reason for this edit."
+ },
+ {
+  "event_id": "2008_2010_E010",
+  "sig": "9b2fdd8114b2",
+  "summary": "Law 1 (The players): the deputy-captain rule changes from 'At any time after the toss, the deputy must be one of the nominated players' to 'At any time after the nomination of the players, only a nominated player can act as deputy', so the restriction now starts at nomination rather than at the toss. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E011",
+  "sig": "ff2ada631c14",
+  "summary": "Law 10 (Preparation and maintenance of the playing area): the rolling provisions are reworded throughout (the batting captain 'shall choose which one is to be used' instead of 'shall have the choice'). There are also real changes: when time is short the batting captain may still have the 7 minutes of rolling, with the delay coming out of playing time, and the regime for clearing debris is rewritten (before each day, between innings, at meal intervals, by hand if sweeping would harm the pitch). The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E012",
+  "sig": "6f2ec1675be2",
+  "summary": "Law 12 (Innings) is reworded ('a similar agreement shall apply to both innings'), with real changes: the toss must take place in the presence of one or both umpires, the decision must be notified as soon as the toss is completed (previously 10 minutes before the start), an agreement limiting an innings must include criteria for deciding the result, and a completed innings now includes one ended by a batsman's retirement. The toss is one of NZC's eight listed key changes for 2010, but no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E013",
+  "sig": "6f06c339efa7",
+  "summary": "Law 13 (The follow-on): 'the minimum required leads' becomes 'the minimum leads'. The leads themselves (200, 150, 100, 75 runs) are unchanged; dropping 'required' should not change how the follow-on is applied."
+ },
+ {
+  "event_id": "2008_2010_E014",
+  "sig": "1cb5d2c36c7b",
+  "summary": "Law 13 (The follow-on): the sentence counting the first day of play as a whole day is split off into its own paragraph, and 'day's' loses its apostrophe. No change to the rule."
+ },
+ {
+  "event_id": "2008_2010_E015",
+  "sig": "b5db23a85415",
+  "summary": "Law 14 (Declaration and forfeiture): a declaration may now be made 'at any time during the innings' (previously 'during a match'), and a forfeiture 'at any time before the commencement of that innings'. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E016",
+  "sig": "a2dce1512c74",
+  "summary": "Law 15 (Intervals): a 'Before the toss' heading appears in the 2010 text. Only a heading; no rule text is added."
+ },
+ {
+  "event_id": "2008_2010_E017",
+  "sig": "e8608e5471f1",
+  "summary": "Law 15 (Intervals), interval between innings: 'to' becomes 'until', 'will' becomes 'shall' and '10 minutes' becomes '10 minute interval'. Probably no change in effect, though 'shall' makes the timing more firmly mandatory; New Zealand Cricket's general remark that MCC 'modernised the Laws to make them easier to understand' for the 2010 edition is the only context, not a stated reason for this edit."
+ },
+ {
+  "event_id": "2008_2010_E018",
+  "sig": "46baabc172b2",
+  "summary": "Law 15 (Intervals): the rule on changing agreed interval times is rewritten so that they may be changed whenever playing time is lost through adverse ground, weather or light, or in exceptional circumstances. Ground, weather and light is one of NZC's eight listed key changes for 2010, but no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E019",
+  "sig": "fc4612b4afe5",
+  "summary": "Law 15 (Intervals): when an interval between innings is already under way 30 minutes before tea, play resumes after the 10-minute interval only 'if conditions permit' (previously unconditionally). NZC lists ground, weather and light among the 2010 key changes, but no source gives a reason for this clause."
+ },
+ {
+  "event_id": "2008_2010_E020",
+  "sig": "b9dc97ae3aa3",
+  "summary": "Law 15 (Intervals): the wording about 30 minutes before tea is tidied (singular/plural slips), and there is a real addition: a batsman's retirement is not equivalent to the fall of a wicket for intervals, while drinks are taken if a wicket falls or a batsman retires. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E021",
+  "sig": "f32b2a98f073",
+  "summary": "Law 16 (Start of play; cessation of play): 'The umpire at the bowler's end shall call Play' becomes 'The bowler's end umpire shall call Play'. Only a rewording; New Zealand Cricket's general remark that MCC 'modernised the Laws to make them easier to understand' for the 2010 edition is the only context, not a stated reason for this edit."
+ },
+ {
+  "event_id": "2008_2010_E022",
+  "sig": "b56312f7f3f4",
+  "summary": "Law 16 (Start of play; cessation of play): 'The umpire at the bowler's end' becomes 'The bowler's end umpire', with a small 'to the scorers' fix. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E023",
+  "sig": "4b8f3634998b",
+  "summary": "Law 16 (Start of play; cessation of play): 'completed on resumption of play' becomes 'completed on resumption'. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E024",
+  "sig": "5627e0081b56",
+  "summary": "Law 16 (Start of play; cessation of play): the last-hour clause on deducting three overs for an interval is reworded, and a new 16.9(c) covers how a match played under a limited-innings agreement (Law 12.1(b)) concludes. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E025",
+  "sig": "ba730de634d8",
+  "summary": "Law 16 (Start of play; cessation of play): new sentence 'The separate parts of such an over shall count as one over of the minimum to be bowled', for an over interrupted across a break. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E026",
+  "sig": "d495c1d01a5d",
+  "summary": "Law 17 (Practice on the field) is rewritten: no practice of any kind on the pitch or the two strips beside it at any time on any day, none on the rest of the square except before or after play, and outfield practice allowed before and after play, at intervals and between innings only if the umpires are satisfied it will not damage the outfield, with other restrictions. Practice on the field is one of NZC's eight listed key changes for 2010, but no source gives a reason; MCC later (2013) noted that the 2010 ban on practice deliveries to a fielder was overridden by playing regulations in most cricket."
+ },
+ {
+  "event_id": "2008_2010_E028",
+  "sig": "f6f2cc87d9dd",
+  "summary": "Law 18 (Scoring runs): runs are now scored 'subject to any provisions ... for the disallowance of runs or for the non-award of penalties' (previously only disallowance of runs), and the short-run clause now speaks of a striker 'setting off for his first run from in front of his popping crease' rather than 'taking stance in front of' it, with the clause re-ordered. No source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E029",
+  "sig": "d0bbef1925ca",
+  "summary": "Law 18 (Scoring runs): the short-run clauses are reworded ('the number of runs to be recorded'), with real changes: for deliberate short running the warning goes to both batsmen and all runs except penalty runs are disallowed (previously only the No ball/Wide penalty and two named penalties survived), and when a batsman is dismissed 'any runs for penalties awarded to either side shall stand'. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E030",
+  "sig": "8e210c3e0499",
+  "summary": "Law 18 (Scoring runs): 'Notwithstanding any agreement under 12.1(b)' is added, and when a batsman is Run out the side scores the runs completed 'before the wicket was put down' rather than 'before the dismissal'. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E032",
+  "sig": "cc085e547161",
+  "summary": "Law 19 (Boundaries): 'that portion is to be removed' becomes 'that part shall be removed', 'umpire at the bowler's end' becomes 'bowler's end umpire', and similar small edits. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E033",
+  "sig": "245cfee7bebe",
+  "summary": "Law 19 (Boundaries): the definition of the ball being grounded beyond the boundary is reworded, and a new Law 19.4 'Ball beyond the boundary' is added, covering fielding or catching after the ball has crossed the boundary, including by an airborne fielder. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E034",
+  "sig": "6ccc2868e62d",
+  "summary": "Law 19 (Boundaries): the clauses on which penalties stand when a boundary is scored are reworded: instead of naming the No ball/Wide penalty and penalties under Laws 18.5(b) and 42, they now say simply that any runs for penalties awarded to either side are scored, and the section on overthrows is renumbered (6 to 7) with a cross-reference to Law 32 (Caught) moved. Described as rewording, though the general wording may cover more penalties than before. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E035",
+  "sig": "50365ff9e95d",
+  "summary": "Law 2 (Substitutes and runners, etc.): 'a player has been injured or become ill after the nomination' becomes 'a nominated player ... since the nomination'. Only a rewording; New Zealand Cricket's general remark that MCC 'modernised the Laws to make them easier to understand' for the 2010 edition is the only context, not a stated reason for this edit."
+ },
+ {
+  "event_id": "2008_2010_E036",
+  "sig": "46536c60b16d",
+  "summary": "Law 2 (Substitutes and runners, etc.): the umpires' discretion to allow a substitute or runner 'for other wholly acceptable reasons' is reworded, and 'must leave the field' becomes 'shall leave'. Only a rewording; the rule is unchanged."
+ },
+ {
+  "event_id": "2008_2010_E037",
+  "sig": "870aeba161e9",
+  "summary": "Law 2 (Substitutes and runners, etc.): the bar on a substitute acting as captain on the field is removed (a substitute still may not bat, bowl or keep wicket; who may act as deputy captain is now in Law 1.3(b)). There are other real changes: the 15-minute absence rule becomes 15 minutes of playing time, and runs completed are scored when a player returns without permission. No source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E038",
+  "sig": "4a13f87b0a3a",
+  "summary": "Law 2 (Substitutes and runners, etc.): 'A batsman with a runner' becomes 'A batsman who has a runner', with similar rewording, plus real changes to the runner rules: an injured striker out of his ground can be Run out notwithstanding Law 38.2(e), is Stumped only off a ball that is not a No ball, and runs are disallowed. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E039",
+  "sig": "3c4a4550536f",
+  "summary": "In the runner provisions of Law 2 (Substitutes and runners, etc.) a sentence now reads 'The non-striker shall return to his original end'; it is matched to 'The batsmen shall return to their original ends' in Law 34 (Hit the ball twice) in 2008, so it is partly a move and partly a narrowing to the non-striker alone. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E040",
+  "sig": "396e5ee5a39c",
+  "summary": "Law 2 (Batsman retiring): a batsman may now retire at any time during his innings only 'when the ball is dead'. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E041",
+  "sig": "9e55862367d2",
+  "summary": "Law 2 (Batsman retiring): 'he may only resume his innings' becomes 'he may resume his innings only'. Moving 'only' makes clear it limits the conditions for resuming, not whether he may resume; probably no change in effect."
+ },
+ {
+  "event_id": "2008_2010_E042",
+  "sig": "fc4be2d41310",
+  "summary": "Law 20 (Lost ball): 'If any other penalties have been awarded to either side, they shall be scored as penalty extras' becomes 'Any runs for penalties awarded to either side shall be scored'. Only a rewording; New Zealand Cricket's general remark that MCC 'modernised the Laws to make them easier to understand' for the 2010 edition is the only context, not a stated reason for this edit."
+ },
+ {
+  "event_id": "2008_2010_E043",
+  "sig": "9e3f1bebff0f",
+  "summary": "Law 21 (The result): the sentence that a forfeited innings counts as a completed innings is replaced by a cross-reference to Law 12.3 (Completed innings), and the clause on the umpires awarding a match now begins 'Notwithstanding any agreement under Law 12.1(b) (Number of innings)'. Mostly cross-referencing, but that new 'notwithstanding' carries a real change; no source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E044",
+  "sig": "695e773af2da",
+  "summary": "Law 21 (The result): the wording on extending close of play (subject to Law 3.9) is clarified, and a new Law 21.4 says a match played under a limited-innings agreement (Law 12.1(b)) takes its result from that agreement, with 21.6(b) redefined. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E045",
+  "sig": "3b051245e58c",
+  "summary": "Law 21 (The result): the clause on runs completed before a catch (or obstruction of a catch) is reworded to 'runs completed by the batsmen before the completion of a catch ... from which the striker could be dismissed', and the win 'by Penalty runs' test is recast: it no longer depends on the award coming 'at the end of the match', but on 5 penalty runs taking the total of a side that has lost all its wickets to enough to win. This alters the rule slightly; no source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E046",
+  "sig": "caa4387fc080",
+  "summary": "Law 21 (The result): 'umpires and players' becomes 'players and umpires' in the clause on mistakes in scoring, which is also extended to limited-overs innings, with times taken at the call of Time. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E047",
+  "sig": "33ecc0fa8402",
+  "summary": "Law 22 (The over): a 'Validity of balls' heading is added; the sentence that a ball not delivered does not count now cross-refers to Law 42.15 (Bowler attempting to run out the non-striker before delivery) and to Law 23.4(b)(v); and 'from each wicket alternately' becomes 'from each end alternately'. Clarification and cross-referencing only; the rule is unchanged, and no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E048",
+  "sig": "902fb90d7de9",
+  "summary": "Law 22 (The over): a new term 'valid balls' is introduced for deliveries other than those listed as not counting in the over, and the rule on another bowler finishing an over is restated: he may not bowl two consecutive overs or parts of two consecutive overs. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E049",
+  "sig": "a9e4ad7de518",
+  "summary": "Law 23 (Dead ball): new sentence 'The ball will be deemed to be dead from the instant of the incident causing the dismissal'; 'member of the fielding side' becomes 'fielder', and a cross-reference to Law 41.2 is added. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E050",
+  "sig": "e79d4c4fcca9",
+  "summary": "Law 23 (Dead ball): small rewording ('before the striker has had the opportunity'), with real changes: the umpire may call Dead ball when the striker is not ready without needing an 'adequate reason', but the ball counts in the over unless there was adequate reason, and a new Dead-ball case covers deliberate distraction under Laws 42.4/42.5. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E051",
+  "sig": "393c2b7469ad",
+  "summary": "Law 23 (Dead ball): 'under any of the Laws' becomes 'under any of the Laws not included above', and the rule on which balls count in the over (23.6) is rewritten with new exceptions (Laws 2.6, 41.2, 42.5). The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E052",
+  "sig": "8bf196d9bc71",
+  "summary": "Law 24 (No ball): the striker's-end umpire's primary duty changes from 'to ensure' to 'to assess' the fairness of a delivery (throwing), with a note that the bowler's-end umpire may still call No ball. No balls are one of NZC's eight listed key changes for 2010, but no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E053",
+  "sig": "db694996af3d",
+  "summary": "Law 24 (No ball): the front-foot rule is now set out as three conditions (24.5), and the caution procedure for a thrown delivery is restated (if a further delivery by the same bowler in that innings is judged thrown, the procedure is repeated). No balls are one of NZC's eight listed key changes for 2010, but no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E054",
+  "sig": "688082b75334",
+  "summary": "Law 24 (No ball): the penalty wording is tidied ('any other penalties awarded' becomes 'any other runs awarded for penalties'; 'a 5 run penalty' becomes '5 penalty runs'). Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E055",
+  "sig": "dd7b53768002",
+  "summary": "Law 25 (Wide ball): the Wide test is reworded: the ball must pass wide of the striker 'where he is and which also would have passed wide of him standing in a normal guard position' (previously 'where he is standing and would also have passed ...'), and 'with his bat' is dropped from the clause on the striker moving to bring the ball within reach. The wording could change how a borderline Wide is judged; no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E056",
+  "sig": "40bcc1a57970",
+  "summary": "Law 25 (Wide ball): cross-references are updated ('see 3 above' becomes 'see 3(b) and (c) above'; Law 22.4 becomes Law 22.3 (Validity of balls)) and penalty wording is tidied ('a 5 run penalty' becomes '5 penalty runs', 'any other penalties awarded' becomes 'any other runs awarded for penalties'). The text shows only rewording and renumbering; the Wide-test change the labels also mention sits in the neighbouring change. No source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E057",
+  "sig": "d483e320f569",
+  "summary": "Law 26 (Byes and leg byes): 'not being a No ball or a Wide' is added for clarity, with real changes: a new leg-bye rule for later inadvertent contact with the bat, runs credited to the striker after later contact with his bat, and a 'wilful lawful second strike' condition; also 'no other penalties arising from that delivery' replaces 'no other penalties ... when the ball is dead'. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E058",
+  "sig": "6b5849e9dc3c",
+  "summary": "Law 27 (Appeals): 'unless appealed to by the fielding side' becomes 'unless appealed to by a fielder'. Only a rewording; the rule is unchanged."
+ },
+ {
+  "event_id": "2008_2010_E059",
+  "sig": "0556664966f8",
+  "summary": "Law 27 (Appeals): the striker's-end umpire, not the bowler's-end umpire, now answers appeals for Hit wicket, Stumped and Run out at the wicket-keeper's end. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E060",
+  "sig": "daa650af10dc",
+  "summary": "Law 27 (Appeals): the withdrawal of an appeal is reworded (only with the consent of the umpire within whose jurisdiction the appeal falls). Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E061",
+  "sig": "f673b4e7b667",
+  "summary": "Law 28 (The wicket is down): the list of ways the wicket is put down is rewritten: by the ball, by the striker's bat if he is holding it (or any part of it he is holding), or, notwithstanding Law 6.8(a), by the bat falling after he has let go or by a part becoming detached; the wording on remaking the wicket is changed to 'by an umpire'. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E062",
+  "sig": "dacffe1b57f0",
+  "summary": "Law 29 (Batsman out of his ground): a new proviso says that a running batsman who has grounded part of his foot behind the popping crease and keeps running on is not out of his ground if he then loses contact with the ground completely (both foot and bat in the air) through his forward momentum. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E063",
+  "sig": "89d2b3cf0768",
+  "summary": "Law 29 (Batsman out of his ground): the clauses on whose ground is whose are reworded ('whichever batsman is nearer', 'a batsman who has a runner'), with a line break moved. The text shows only rewording; the new protection for a running batsman that the labels describe here is in the neighbouring change."
+ },
+ {
+  "event_id": "2008_2010_E065",
+  "sig": "68a037632445",
+  "summary": "Law 3 (The umpires): pre-match checks are restated (the boundary complies with Law 19, implements conform to Laws 5 onwards), and the ground, weather and light procedure changes: the captains lose the option to play on in unsuitable conditions, the umpires alone decide whether conditions are 'dangerous or unreasonable', and both terms are defined. Ground, weather and light is one of NZC's eight listed key changes for 2010, but no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E066",
+  "sig": "576b544ce5d4",
+  "summary": "Law 3 (The umpires): a sentence about the umpires acting on conditions regardless of any earlier decision by the captains to continue is removed, and a new 'Informing the umpires' rule says that wherever the umpires are to be told something by players, telling one umpire, who informs the other, is enough. Part of the simplified ground, weather and light procedure, one of NZC's listed 2010 key changes, but no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E067",
+  "sig": "50e5704e3e47",
+  "summary": "Law 3 (The umpires): 'the signals above ... shall be repeated to the scorers' becomes 'the bowler's end umpire shall repeat the signals above ... to the scorers'. Treated as a rewording, though it now names which umpire repeats the signals."
+ },
+ {
+  "event_id": "2008_2010_E068",
+  "sig": "ca564e47ef05",
+  "summary": "Law 3 (Signals): all signals are now made by the bowler's-end umpire except Short run, signalled by the umpire at the end where it happens; the bowler's-end umpire reports the final Short-run signal and number of runs to the scorers, and 'throughout the match' is added to the umpires' duty on scores. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E069",
+  "sig": "1660ccb89a18",
+  "summary": "Law 31 (Timed out): the 3-minute clock now starts after the fall of a wicket or the retirement of a batsman, unless Time has been called (previously the fall of a wicket only). Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E070",
+  "sig": "ac53a3836e28",
+  "summary": "Law 32 (Caught): the act of making a catch now starts when the ball in flight first touches any part of a fielder's person other than a protective helmet (previously when a fielder first handles the ball), and 'any member of the fielding side' becomes 'any fielder'. No source gives a reason; 2010 edition. The 2017 Code changed the treatment of catches off helmets again."
+ },
+ {
+  "event_id": "2008_2010_E071",
+  "sig": "7574aca1c077",
+  "summary": "Law 32 (Caught): the 'not grounded since first being struck' wording is revised, with real changes: a catch off an obstruction inside the boundary is fair only if the umpires had not designated it a boundary before the toss, the 'remains in play' wording after a ball touches a fielder's helmet is dropped (still not a fair catch), and a reference to Law 19.4 is added. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E072",
+  "sig": "0daed302a62d",
+  "summary": "Law 32 (Caught), no runs to be scored: penalty wording is tidied ('any runs for penalties awarded to either side shall stand') and a cross-reference updated, but it also changes when runs stop counting: 'from the instant of the completion of the catch' instead of 'from the instant of the catch'. No source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E073",
+  "sig": "8a8d9e3595de",
+  "summary": "Law 33 (Handled the ball): the offence of returning the ball to a fielder without consent now sits in this Law in full (with a hand not holding the bat, while the ball is in play), replacing a pointer to Law 37.4; 'consent of the opposing side' becomes 'consent of a fielder', and the runs-scored clause is restated. Made in the 4th edition of the 2000 Code (in force 1 October 2010); no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E074",
+  "sig": "557008e00d4f",
+  "summary": "Law 34 (Hit the ball twice): 'makes a second or subsequent stroke ... to any member of the fielding side' becomes 'strikes the ball a second or subsequent time ... to any fielder'. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E075",
+  "sig": "791843e20ae9",
+  "summary": "Law 34 (Hit the ball twice), ball lawfully struck more than once: the clauses are reworded ('a second or subsequent time', 'attempted to avoid being hit', 'Runs scored' for 'Runs permitted', 'shall be scored' for 'shall be allowed'), and the batting side 'shall be credited with' penalties. Whether the crediting of penalties actually changes has not been checked fully; no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E077",
+  "sig": "9803978fdf3b",
+  "summary": "Law 35 (Hit wicket): small tidying of the 'setting off for his first run' wording and of printing errors in the cross-references ('batsman' becomes 'striker' in the not-out clause). Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E078",
+  "sig": "bbcf4ae91506",
+  "summary": "Law 35 (Hit wicket): 'while he is trying to avoid a throw-in' becomes 'when he is trying to avoid a throw in'. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E079",
+  "sig": "5db42b2fbd47",
+  "summary": "Law 36 (L.B.W.): the condition on the point of impact is re-ordered (if the striker has made no genuine attempt to play the ball with his bat, impact may be between wicket and wicket or outside the line of off stump). Same rule; only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E080",
+  "sig": "bc5e00e426c5",
+  "summary": "Law 37 (Obstructing the field): 'obstructs or distracts the opposing side' becomes 'the fielding side', and the sentence now adds 'whether or not there is any disadvantage to the fielding side', which is a real change making clear the batsman can be out even without disadvantage. No source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E081",
+  "sig": "a17b6f514b6b",
+  "summary": "Law 38 (Run out): 'his wicket is fairly put down by the opposing side' becomes 'by the action of a fielder'. Treated as a rewording that leaves the rule as it was."
+ },
+ {
+  "event_id": "2008_2010_E082",
+  "sig": "35e4e312460f",
+  "summary": "Law 38 (Run out): the provision on a striker out of his ground when No ball has been called is restated, and it adds that the run in progress 'shall not be scored', a real change. No source gives a reason; 2010 edition."
+ },
+ {
+  "event_id": "2008_2010_E083",
+  "sig": "298744df0429",
+  "summary": "Law 39 (Stumped): 'except as in 3 below' is added, with real changes: a new defence that the striker is not out Stumped if he left his ground to avoid injury, and stumping now explicitly needs a delivered ball that is not a No ball and no attempted run. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ },
+ {
+  "event_id": "2008_2010_E084",
+  "sig": "20bfd79c45c8",
+  "summary": "Law 39 (Stumped): 'any part of his person or equipment' becomes 'any part of the wicket-keeper's person or equipment', and 'any member of the fielding side' becomes 'any fielder'. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E085",
+  "sig": "1be7afaad6e4",
+  "summary": "Law 39 (Stumped): 'liable to be out Run out' becomes 'may ... be out Run out', with an exception for Law 38.2(e). Treated as a rewording that leaves the rule as it was."
+ },
+ {
+  "event_id": "2008_2010_E086",
+  "sig": "0af6ad8e1079",
+  "summary": "Law 40 (The wicket-keeper): the keeper is 'the only fielder permitted to wear gloves and external leg guards' instead of 'the only member of the fielding side ...'. Only a change of term; the equipment rule is unchanged."
+ },
+ {
+  "event_id": "2008_2010_E087",
+  "sig": "b355bdf87512",
+  "summary": "Law 40 (The wicket-keeper): 'the umpire at the striker's end' becomes 'the striker's end umpire'. Only a rewording."
+ },
+ {
+  "event_id": "2008_2010_E088",
+  "sig": "9a48b75e29be",
+  "summary": "Law 40 (The wicket-keeper): for wilful interference by the keeper, 'the umpire concerned considers' becomes 'either umpire considers', and Law 42.4 'shall also apply' (previously 'shall apply'). So either umpire, not only the one concerned, may now judge the interference wilful; no source gives a reason."
+ },
+ {
+  "event_id": "2008_2010_E089",
+  "sig": "7c9268f5c3ac",
+  "summary": "Law 41 (The fielder): 'No member of the fielding side other than the wicket-keeper' becomes 'No fielder other than the wicket-keeper', with other rewording ('striker's end umpire'). There are real changes too: after illegal fielding, completed runs (plus the run in progress if the batsmen had crossed) are now credited and any No ball or Wide penalty stands, and when the ball hits a fielding side's helmet on the ground, completed runs are scored and the 5 penalty runs are added to any No ball or Wide penalty. The rewording hides real rule changes, found by comparing the texts; no source gives a reason for them (2010 edition)."
+ }
+]

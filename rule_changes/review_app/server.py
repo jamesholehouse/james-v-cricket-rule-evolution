@@ -69,7 +69,7 @@ def summary(r, v):
     vd = v.get(r["event_id"])
     return dict(event_id=r["event_id"], pair=r["pair"], law=r["law_title"] or r["canonical_law"], law_from=r["law_from"], law_to=r["law_to"],
                 category=r["category"], subtype=r["subtype"], confidence=r["confidence"], basis=r["basis"], n=r["n_records"],
-                what=r["what_changed"][:140], semantic=r["semantic_only"], scope=r["scope_change"], edition_issue=r["source_edition_issue"],
+                what=r["what_changed"][:140], summary=(r.get("summary") or "")[:170], semantic=r["semantic_only"], scope=r["scope_change"], edition_issue=r["source_edition_issue"],
                 substantive=r["substantive_change"], integrity=r["integrity"], status=vd["status"] if vd else "unreviewed")
 
 
@@ -217,6 +217,13 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/meta":
             return self.send(200, dict(pairs=sorted({r["pair"] for r in LABELS}, key=lambda p: int(p.split("_")[0])),
                                        categories=sorted({r["category"] for r in LABELS}), statuses=("unreviewed",) + STATUSES))
+        if u.path.startswith("/img/rk/"):
+            try:
+                n = int(u.path.rsplit("/", 1)[1]) + 29          # book page p is scan image p+29 (pp.66-87 = image00095-image00116)
+                f = HERE.parents[1] / "the_laws_of_cricket_rait_kerr_1950" / f"image{n:05d}.jpg"
+                return self.send(200, f.read_bytes(), "image/jpeg") if f.exists() else self.send(404, {"error": "no such page"})
+            except ValueError:
+                return self.send(404, {"error": "bad page"})
         if u.path == "/api/law":
             if q.get("id") not in BY_ID:
                 return self.send(404, {"error": "no such event"})

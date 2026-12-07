@@ -1,0 +1,82 @@
+<title>Cricket Rule Trees</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+/* Layout: aspect and edition pickers on top; labelled outline tree left, "what changed and why" right; one column on a phone. */
+:root{--bg:#f5f6f1;--card:#fdfdfb;--ink:#1c201b;--ink2:#566055;--line:#d6dacf;--accent:#2f6b45;--new:#b8501a;--newbg:#fbe9dd;--mod:#1f5f9e;--modbg:#e2eefa;--gone:#8a3434;--gonebg:#f6e3e3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121512;--card:#1a1f1a;--ink:#e8ece5;--ink2:#a3ada1;--line:#333b33;--accent:#85c79b;--new:#f2a470;--newbg:#3a2517;--mod:#8cc0f0;--modbg:#182b3d;--gone:#eb9a9a;--gonebg:#391d1d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121512;--card:#1a1f1a;--ink:#e8ece5;--ink2:#a3ada1;--line:#333b33;--accent:#85c79b;--new:#f2a470;--newbg:#3a2517;--mod:#8cc0f0;--modbg:#182b3d;--gone:#eb9a9a;--gonebg:#391d1d;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.45;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;margin:0;text-wrap:balance}h1{font-size:1.6rem}h2{font-size:1.05rem}
+.sub{color:var(--ink2);max-width:70ch;margin:4px 0 14px}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;align-items:center}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#eds button{font-variant-numeric:tabular-nums;font-size:.85rem}#eds button.unrel{border-style:dashed}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;min-width:0}
+ul{list-style:none;margin:0;padding:0}ul ul{margin-left:9px;border-left:1px solid var(--line);padding-left:12px}
+li{margin-top:5px}
+.node{display:block;width:100%;text-align:left;border:1px solid transparent;background:transparent;padding:3px 7px}
+.node:hover{border-color:var(--line)}.node.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.concept>.t{font-weight:600}.root>.t{font-family:"Space Grotesk",system-ui,sans-serif;font-size:1.05rem}
+.d{display:block;color:var(--ink2);font-size:.82rem}
+.tag{display:inline-block;font-size:.68rem;font-weight:600;border-radius:4px;padding:0 5px;margin-left:6px;text-transform:uppercase;letter-spacing:.05em}
+.new{color:var(--new);background:var(--newbg)}.mod{color:var(--mod);background:var(--modbg)}.gone{color:var(--gone);background:var(--gonebg)}
+.chg{border-top:1px solid var(--line);padding:10px 0}.chg h3{font-size:.95rem}
+.chg p{margin:5px 0 0}.k{color:var(--ink2);font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;font-weight:600;display:block}
+blockquote{margin:8px 0;padding:8px 10px;background:var(--bg);border-radius:6px;font-size:.9rem}
+.small{font-size:.8rem;color:var(--ink2)}
+</style>
+<h1>Cricket Rule Trees</h1>
+<p class="sub">Each tree organises one aspect's rules by what they are about, not by where they are printed. Step through the editions where something changed; pick any node to see its wording and history. Dashed edition buttons are unreliable printings.</p>
+<div class="row" id="asp" role="group" aria-label="Aspect"></div>
+<div class="row"><button id="prev">Previous</button><button id="next">Next</button><span class="small" id="count"></span></div>
+<div class="row" id="eds" role="group" aria-label="Edition"></div>
+<div class="cols"><section class="panel"><h2 id="th">Tree</h2><div id="tree">Loading the trees…</div></section><section class="panel" id="side"></section></div>
+<script>
+let D,A,ei=0,sel=null;
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const TAG={add:["new","new"],modify:["mod","reworded"],move:["mod","moved"],reparent:["mod","re-parented"],merge:["mod","merged"],split:["mod","split"],remove:["gone","removed"]};
+const BASIS={stated:"a source states this",inferred:"my inference from the text",conjecture:"conjecture",attributed:"attributed by a source",derived:"read off the text itself",none:"not known"};
+function chg(c,withYear){
+  const [yr,nid,type,what,eff,basis,evid,ids,notes]=c,n=A.nodes[nid];
+  const why=ids.map(i=>D.events[i]).filter(Boolean).filter((e,i,a)=>a.findIndex(x=>x[3]===e[3])===i);
+  const cites=[...new Set((evid.match(/\bS\d+(?:-\d+)?\b/g)||[]))].map(s=>s+": "+(D.sources[s]||"unregistered source"));
+  return `<div class="chg"><h3>${withYear?yr+": ":""}${esc(n[0])} <span class="tag ${TAG[type][0]}">${TAG[type][1]}</span></h3>
+  <p><span class="k">What changed</span>${esc(what)}</p>
+  ${basis!=="none"?`<p><span class="k">What it meant in play (${BASIS[basis]||basis})</span>${esc(eff)}</p>`:""}
+  ${why.map(e=>`<p><span class="k">Why: ${esc(e[0].replace(/_/g," ").toLowerCase())} (${BASIS[e[2]]||esc(e[2])}) · label for the whole Law change</span>${esc(e[3])}</p>`).join("")}
+  ${cites.length?`<p class="small">${esc(cites.join(" · "))}</p>`:""}</div>`;
+}
+function draw(){
+  const e=A.editions[ei],rows=A.trees[e]||[],here=A.changes.filter(c=>c[0]===e),by={};
+  rows.forEach(r=>(by[r[1]]=by[r[1]]||[]).push(r));
+  const node=r=>{const [id,,,loc]=r,[label,kind,desc]=A.nodes[id];
+    const tags=[...new Set(here.filter(c=>c[1]===id).map(c=>c[2]))].map(t=>`<span class="tag ${TAG[t][0]}">${TAG[t][1]}</span>`).join("");
+    return `<li><button class="node ${kind} ${sel===id?"sel":""}" data-id="${id}"><span class="t">${esc(label)}</span>${tags}${kind!=="concept"?`<span class="d">${esc(desc)}${loc?" ["+esc(loc)+"]":""}</span>`:""}</button>${by[id]?`<ul>${by[id].map(node).join("")}</ul>`:""}</li>`};
+  const roots=rows.filter(r=>!r[1]);
+  const gone=here.filter(c=>c[2]==="remove"&&!rows.some(r=>r[0]===c[1]));
+  $("th").textContent=`${A.name} rules in ${e}`;
+  $("tree").innerHTML=`<ul>${roots.map(node).join("")}</ul>`+(gone.length?`<p class="k" style="margin-top:14px">Gone since the previous edition</p><ul>${gone.map(c=>`<li><button class="node ${sel===c[1]?"sel":""}" data-id="${c[1]}"><span class="t"><s>${esc(A.nodes[c[1]][0])}</s></span><span class="tag gone">removed</span></button></li>`).join("")}</ul>`:"");
+  let h;
+  if(sel){const r=rows.find(x=>x[0]===sel),n=A.nodes[sel],hist=A.changes.filter(c=>c[1]===sel);
+    h=`<button id="back">Back to all changes in ${e}</button><h2 style="margin-top:10px">${esc(n[0])}</h2><p>${esc(n[2])}</p>${r&&r[4]?`<blockquote>“${esc(r[4])}”<br><span class="small">${e}, ${esc(r[3])}</span></blockquote>`:""}<p class="k">History of this node</p>${hist.map(c=>chg(c,true)).join("")||"<p>No recorded change.</p>"}`}
+  else{const real=here.filter(c=>A.nodes[c[1]][1]!=="concept");
+    h=`<h2>What changed in ${e}, and why</h2>${A.unreliable.includes(e)?'<p class="small">This edition is an unreliable printing; differences may be the printer\'s, not the lawmaker\'s.</p>':""}${real.map(c=>chg(c,false)).join("")||"<p>First appearance of the tree; no earlier edition to compare.</p>"}`}
+  $("side").innerHTML=h;
+  [...$("eds").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===ei));
+  [...$("asp").children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.a===A.id));
+  const n=rows.length,p=rows.filter(r=>A.nodes[r[0]][1]==="provision").length;
+  $("count").textContent=`${p} rules, ${n} nodes · edition ${ei+1} of ${A.editions.length} with changes`;
+}
+function pick(id){A=D.aspects.find(a=>a.id===id);ei=0;sel=null;$("eds").innerHTML=A.editions.map((e,i)=>`<button data-i="${i}" class="${A.unreliable.includes(e)?"unrel":""}">${e}</button>`).join("");draw()}
+function go(i){ei=Math.max(0,Math.min(A.editions.length-1,i));if(sel&&!(A.trees[A.editions[ei]]||[]).some(r=>r[0]===sel))sel=null;draw()}
+document.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b||!D)return;
+  if(b.dataset.a)pick(b.dataset.a);else if(b.dataset.i)go(+b.dataset.i);else if(b.dataset.id){sel=b.dataset.id;draw()}
+  else if(b.id==="back"){sel=null;draw()}else if(b.id==="prev")go(ei-1);else if(b.id==="next")go(ei+1)});
+document.addEventListener("keydown",ev=>{if(!D)return;if(ev.key==="ArrowLeft")go(ei-1);if(ev.key==="ArrowRight")go(ei+1)});
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;$("asp").innerHTML=d.aspects.map(a=>`<button data-a="${a.id}">${a.name}</button>`).join("");pick("lbw")}).catch(()=>{$("tree").textContent="The tree data did not load. Reload the page."});
+</script>

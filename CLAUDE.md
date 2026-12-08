@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+**Read `HANDOFF.md` first** for the current state of the work (2026-12-08).
+
 ## Project
 
 Data, scripts and figures for the manuscript *"Three Centuries of the Laws of
@@ -111,4 +113,4 @@ the repo root; `rule_changes/scripts/run_pipeline.sh` rebuilds everything downst
 - Dataset edition labels are not exact printing dates; some rule changes appear one edition late. The "1952" text is a genuine 2nd-edition
   printing (the 1954 amendments first appear in 1962); ACS pages show amended text with originals inset, so they do not confirm a dated wording alone.
 - Opus verification reports A-E are in `rule_changes/verification/`; their findings were applied (see `rule_changes/CONTINUATION.md`).
-- Nothing in this sub-project is committed yet; labels are unreviewed.
+- The sub-project is committed and pushed; labels are mostly unreviewed. Current state and next steps: `HANDOFF.md`.

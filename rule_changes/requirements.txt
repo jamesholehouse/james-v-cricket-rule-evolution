@@ -1,0 +1,10 @@
+# Dependencies for rule_changes/ (separate from the manuscript requirements at the repo root)
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+rapidfuzz
+openpyxl
+scikit-learn
+PyYAML

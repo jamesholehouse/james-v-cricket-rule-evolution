@@ -28,10 +28,10 @@ An event that does two things carries `form_secondary` / `driver_secondary` (e.g
 The older single category/subtype scheme (v0.4) is archived in `legacy_v0.4/` with an explainer. The hand-written label modules (`labels/p*, n*, q*`) still use the v0.4 vocabulary as their input; `scripts/_taxonomy_v1.py` is the single place that maps it to the axes.
 
 ## Label distribution (1,506 events)
-- Form: not_a_change 620, rule_content 597, restructure 149, wording 140.
-- Driver: N/A 620, editorial 460, unknown 304, on_field_play 56, rule_interaction 55, economic 6, external 5. Among the 597 `rule_content` events: unknown 304, editorial 171, on_field_play 56, rule_interaction 55, economic 6, external 5.
-- Origin: N/A 620, endogenous_rulebook 511, unknown 336, endogenous_play 28, exogenous 11. Caution: most endogenous_rulebook events are editing; filter on `form = rule_content` to study rules responding to rules (222 events). 32 events have an `unknown` origin only because the driver subtype needs a human decision.
-- Basis: derived 800, inferred 374, none 240, stated 86, attributed 3, conjecture 3. Confidence: high 790, medium 494, low 222. `basis = stated` means a registered source states the cause of that specific change.
+- Form: not_a_change 621, rule_content 588, restructure 150, wording 147.
+- Driver: N/A 621, editorial 523, rule_interaction 156, on_field_play 146, external 44, economic 10, unknown 6. Among the 588 `rule_content` events: editorial 227, rule_interaction 155, on_field_play 146, external 44, economic 10, unknown 6.
+- Origin: endogenous_rulebook 675, N/A 621, endogenous_play 147, exogenous 37, unknown 26. Caution: most endogenous_rulebook events are editing; filter on `form = rule_content` (origin there: endogenous_rulebook 378, endogenous_play 147, exogenous 37, unknown 26) to study rules responding to something.
+- Basis: derived 799, inferred 608, stated 88, none 5, attributed 3, conjecture 3. Confidence: high 767, medium 412, low 327. `basis = stated` means a registered source states the cause of that specific change. Among `rule_content` events, 182 carry a batch label drafted by Claude (`inferred_batch_*`, not individually reviewed) and 108 the owner's own judgement (`owner_*`).
 - Flags: 140 semantic-only (= form wording), 11 scope-change, 98 source-edition issues. 948 events are pre-1947 (913 hand-labelled, 35 mechanical).
 - Rule: no causal claim without a registered source; where none states a cause the event has driver `unknown` with basis `none`.
 - Wording events that also reorganise text count as `restructure` (or `rule_content`), so 140 not the 145 semantic-only rows of v0.4.

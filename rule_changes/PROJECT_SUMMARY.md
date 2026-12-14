@@ -161,6 +161,19 @@ suspect events, causal core only); and which labels are trusted (owner-labelled 
   and to 0.44 [0.02, 0.86] when only medium or high confidence events are kept. For play-driven and exogenous changes separately the intervals include zero in those two scenarios.
 - **Not covered by this analysis:** the form definition (is a rewording that might change officiating `rule_content`?) cannot be varied mechanically, because it depends on judgement per event; it needs a second coder on a sample.
 
+### 4.7 Rules that respond to novel or unlegislated situations
+`scripts/22_novel_situations.py` -> `figures/forces/f11_novel_situations.{png,pdf}`, `data/final/novel_situations_by_era.csv`, `novel_situations_fits.csv`. Three cumulative tiers of driver subtype (editable in the script):
+**A** (core) gap_filling, single_incident, recurring_situation; **B** adds new player behaviour (bowling_innovation, tactic_abuse, equipment_exploit); **C** adds new outside conditions (equipment_manufacture, medical_safety, dress_fashion).
+Considered and left out: legislated_practice (already addressed by the Laws), consequential and conflict_resolution (arise inside the rulebook), fairness_spirit, avoid_draws and bowler_batsman_balance (norms or feedback, not new situations).
+![novel situations](figures/forces/f11_novel_situations.png)
+- **Fraction of rule change (rule-content events).** Tier A 67 of 588 (11%); B 93 (16%); C 111 (19%). Of the 146 additions (new Laws or provisions), 18 (12%) are tier A. Composition of tier A: gap_filling 52, recurring_situation 12, single_incident 3.
+  Documented single incidents are rare; `gap_filling` is 78% of tier A and 39 of those 52 are batch labels where gap filling was applied as the default for a new ruling on a case the old text left open (a convention, see section 3).
+- **By era.** Tier A share: 11% (1745-1830), 5%, 2% (1885-1932), 14%, 19%, 15% (2001-2020). This rise is **largely a labelling artefact**: 78 of the 89 events in 1885-1932 carry labels mapped from the older v0.4 scheme, which had no gap_filling. Among events labelled under v1.0 only
+  (owner or batch labels) the tier A share is roughly flat: 18%, 16%, 18%, 25%, 22%, 22%. The defensible statement is that about 15-25% of rule change in the comparably labelled sample responds to novel or unlegislated situations, with no clear trend.
+- **Growth with matches played (1877 on, 26 gaps).** Cumulative tier A changes scale as matches^0.79, B 0.77, C 0.82, against 0.67 for all rule-content changes. But in the comparably labelled subset tier A scales as 0.78 against 0.91 for all events, so there is no robust evidence that novel-situation rules grow faster or slower than other change.
+  Per match played the rate of tier A changes falls as matches^-0.62 [-0.99, -0.25] (non-A: -0.81 [-1.02, -0.60]; Poisson, exposure = matches in the gap); the intervals overlap. Against rulebook size, tier A's exponent is 1.08 [0.45, 1.71] against 0.69 [0.37, 1.00] for the rest.
+- **Reading.** The number of novel-situation rules keeps growing with matches played but at a falling rate per match (about matches^-0.6), the same qualitative pattern as for all rule change. To say more, the pre-1947 events need relabelling under v1.0 (a second pass over the 298 mapped rule-content labels) so that the tiers are comparable across eras.
+
 ## 5. How this supports the three goals
 1. **Evolution in detail:** the event table, the era/gap tables and the figures in 4.1, on both axes; the aspect trees in 4.4.
 2. **Forces and origins:** the taxonomy (section 3), the origin and driver figures (4.2), the density-by-origin fits (4.3), and the era hazard table for the agent-based model.

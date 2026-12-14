@@ -143,6 +143,24 @@ Rulebook size grows exponentially in time and as a sublinear power law in matche
 (punctuated); trees get deeper and show phase transitions (branching around 1939); interdependency networks show falling Gini of in-strength and rising reciprocity, clustering and modularity; central Laws shift from gameplay to officiating.
 This sub-project reproduces the size scaling independently from the processed texts (f6a, b).
 
+### 4.6 Sensitivity of the headline results to our definitions
+`scripts/21_sensitivity.py` changes one convention at a time (19 scenarios besides the baseline) and recomputes the headline quantities
+(`data/final/sensitivity_scenarios.csv`, `figures/forces/f10_sensitivity.png`). Scenario groups: how origin is derived from the driver (ground and pitch,
+fairness and spirit, authority transfers, the three subtypes whose origin is unknown, economic drivers, medical safety, gap filling, consequential and
+conflict resolution, and best/worst cases for the unknown origins); which events count as rule content (drop rewordings and relocations, drop recodification gaps, drop
+suspect events, causal core only); and which labels are trusted (owner-labelled or stated-cause events only, drop Claude's batch labels, confidence medium or high).
+![sensitivity](figures/forces/f10_sensitivity.png)
+- **Robust:** play-driven changes outnumber exogenous ones in every scenario (ratio 2.3 to 6.1; baseline 4.0). The exogenous share of rule-content events stays between 3.5% and 11.4% (18.5% only when
+  restricted to the causal core by construction). Random misclassification of the batch labels barely matters (even flipping half of them at random moves the shares by about 2 points at most: `sensitivity_noise.csv`);
+  the risk is systematic conventions, not random error.
+- **Moderately sensitive:** the play share ranges from 13.5% to 42.7% (16% if `fairness_spirit` is not counted as endogenous play; 34% if `gap_filling` is attributed to play; 43% in the trusted subset).
+  The exogenous share moves from 4.6% (ground and pitch all endogenous) to 9.3% (ground and pitch all exogenous) of known-origin events.
+- **Fragile:** the claim that most change is rulebook-internal (baseline 64%). It falls to 47% if `consequential` and `conflict_resolution` events are treated as origin unknown, and to 41% in the trusted subset
+  (owner-labelled or stated-cause events, which over-represent causal changes); it rises to 77% among medium or high confidence events. The majority claim depends on trusting the editorial and rule-interaction labels.
+- **Density dependence:** the exponent of the rate of rule change on rulebook size is positive in every scenario but roughly halves, 0.73 [0.40, 1.05] to 0.41 [0.04, 0.78], when recodification gaps are dropped
+  and to 0.44 [0.02, 0.86] when only medium or high confidence events are kept. For play-driven and exogenous changes separately the intervals include zero in those two scenarios.
+- **Not covered by this analysis:** the form definition (is a rewording that might change officiating `rule_content`?) cannot be varied mechanically, because it depends on judgement per event; it needs a second coder on a sample.
+
 ## 5. How this supports the three goals
 1. **Evolution in detail:** the event table, the era/gap tables and the figures in 4.1, on both axes; the aspect trees in 4.4.
 2. **Forces and origins:** the taxonomy (section 3), the origin and driver figures (4.2), the density-by-origin fits (4.3), and the era hazard table for the agent-based model.

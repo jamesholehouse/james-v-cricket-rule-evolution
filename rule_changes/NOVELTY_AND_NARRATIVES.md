@@ -59,6 +59,7 @@ Each narrative lists the evidence, the figure, and what would weaken it.
 ### 3.1 "The Laws are mostly maintained from the inside" [depends on labels]
 - 64% of rule-content changes are endogenous to the rulebook, 25% respond to play, 6% to outside forces.
 - Figures: `figures/forces/f1_origin_through_time.png`, `f3_driver_subtypes.png`.
+- Sensitivity (`PROJECT_SUMMARY.md` 4.6): the majority claim is the most fragile result. Rulebook-internal share is 64% at baseline, 47% if consequential and conflict-resolution events are treated as unknown origin, and 41% in the trusted subset of owner-labelled or stated-cause events. Present it as "about half to two thirds", not as a firm majority.
 - Weakens it: the rulebook share is dominated by `clarification_umpire_workability`, `consequential` and `codification_definition`, whose cause is
   often the act of rewriting itself (2000, 2008-10, 2017 recodifications). Counting events rather than rules inflates recodification years.
 - Defensible form of the claim: whatever the rulebook-internal share, play-driven changes outnumber outside forces about four to one (147 to 37).
@@ -68,7 +69,7 @@ Each narrative lists the evidence, the figure, and what would weaken it.
 - Exogenous causes are specific and enumerable: ground and weather (11), equipment manufacture (10), medical safety (6), time saving (5), betting (4), dress (1).
 - The exogenous share is not rising monotonically (1800-49: 12%, 1850-1949: 2-3%, 1980-99: 14%, 2000-19: 7%), so there is no simple trend toward more outside influence.
 - Weakens it: whether the pitch is part of the game was a judgement call (decided 2026-12-13: ground and pitch counts as endogenous except rain and wet-ground cases);
-  alternative conventions shift about 15 events from play to exogenous. A sensitivity table should be reported.
+  alternative conventions shift about 15 events from play to exogenous (share of known-origin changes that are exogenous: 4.6% to 9.3%; see the sensitivity analysis).
 
 ### 3.3 "Rule change scales with the size of the rulebook, but births do not" [partly solid]
 - Poisson regressions with the gap length as exposure (`data/final/forces_fits.csv`, `figures/forces/f5_density_by_origin.png`): rule-content changes per year rise with the
@@ -108,6 +109,6 @@ persistence of provisions across recodifications, and the driver and origin labe
 
 ## 5. Things to do before the claims can be firm
 - Human review of the 182 batch-labelled rule-content events (`axes_label_source = inferred_batch_*`); the sample of 8 the owner checked agreed.
-- A sensitivity table for the origin conventions (ground and pitch; fairness and spirit; authority transfers).
+- Done (first version): sensitivity of the origin shares to 20 definitional scenarios (`scripts/21_sensitivity.py`). Still to do: per-era sensitivity, the form definition (needs the second coder), and the choice of which scenarios the owner wants reported.
 - A second coder on a random sample, to give an agreement figure.
 - A related-work search beyond the notes in this repository.

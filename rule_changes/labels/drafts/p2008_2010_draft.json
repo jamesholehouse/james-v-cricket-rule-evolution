@@ -1,0 +1,435 @@
+{
+ "pair": "2008_2010",
+ "basis": "inferred",
+ "confidence": "low",
+ "proposals": {
+  "E004": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E010": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E011": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E015": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E018": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E019": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E020": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E024": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E025": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E026": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E028": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E029": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E030": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E033": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E037": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E038": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E039": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E040": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E043": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E044": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E045": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E046": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E049": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E050": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E053": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E055": [
+   "on_field_play",
+   "bowler_batsman_balance"
+  ],
+  "E056": [
+   "editorial",
+   "renumbering"
+  ],
+  "E057": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E059": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E061": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E062": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E063": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E065": [
+   "external",
+   "medical_safety"
+  ],
+  "E066": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E068": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E071": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E072": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E073": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E075": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E082": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E083": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "E088": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E089": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E090": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E091": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E092": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E093": [
+   "on_field_play",
+   "bowler_batsman_balance"
+  ],
+  "E094": [
+   "editorial",
+   "clarification_umpire_workability"
+  ]
+ },
+ "heldout_predictions": {
+  "E012": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E052": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E069": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E070": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E080": [
+   "on_field_play",
+   "fairness_spirit"
+  ]
+ },
+ "status": "draft, not applied",
+ "proposals_v2": {
+  "E004": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E010": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E011": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E015": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E018": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E019": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E020": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E024": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E025": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E026": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E028": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E029": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E030": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E033": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E037": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E038": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E039": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E040": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E043": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E044": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E045": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E046": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E049": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E050": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E053": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E055": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E056": [
+   "editorial",
+   "renumbering"
+  ],
+  "E057": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E059": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E061": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E062": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E063": [
+   "editorial",
+   "wording"
+  ],
+  "E065": [
+   "external",
+   "medical_safety"
+  ],
+  "E066": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E068": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E071": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E072": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E073": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E075": [
+   "editorial",
+   "wording"
+  ],
+  "E082": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E083": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E088": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E089": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E090": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E091": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E092": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E093": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E094": [
+   "editorial",
+   "clarification_umpire_workability"
+  ]
+ },
+ "form_changes": {
+  "E004": [
+   "wording",
+   "terminology"
+  ],
+  "E056": [
+   "wording",
+   "minor_rewording"
+  ],
+  "E063": [
+   "wording",
+   "minor_rewording"
+  ],
+  "E075": [
+   "wording",
+   "minor_rewording"
+  ]
+ },
+ "note": "v2 after test-set review 2026-12-12; draft v1 kept under proposals"
+}

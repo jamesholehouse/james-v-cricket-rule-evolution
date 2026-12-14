@@ -1,0 +1,47 @@
+{
+ "proposals": {
+  "1910_1911_E003": [
+   "on_field_play",
+   "legislated_practice"
+  ],
+  "1911_1913_E006": [
+   "editorial",
+   "consolidation"
+  ],
+  "1920_1923_E035": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "1923_1932_E002": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "1923_1932_E029": [
+   "editorial",
+   "drafting_omission"
+  ]
+ },
+ "heldout_predictions": {
+  "1911_1913_E008": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "1911_1913_E013": [
+   "rule_interaction",
+   "conflict_resolution"
+  ],
+  "1923_1932_E009": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "1923_1932_E022": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "1923_1932_E039": [
+   "external",
+   "ground_and_pitch"
+  ]
+ },
+ "status": "draft, not applied"
+}

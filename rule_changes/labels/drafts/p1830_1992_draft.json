@@ -1,0 +1,130 @@
+{
+ "pairs": [
+  "1830_1835",
+  "1952_1962",
+  "1980_1992"
+ ],
+ "proposals": {
+  "1830_1835": {
+   "E017": [
+    "rule_interaction",
+    "gap_filling"
+   ],
+   "E030": [
+    "on_field_play",
+    "legislated_practice"
+   ],
+   "E033": [
+    "on_field_play",
+    "legislated_practice"
+   ],
+   "E035": [
+    "on_field_play",
+    "fairness_spirit"
+   ],
+   "E037": [
+    "economic",
+    "time_saving"
+   ],
+   "E048": [
+    "editorial",
+    "clarification_umpire_workability"
+   ],
+   "E049": [
+    "editorial",
+    "clarification_umpire_workability"
+   ],
+   "E051": [
+    "on_field_play",
+    "legislated_practice"
+   ],
+   "E055": [
+    "external",
+    "ground_and_pitch"
+   ]
+  },
+  "1952_1962": {
+   "E001": [
+    "external",
+    "ground_and_pitch"
+   ],
+   "E003": [
+    "rule_interaction",
+    "consequential"
+   ],
+   "E004": [
+    "rule_interaction",
+    "gap_filling"
+   ],
+   "E005": [
+    "on_field_play",
+    "tactic_abuse"
+   ],
+   "E008": [
+    "rule_interaction",
+    "gap_filling"
+   ],
+   "E016": [
+    "on_field_play",
+    "tactic_abuse"
+   ],
+   "E018": [
+    "on_field_play",
+    "fairness_spirit"
+   ]
+  },
+  "1980_1992": {
+   "E001": [
+    "on_field_play",
+    "fairness_spirit"
+   ],
+   "E003": [
+    "editorial",
+    "clarification_umpire_workability"
+   ],
+   "E005": [
+    "on_field_play",
+    "fairness_spirit"
+   ],
+   "E008": [
+    "rule_interaction",
+    "consequential"
+   ],
+   "E015": [
+    "rule_interaction",
+    "consequential"
+   ]
+  }
+ },
+ "heldout_predictions": {
+  "1830_1835_E025": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "1830_1835_E057": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "1952_1962_E002": [
+   "on_field_play",
+   "avoid_draws"
+  ],
+  "1952_1962_E017": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "1980_1992_E006": [
+   "external",
+   "medical_safety"
+  ],
+  "1980_1992_E016": [
+   "on_field_play",
+   "fairness_spirit"
+  ]
+ },
+ "hard_pile": {
+  "1980_1992_E009": "two single-word differences that look like printing slips; no independent 1992 copy to check; may be not_a_change",
+  "1980_1992_E012": "LBW full-pitch condition dropped; research candidate"
+ },
+ "status": "applied 2026-12-13 except 1980_1992_E016 (owner query on quality_of_play)"
+}

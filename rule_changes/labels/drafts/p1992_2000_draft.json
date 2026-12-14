@@ -1,0 +1,131 @@
+{
+ "pair": "1992_2000",
+ "basis": "inferred",
+ "confidence": "low",
+ "proposals": {
+  "E004": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E005": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E006": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E009": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E011": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E012": [
+   "editorial",
+   "consolidation"
+  ],
+  "E016": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E017": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E018": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E019": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E020": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E024": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E025": [
+   "on_field_play",
+   "bowler_batsman_balance"
+  ],
+  "E033": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E036": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E038": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E042": [
+   "rule_interaction",
+   "consequential"
+  ],
+  "E052": [
+   "external",
+   "equipment_manufacture"
+  ],
+  "E053": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E055": [
+   "external",
+   "equipment_manufacture"
+  ],
+  "E056": [
+   "editorial",
+   "codification_definition"
+  ]
+ },
+ "form_changes": {
+  "E053": [
+   "wording",
+   "clarifying_rewrite"
+  ]
+ },
+ "heldout_predictions": {
+  "E007": [
+   "economic",
+   "time_saving"
+  ],
+  "E014": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E022": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E037": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "E047": [
+   "on_field_play",
+   "legislated_practice"
+  ]
+ },
+ "pending": {
+  "E048": "mirrors E047 (keeper-only gloves); apply with the owner label for E047"
+ },
+ "secondary_noted": {
+  "E014": "editorial/reorganisation (own Law)",
+  "E049": "on_field_play/tactic_abuse"
+ },
+ "E049": [
+  "editorial",
+  "consolidation"
+ ],
+ "status": "draft, not applied"
+}

@@ -1,0 +1,171 @@
+{
+ "pair": "1968_1980",
+ "basis": "inferred",
+ "confidence": "low",
+ "proposals": {
+  "E002": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E003": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E005": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E008": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E013": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E015": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E016": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E019": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E020": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E029": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E030": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E032": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E047": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E050": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E053": [
+   "on_field_play",
+   "legislated_practice"
+  ],
+  "E063": [
+   "editorial",
+   "clarification_umpire_workability"
+  ]
+ },
+ "heldout_predictions": {
+  "E009": [
+   "on_field_play",
+   "legislated_practice"
+  ],
+  "E017": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E036": [
+   "external",
+   "medical_safety"
+  ],
+  "E056": [
+   "on_field_play",
+   "tactic_abuse"
+  ],
+  "E062": [
+   "external",
+   "ground_and_pitch"
+  ]
+ },
+ "research_or_hard_pile": [
+  "E014",
+  "E028",
+  "E041",
+  "E043",
+  "E054",
+  "E060",
+  "E061"
+ ],
+ "note": "E005: the 1980 Code text itself says the outfield mowing rule is so that conditions are as similar as possible for both sides (Law 10.3(d)); not in 1968. Possible stated/fairness reading; owner to decide.",
+ "status": "draft, not applied",
+ "proposals_v2": {
+  "E002": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E003": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E005": [
+   "external",
+   "ground_and_pitch"
+  ],
+  "E008": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E013": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E015": [
+   "rule_interaction",
+   "gap_filling"
+  ],
+  "E016": [
+   "editorial",
+   "codification_definition"
+  ],
+  "E019": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E020": [
+   "on_field_play",
+   "recurring_situation"
+  ],
+  "E029": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "E030": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "E032": [
+   "editorial",
+   "clarification_umpire_workability"
+  ],
+  "E047": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "E050": [
+   "on_field_play",
+   "fairness_spirit"
+  ],
+  "E053": [
+   "on_field_play",
+   "legislated_practice"
+  ],
+  "E063": [
+   "on_field_play",
+   "fairness_spirit"
+  ]
+ },
+ "note2": "v2 after test-set review: fairness_spirit used more; E005 option A (external/ground_and_pitch) confirmed; E014, E060 no cause found (stay unknown); E054 pending owner."
+}

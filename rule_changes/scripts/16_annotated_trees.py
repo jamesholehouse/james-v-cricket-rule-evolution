@@ -1,6 +1,6 @@
 """16_annotated_trees.py - annotated PDF of the evolved rule tree for the no-ball, follow-on, wide-ball and declaration aspects.
 Same design as script 15 (L.B.W.), but box labels are the node labels and descriptions in data/aspects/<a>/nodes.csv, and the numbered reasons are
-the cause labels (category ENJOYMENT, NOVEL_EVENT, ECONOMY or EXTERNAL_FORCE) of the change events that added or modified the node."""
+the cause labels (driver on_field_play, rule_interaction, economic or external) of the change events that added or modified the node."""
 import re
 import textwrap
 from pathlib import Path
@@ -15,7 +15,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 plt.rcParams.update({"font.family": "DejaVu Sans", "pdf.fonttype": 42})
 ev = pd.read_csv(ROOT / "data/categories/event_labels_all.csv").drop_duplicates("event_id").set_index("event_id")
-CAUSAL = {"ENJOYMENT": "balance and enjoyment", "NOVEL_EVENT": "new event or tactic", "ECONOMY": "economy", "EXTERNAL_FORCE": "external force"}
+CAUSAL = {"on_field_play": "play on the field", "rule_interaction": "knock-on from another rule", "economic": "economy", "external": "external force"}
 ERAS = [(0, "1752-1788", "#7f3b08"), (1789, "1803-1857", "#c66a0a"), (1858, "1884-1900", "#a8323e"), (1901, "1902-1932", "#d9a400"),
         (1933, "1939-1968", "#2f8f46"), (1969, "1980-1992", "#2a68c8"), (1993, "2000-2019", "#7b3fb0")]
 era = lambda y: [c for s, _, c in ERAS if y >= s][-1]
@@ -47,11 +47,11 @@ def build(a, name, title, unreliable):
         if n.kind[r.node_id] != "provision" or not isinstance(r.event_ids, str):
             continue
         for e in [x.strip() for x in r.event_ids.split(";")]:
-            if e in ev.index and ev.category[e] in CAUSAL:
+            if e in ev.index and ev.driver[e] in CAUSAL:
                 key = short(ev.rationale[e])
                 found = next((k for k, x in enumerate(causes) if x[3] == key), None)
                 if found is None:
-                    causes.append((int(r.edition_to), CAUSAL[ev.category[e]], str(ev.basis[e]), key))
+                    causes.append((int(r.edition_to), CAUSAL[ev.driver[e]], str(ev.basis[e]), key))
                     found = len(causes) - 1
                 node_causes.setdefault(r.node_id, [])
                 if found + 1 not in node_causes[r.node_id]:

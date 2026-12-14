@@ -30,7 +30,7 @@ def load():
     gold = {r["serial"]: r for r in csv.DictReader(open(D / "gold/raitkerr_chronology.csv", encoding="utf-8"))} \
         if (D / "gold/raitkerr_chronology.csv").exists() else {}
     # Law-level RENUMBERING rows are not pipeline events; they come from the final dataset (09_build_datasets.py).
-    ren = [r for r in csv.DictReader(open(D / "final/substantive_changes.csv", encoding="utf-8")) if r["category"] == "RENUMBERING"]
+    ren = [r for r in csv.DictReader(open(D / "final/substantive_changes.csv", encoding="utf-8")) if r["form_subtype"] == "renumber"]
     labels += ren
     labels.sort(key=lambda r: (int(r["pair"].split("_")[0]), r["event_id"]))
     return labels, sources, gold
@@ -68,7 +68,7 @@ def pair_data(pair):
 def summary(r, v):
     vd = v.get(r["event_id"])
     return dict(event_id=r["event_id"], pair=r["pair"], law=r["law_title"] or r["canonical_law"], law_from=r["law_from"], law_to=r["law_to"],
-                category=r["category"], subtype=r["subtype"], confidence=r["confidence"], basis=r["basis"], n=r["n_records"],
+                form=r["form"], form_subtype=r["form_subtype"], driver=r["driver"], driver_subtype=r["driver_subtype"], origin=r["origin"], confidence=r["confidence"], basis=r["basis"], n=r["n_records"],
                 what=r["what_changed"][:140], summary=(r.get("summary") or "")[:170], semantic=r["semantic_only"], scope=r["scope_change"], edition_issue=r["source_edition_issue"],
                 substantive=r["substantive_change"], integrity=r["integrity"], status=vd["status"] if vd else "unreviewed")
 
@@ -202,7 +202,9 @@ class H(BaseHTTPRequestHandler):
             out = []
             for s, r in zip(rows, LABELS):
                 if q.get("pair") and s["pair"] != q["pair"]: continue
-                if q.get("category") and s["category"] not in q["category"].split(","): continue
+                if q.get("form") and s["form"] not in q["form"].split(","): continue
+                if q.get("driver") and s["driver"] not in q["driver"].split(","): continue
+                if q.get("origin") and s["origin"] not in q["origin"].split(","): continue
                 if q.get("status") and s["status"] != q["status"]: continue
                 if q.get("basis") and s["basis"] != q["basis"]: continue
                 if q.get("confidence") and s["confidence"] != q["confidence"]: continue
@@ -216,7 +218,7 @@ class H(BaseHTTPRequestHandler):
             return self.send(200, dict(events=out, stats=stats))
         if u.path == "/api/meta":
             return self.send(200, dict(pairs=sorted({r["pair"] for r in LABELS}, key=lambda p: int(p.split("_")[0])),
-                                       categories=sorted({r["category"] for r in LABELS}), statuses=("unreviewed",) + STATUSES))
+                                       forms=sorted({r["form"] for r in LABELS}), drivers=sorted({r["driver"] for r in LABELS}), origins=sorted({r["origin"] for r in LABELS}), statuses=("unreviewed",) + STATUSES))
         if u.path.startswith("/img/rk/"):
             try:
                 n = int(u.path.rsplit("/", 1)[1]) + 29          # book page p is scan image p+29 (pp.66-87 = image00095-image00116)
@@ -240,8 +242,8 @@ class H(BaseHTTPRequestHandler):
         d = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
         if d.get("event_id") not in BY_ID or d.get("status") not in STATUSES + ("unreviewed",):
             return self.send(400, {"error": "bad event_id or status"})
-        rec = dict(event_id=d["event_id"], status=d["status"], note=d.get("note", ""), proposed_category=d.get("proposed_category", ""),
-                   proposed_subtype=d.get("proposed_subtype", ""), sig=BY_ID[d["event_id"]]["sig"], time=time.strftime("%Y-%m-%dT%H:%M:%S"))
+        rec = dict(event_id=d["event_id"], status=d["status"], note=d.get("note", ""), proposed_form=d.get("proposed_form", ""),
+                   proposed_driver=d.get("proposed_driver", ""), proposed_origin=d.get("proposed_origin", ""), sig=BY_ID[d["event_id"]]["sig"], time=time.strftime("%Y-%m-%dT%H:%M:%S"))
         VERDICTS.parent.mkdir(parents=True, exist_ok=True)
         with open(VERDICTS, "a", encoding="utf-8") as f:
             f.write(json.dumps(rec) + "\n")

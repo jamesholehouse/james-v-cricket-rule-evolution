@@ -1,0 +1,168 @@
+{
+ "version": "v1.0",
+ "status": "in use from 2026-12-11 (08_build_labels.py, 09_build_datasets.py)",
+ "note": "Three axes per event. Each axis has an explicit N/A / unknown value so an event never has to be forced into a box. Replaces the single category/subtype of v0.4. Origin is derived from driver and can be overridden with a reason (labels/axes_overrides.json). Evidence (basis, confidence) is separate metadata, not an axis. Hand-written label modules keep the v0.4 labeller vocabulary as input; scripts/_taxonomy_v1.py is the single place that maps it to these axes.",
+ "axes": {
+  "form": {
+   "question": "What happened to the text of the Laws?",
+   "values": {
+    "not_a_change": {
+     "definition": "The text differs only through transcription, OCR, clean-up or edition artefacts. Not a change to the Laws.",
+     "subtypes": [
+      "format_artefact",
+      "cleaning_artefact_numeric",
+      "segmentation_artefact",
+      "ocr_noise",
+      "edition_artefact"
+     ]
+    },
+    "wording": {
+     "definition": "Re-wording that need not change what the rule requires, but may change how it is read or enforced.",
+     "subtypes": [
+      "minor_rewording",
+      "modal_strength",
+      "qualifier_scope",
+      "pronoun_gender",
+      "terminology",
+      "clarifying_rewrite"
+     ]
+    },
+    "restructure": {
+     "definition": "Material of the Laws is merged, split, moved or re-ordered (across Laws or within a Law); the rule is unchanged. Replaces v0.4 RELOCATION and STRUCTURAL/consolidation_merge and reorganisation. A Law that keeps its text but changes number is a Law-level restructure/renumber row (one row per Law, outside the pipeline events).",
+     "subtypes": [
+      "merge",
+      "split",
+      "move",
+      "reorder",
+      "renumber"
+     ]
+    },
+    "rule_content": {
+     "definition": "A provision is added, removed or altered in a way that may change what is required or permitted (includes notes and definitions).",
+     "subtypes": [
+      "N/A"
+     ]
+    },
+    "baseline": {
+     "definition": "The starting position of the Laws (Rait Kerr serials 1-21), measured relative to the first edition; not a change. Appears only in raitkerr_drafts.csv.",
+     "subtypes": [
+      "N/A"
+     ]
+    }
+   },
+   "secondary": "form_secondary records a second thing the same event does (e.g. a rule_content event that also moves text). The highest-ranked form (rule_content > restructure > wording > not_a_change) is primary."
+  },
+  "driver": {
+   "question": "What prompted the change?",
+   "values": {
+    "on_field_play": {
+     "definition": "The game as played (recurring_situation: something plainly routine in ordinary play that happens without anyone intending it, used only when the change is clearly about such a situation (otherwise prefer rule_interaction/gap_filling); legislated_practice: a standing, deliberate feature of play that the Laws already address, now restricted or adjusted, with no documented incident or reason): novel events, innovations and abuses of the Laws, bowler-batsman balance, drawn matches, fairness and the spirit of the game.",
+     "subtypes": [
+      "bowling_innovation",
+      "tactic_abuse",
+      "equipment_exploit",
+      "single_incident",
+      "bowler_batsman_balance",
+      "avoid_draws",
+      "quality_of_play",
+      "fairness_spirit",
+      "recurring_situation",
+      "legislated_practice"
+     ]
+    },
+    "rule_interaction": {
+     "definition": "Another provision changed or disagrees with this one, so this one must follow (consequential) or be reconciled (conflict_resolution); or the text left a case uncovered and a new ruling fills it (gap_filling: the default for a new ruling, since the case may have come from the rule-makers working through examples and no incident in play need be documented).",
+     "subtypes": [
+      "consequential",
+      "conflict_resolution",
+      "gap_filling"
+     ]
+    },
+    "external": {
+     "definition": "A force from outside the game: technology, equipment manufacture, ground and pitch (groundskeeping: preparation, covering, rolling, mowing, non-turf pitches), medicine and safety, law and society, dress.",
+     "subtypes": [
+      "equipment_manufacture",
+      "ground_and_pitch",
+      "dress_fashion",
+      "medical_safety",
+      "legal_social"
+     ]
+    },
+    "economic": {
+     "definition": "Betting and stakes, time per match or over, fixtures, professionalism, cost.",
+     "subtypes": [
+      "betting_stakes",
+      "time_saving",
+      "fixtures_scheduling",
+      "professionalism"
+     ]
+    },
+    "editorial": {
+     "definition": "Housekeeping of the Laws themselves: codifying existing practice, clarifying for umpires, consolidating, re-ordering, restoring omissions, tidying wording. No new policy.",
+     "subtypes": [
+      "codification_definition",
+      "clarification_umpire_workability",
+      "consolidation",
+      "reorganisation",
+      "relocation",
+      "renumbering",
+      "notes_revision",
+      "documentary_first_appearance",
+      "drafting_omission",
+      "elasticity_for_conditions",
+      "wording"
+     ]
+    },
+    "unknown": {
+     "definition": "A real change for which no source gives, and nothing in the sources implies, a cause. Left unexplained rather than guessed.",
+     "subtypes": [
+      "no_cause_stated"
+     ]
+    },
+    "N/A": {
+     "definition": "No driver applies (artefacts and baseline).",
+     "subtypes": [
+      "N/A"
+     ]
+    }
+   },
+   "secondary": "driver_secondary records the driver of a second component of the event (e.g. an editorial restructure that also carries a change of unknown cause)."
+  },
+  "origin": {
+   "question": "Is the cause endogenous or exogenous to cricket?",
+   "values": {
+    "endogenous_play": "Arises from what players do or what happens in a match, deliberate (tactics, innovations, exploits of the Laws) or accidental (mishaps and incidents), including safety hazards that players themselves create.",
+    "endogenous_rulebook": "Arises from the rulebook itself (rules reacting to rules, codification, restructuring).",
+    "exogenous": "Arises from a force outside the game's own play and rulebook: technology, manufacture, weather and ground, medicine, society, commerce.",
+    "mixed": "Both; only by override, with a written reason.",
+    "unknown": "Cause or origin undetermined, including driver subtypes whose origin is a judgement call (avoid_draws, quality_of_play, elasticity_for_conditions).",
+    "N/A": "No origin applies."
+   },
+   "derivation": {
+    "on_field_play": "endogenous_play (except avoid_draws, quality_of_play: unknown; fairness_spirit is endogenous_play because the Spirit of the Game is a norm governing how players behave in a match)",
+    "rule_interaction": "endogenous_rulebook",
+    "editorial": "endogenous_rulebook (except elasticity_for_conditions: unknown)",
+    "external": "exogenous",
+    "economic": "exogenous",
+    "unknown": "unknown",
+    "N/A": "N/A"
+   },
+   "principle": "Origin follows where the cause arises, not which driver subtype was chosen. The driver gives a default (see derivation); an override needs a written reason. A hazard created by players' own actions is endogenous_play even under external/medical_safety; hazards from the environment (weather, light) are exogenous. external/ground_and_pitch defaults to endogenous_play because pitch preparation is part of the game itself; weather and light cases are overridden to exogenous."
+  }
+ },
+ "evidence": {
+  "basis_values": {
+   "stated": "a registered source states the cause of THIS change",
+   "attributed": "recollection or claim attributed to a named person or body",
+   "inferred": "the cause is inferred from context; prefaces stating the aim of a whole revision count here",
+   "conjecture": "the source's own guess",
+   "derived": "established mechanically from the text itself (artefacts)",
+   "none": "no cause given (driver unknown)"
+  },
+  "confidence_values": [
+   "high",
+   "medium",
+   "low"
+  ]
+ }
+}

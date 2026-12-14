@@ -104,9 +104,10 @@ the repo root; `rule_changes/scripts/run_pipeline.sh` rebuilds everything downst
 - Labels: hand-written in `rule_changes/labels/p<pair>.py` (first pass) and `n<pair>.py` and nb/nc/nd/ne<pair>.py and q<pair>.py (pre-1947) (authored against later pipeline runs; key prefixes `n:`, `nb:`, `nc:`, `nd:`, `ne:`, `q:`), plus `labels/overrides.json` (verification corrections keyed by event id + content signature); the builder
   resolves each label to the event holding most of the change records it was written for (`labels/keys.json`; n-labels are keyed
   `pair:n:Exxx`), so pipeline fixes that shift event ids do not orphan labels. "No claim without evidence" is enforced by the builder
-  (every label needs a rationale and registered source ids; UNCATEGORISED must have basis `none`; NOT_A_CHANGE basis `derived`). Use
+  (every label needs a rationale and registered source ids; an unknown-cause change (v0.4 UNCATEGORISED, now driver `unknown`) must have basis `none`; not_a_change basis `derived`). Use
   `basis = stated` only when a source states the cause of that specific change; prefaces that state the aim of a whole revision give `inferred`.
-  A "restructure" label must not hide a policy change: add the real change and a secondary UNCATEGORISED.
+  A "restructure" label must not hide a policy change: add the real change (form `rule_content`, secondary form `restructure`).
+- **Taxonomy v1.0 (2026-12-11):** every event has three labels, `form` (not_a_change, wording, restructure, rule_content), `driver` (on_field_play, rule_interaction, external, economic, editorial, unknown, N/A) and `origin` (endogenous_play, endogenous_rulebook, exogenous, mixed, unknown, N/A, derived from driver with overrides). See `rule_changes/schema/taxonomy_v1.json` and `rule_changes/LABELLING_GUIDE.md`. The label modules still use the older cat/sub vocabulary as input (translated by `scripts/_taxonomy_v1.py`). The v0.4 outputs are archived in `rule_changes/legacy_v0.4/`.
 - **The AI clean-up of the digitised texts can invent numbers** where OCR was illegible (ball/bat/bail sizes in 1947-1968, 2000, 2010,
   2017, 2019). Do not trust a numeric "change" without checking raw OCR and an independent transcription (ACS 1947/1980 codes, MCC 2010
   text). The ACS transcriptions and MCC change documents are saved under `rule_changes/data/evidence/`.

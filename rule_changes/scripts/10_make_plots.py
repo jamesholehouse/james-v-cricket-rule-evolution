@@ -31,11 +31,24 @@ plt.rcParams.update({"figure.facecolor": SURF, "axes.facecolor": SURF, "savefig.
                      "axes.spines.right": False, "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.axisbelow": True,
                      "legend.frameon": False, "font.family": "DejaVu Sans"})
 
-GROUPS = [("STRUCTURAL", "Structural (clarify, codify, reorganise)", BLUE), ("UNCATEGORISED", "Rule change, no cause stated", ORANGE),
-          ("CAUSAL", "Rule change with a stated cause", AQUA), ("RELOCATION", "Relocation (move, merge, split)", YELLOW),
-          ("RENUMBERING", "Renumbering", MAGENTA), ("SEMANTIC_WORDING", "Wording that may alter enforcement", GREEN)]
-CAUSAL = {"ENJOYMENT", "NOVEL_EVENT", "EXTERNAL_FORCE", "ECONOMY"}
-grp = lambda c: "CAUSAL" if c in CAUSAL else c
+PURPLE = "#7a5cc2"
+GROUPS = [("EDITORIAL", "Editorial (codify, clarify, tidy)", BLUE), ("UNKNOWN", "Rule change, no cause stated", ORANGE),
+          ("CAUSAL", "Rule change driven by play or outside forces", AQUA), ("RULE_INTERACTION", "Rule reacting to another rule", PURPLE),
+          ("RESTRUCTURE", "Restructure (move, merge, split, reorder)", YELLOW),
+          ("RENUMBERING", "Renumbering", MAGENTA), ("WORDING", "Wording that may alter enforcement", GREEN)]
+CAUSE_DRIVERS = {"on_field_play", "external", "economic"}   # drivers that come from outside the rulebook's own housekeeping
+CAUSAL = CAUSE_DRIVERS | {"rule_interaction"}
+
+
+def grp(r):
+    """Figure group of one label row under taxonomy v1.0 (form, driver)."""
+    if r["form"] == "restructure":
+        return "RENUMBERING" if r["form_subtype"] == "renumber" else "RESTRUCTURE"
+    if r["form"] == "wording":
+        return "WORDING"
+    if r["form"] == "rule_content":
+        return {"rule_interaction": "RULE_INTERACTION", "unknown": "UNKNOWN", "editorial": "EDITORIAL"}.get(r["driver"], "CAUSAL")
+    return "NOT_A_CHANGE"
 
 labels = list(csv.DictReader(open(D / "categories/event_labels_all.csv", encoding="utf-8")))
 sub = list(csv.DictReader(open(D / "final/substantive_changes.csv", encoding="utf-8")))
@@ -91,7 +104,7 @@ def label_tops(ax, tot, thr=1, fs=7):
 # ---------- 1. rule change over time ----------
 cnt = {g[0]: Counter() for g in GROUPS}
 for r in sub:
-    cnt[grp(r["category"])][r["pair"]] += 1
+    cnt[grp(r)][r["pair"]] += 1
 tot = np.array([sum(cnt[g][p] for g, _, _ in GROUPS) for p in PAIRS], float)
 fig, (a, b) = plt.subplots(2, 1, figsize=(13, 9), gridspec_kw={"height_ratios": [3, 2]})
 bt = stack(a, [[cnt[g][p] for p in PAIRS] for g, _, _ in GROUPS], [c for _, _, c in GROUPS], [n for _, n, _ in GROUPS], "Substantive changes per edition pair")
@@ -116,7 +129,7 @@ fig.tight_layout()
 save(fig, "01_rule_change_over_time.png")
 
 # ---------- 2/3. additions and subtractions ----------
-reloc_ev = {r["event_id"] for r in labels if r["category"] == "RELOCATION" or r["relocation_secondary"]}
+reloc_ev = {r["event_id"] for r in labels if r["form"] == "restructure" or r["form_secondary"] == "restructure"}
 sub_ev = {r["event_id"] for r in sub}
 words = lambda t: len((t or "").split())
 
@@ -153,9 +166,9 @@ add_remove_fig("remove", "old_text", "03_subtractions.png", f"Subtractions: {tot
 for kind, fname, col in (("merge", "04_mergers.png", YELLOW), ("split", "05_splits.png", ORANGE)):
     prim, sec = Counter(), Counter()
     for r in labels:
-        if r["category"] == "RELOCATION" and r["subtype"] == kind:
+        if r["form"] == "restructure" and r["form_subtype"] == kind:
             prim[r["pair"]] += 1
-        if r["relocation_secondary"] == kind:
+        if r["form_secondary"] == "restructure" and r["form_secondary_subtype"] == kind:
             sec[r["pair"]] += 1
     fig, ax = plt.subplots(figsize=(13, 4.8))
     bt = stack(ax, [[prim[p] for p in PAIRS], [sec[p] for p in PAIRS]], [col, BLUE],
@@ -179,12 +192,12 @@ SHORT = {"1755_1774_E004": "Bets section", "1755_1774_E006": "Bat width limit", 
 OFF = {"1884_1890_E011": (-6, 16), "1896_1900_E017": (6, 26), "2010_2017_E002": (-6, 18), "2010_2017_E101": (-8, 34), "1992_2000_E002": (-6, 18),
        "1755_1774_E004": (4, 12), "1884_1890_E023": (-4, 24), "1857_1884_E011": (-8, 40), "1809_1816_E009": (4, -24), "1830_1835_E050": (6, 26), "1788_1803_E001": (-30, 30)}
 OFFHA = {"1884_1890_E011": "right", "2010_2017_E002": "right", "2010_2017_E101": "right", "1992_2000_E002": "right", "1884_1890_E023": "right", "1857_1884_E011": "right", "1788_1803_E001": "right"}
-LANES = [("ENJOYMENT", "Enjoyment", AQUA), ("NOVEL_EVENT", "Novel event", ORANGE), ("EXTERNAL_FORCE", "External force", BLUE), ("ECONOMY", "Economy", YELLOW)]
-cz = [r for r in labels if r["category"] in CAUSAL]
+LANES = [("on_field_play", "Play on the field", AQUA), ("rule_interaction", "Rule interaction", PURPLE), ("external", "External force", BLUE), ("economic", "Economy", YELLOW)]
+cz = [r for r in labels if r["form"] == "rule_content" and r["driver"] in CAUSAL]
 fig, ax = plt.subplots(figsize=(13, 6.3))
 rng = np.random.default_rng(3)
 for li, (c, n, col) in enumerate(LANES):
-    pts = [r for r in cz if r["category"] == c]
+    pts = [r for r in cz if r["driver"] == c]
     xs = [yr(r["pair"])[1] + rng.uniform(-0.8, 0.8) for r in pts]
     ys = [li + rng.uniform(-0.17, 0.17) for _ in pts]
     ax.scatter(xs, ys, s=[70 if r["basis"] == "stated" else 38 for r in pts], color=col, edgecolor=SURF, linewidth=1, zorder=3,
@@ -199,7 +212,7 @@ ax.set_ylim(-0.6, len(LANES) - 0.2)
 ax.grid(axis="y", visible=False)
 ax.set_xlabel("Edition year")
 ax.legend(loc="upper center", ncol=4, fontsize=8.5, bbox_to_anchor=(0.5, -0.12), title="Large dot = a source states the cause; small = inferred or attributed. Dots are jittered within a lane and a few years", title_fontsize=8)
-ax.set_title(f"The {len(cz)} changes with a cause: " + ", ".join(f"{n.lower()} {sum(1 for r in cz if r['category'] == c)}" for c, n, _ in LANES), loc="left", fontsize=12.5, fontweight="bold")
+ax.set_title(f"The {len(cz)} changes with a cause: " + ", ".join(f"{n.lower()} {sum(1 for r in cz if r['driver'] == c)}" for c, n, _ in LANES), loc="left", fontsize=12.5, fontweight="bold")
 fig.tight_layout()
 save(fig, "06_interesting_events.png")
 
@@ -237,7 +250,7 @@ gc = Counter(dec(y) for y in gy)
 ec = Counter()
 for r in sub:
     y = yr(r["pair"])[1]
-    if y <= 1947 and r["category"] != "RENUMBERING":
+    if y <= 1947 and grp(r) != "RENUMBERING":
         ec[dec(y)] += 1
 fig, ax = plt.subplots(figsize=(13, 5))
 w = 3.6
@@ -257,7 +270,7 @@ byl = defaultdict(Counter)
 titles = defaultdict(Counter)
 for r in labels:
     if r["substantive_change"] == "1" and r["canonical_law"]:
-        byl[r["canonical_law"]][grp(r["category"])] += 1
+        byl[r["canonical_law"]][grp(r)] += 1
         if r["law_title"]:
             titles[r["canonical_law"]][r["law_title"].strip().title()] += 1
 lin = {r["canonical_id"]: r for r in csv.DictReader(open(D / "law_identity/law_lineage.csv", encoding="utf-8"))}
@@ -288,7 +301,7 @@ ERA = [(0, 1830, "1752–1830"), (1830, 1884, "1830–1884"), (1884, 1947, "1884
 fig, ax = plt.subplots(figsize=(11, 5.2))
 mat = []
 for lo, hi, _ in ERA:
-    c = Counter(grp(r["category"]) for r in sub if lo < yr(r["pair"])[1] <= hi)
+    c = Counter(grp(r) for r in sub if lo < yr(r["pair"])[1] <= hi)
     t = sum(c.values()) or 1
     mat.append([c[g] / t for g, _, _ in GROUPS])
 mat = np.array(mat)
@@ -318,16 +331,16 @@ if vf.exists():
         if l.strip():
             v = json.loads(l)
             verd[v["event_id"]] = v["status"]
-allrows = labels + [r for r in sub if r["category"] == "RENUMBERING"]
+allrows = labels + [r for r in sub if r["form_subtype"] == "renumber"]
 done = lambda r: verd.get(r["event_id"], "unreviewed") not in ("unreviewed",)
-QUEUES = [("1. Rule changes with a cause category\n(enjoyment, novel event, external force, economy)", lambda r: r["category"] in CAUSAL),
+QUEUES = [("1. Rule changes with a driver\n(play, rule interaction, external force, economy)", lambda r: r["form"] == "rule_content" and r["driver"] in CAUSAL),
           ("2. Labels whose cause is 'stated'", lambda r: r["basis"] == "stated"),
-          ("3. Text moved, merged or split", lambda r: r["category"] == "RELOCATION"),
-          ("4. Laws renumbered (mechanical)", lambda r: r["category"] == "RENUMBERING"),
-          ("5. Rule change, no cause stated, low confidence", lambda r: r["category"] == "UNCATEGORISED" and r["confidence"] == "low"),
+          ("3. Text moved, merged, split or re-ordered", lambda r: r["form"] == "restructure" and r["form_subtype"] != "renumber"),
+          ("4. Laws renumbered (mechanical)", lambda r: r["form_subtype"] == "renumber"),
+          ("5. Rule change, no cause stated, low confidence", lambda r: r["driver"] == "unknown" and r["confidence"] == "low"),
           ("6. Source text flagged doubtful (integrity)", lambda r: r.get("integrity") == "suspect"),
           ("7. Wording changes that may alter scope", lambda r: r["scope_change"] == "1"),
-          ("8. 'Not a real change' (edition artefacts)", lambda r: r["category"] == "NOT_A_CHANGE" and r["subtype"] == "edition_artefact"),
+          ("8. 'Not a real change' (edition artefacts)", lambda r: r["form"] == "not_a_change" and r["form_subtype"] == "edition_artefact"),
           ("9. All other rows (sample about 5%)", lambda r: True)]
 used = set()
 SAMPLE = 0.05

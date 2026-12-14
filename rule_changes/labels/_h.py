@@ -5,7 +5,7 @@ def make(pair):
     labels = []
 
     def L(event, what, cat, sub, conf, basis, why, ev, sec="", secsub="", date="", integrity="ok", note=""):
-        """event: 'E003' (this module's pair). cat/sub from schema/taxonomy_v0.json; basis one of
+        """event: 'E003' (this module's pair). cat/sub from schema/label_input_vocabulary.json; basis one of
         stated, inferred, conjecture, attributed, derived, none; ev: list of source ids (data/evidence/sources.csv);
         date: dating evidence for when the change was made; integrity: ok | suspect (source text doubtful)."""
         labels.append(dict(pair=pair, event=event, what_changed=what, category=cat, subtype=sub, confidence=conf,

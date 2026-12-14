@@ -102,7 +102,7 @@ def aspect_rows(timeline):
 def code_rows(timeline):
     d = pd.read_csv(ROOT / "data/final/substantive_changes.csv")
     d = d[~d.event_id.str.contains("_N")]
-    d = d[~((d.category == "RELOCATION") | d.relocation_secondary.notna())]
+    d = d[(d.form != "restructure") & (d.form_secondary != "restructure")]   # moves, merges, splits and re-orderings are not births or revisions of a rule
     d["end"] = d.pair.str.split("_").str[1].astype(int)
     kind = {"new_law": "births", "new_provision": "births", "law_removed": "suspensions", "removed_provision": "suspensions"}
     d["k"] = d.event_type.map(kind).fillna("revisions")

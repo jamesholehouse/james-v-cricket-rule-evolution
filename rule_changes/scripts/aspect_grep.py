@@ -48,8 +48,8 @@ def main():
     if a.labels:
         print("\n===== change-event labels")
         for r in csv.DictReader(open(D / "categories/event_labels_all.csv", encoding="utf-8")):
-            if r["category"] != "NOT_A_CHANGE" and rx.search(r["what_changed"] + " " + r["rationale"]) and a.y0 <= int(r["pair"].split("_")[1]) <= a.y1:
-                print(f"[{r['event_id']} | {r['category']}/{r['subtype']}] {r['what_changed'][:a.chars]}")
+            if r["form"] != "not_a_change" and rx.search(r["what_changed"] + " " + r["rationale"]) and a.y0 <= int(r["pair"].split("_")[1]) <= a.y1:
+                print(f"[{r['event_id']} | {r['form']}/{r['driver']}/{r['driver_subtype']}] {r['what_changed'][:a.chars]}")
 
 
 if __name__ == "__main__":

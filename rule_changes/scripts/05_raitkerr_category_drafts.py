@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "rule_changes/data/categories/raitkerr_drafts.csv"
-_T = json.load(open(ROOT / "rule_changes/schema/taxonomy_v0.json"))
+_T = json.load(open(ROOT / "rule_changes/schema/label_input_vocabulary.json"))
 TAX = _T["categories"]
 BASIS = set(_T["basis_values"])
 RK = "Rait Kerr 1950"

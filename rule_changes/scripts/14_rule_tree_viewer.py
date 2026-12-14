@@ -25,7 +25,7 @@ for a, name in [("lbw", "L.B.W."), ("noball", "No-ball"), ("followon", "Follow-o
         ids = [x.strip() for x in r.event_ids.split(";") if x.strip() in ev.index]
         for i in ids:
             x = ev.loc[i]
-            data["events"][i] = [x["category"], x["subtype"], x["basis"], x["rationale"]]
+            data["events"][i] = [x["driver"], x["driver_subtype"], x["basis"], x["rationale"]]
         changes.append([int(r.edition_to), r.node_id, r.change_type, r.what_changed, r.practical_effect, r.effect_basis, r.evidence, ids, r.notes])
     data["aspects"].append({"id": a, "name": name, "unreliable": UNREL[a], "editions": eds, "trees": trees, "changes": changes,
                             "nodes": {r.node_id: [r.label, r.kind, r.description] for r in n.itertuples()}})

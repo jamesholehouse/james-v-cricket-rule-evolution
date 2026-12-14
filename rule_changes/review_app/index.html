@@ -34,7 +34,7 @@ textarea{width:100%;min-height:60px;background:var(--card);color:var(--fg);borde
 .lrow.equal{opacity:.55}.lrow.ev{border-left-color:var(--acc)}.lrow.delete .r{background:var(--del)}.lrow.insert .r{background:var(--add)}
 .lrow p{margin:0 0 6px}.lrow .lb{color:var(--mut);margin-right:4px}.badge{font-size:11px;color:var(--acc)}
 .top{font-size:14px;margin-bottom:8px}.pill{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600;margin-right:6px;background:var(--line)}
-.c-NOT_A_CHANGE{background:var(--line)}.c-STRUCTURAL{background:#cfe0f7;color:#12304f}.c-RELOCATION,.c-RENUMBERING{background:#f6e3b0;color:#4a3500}.c-SEMANTIC_WORDING{background:#d3ecd3;color:#11400f}.c-UNCATEGORISED{background:#fbd5c4;color:#5a2410}.c-ENJOYMENT,.c-NOVEL_EVENT,.c-EXTERNAL_FORCE,.c-ECONOMY{background:#c9eddf;color:#0b4a33}
+.c-not_a_change{background:var(--line)}.c-wording{background:#d3ecd3;color:#11400f}.c-restructure,.c-renumber{background:#f6e3b0;color:#4a3500}.c-editorial{background:#cfe0f7;color:#12304f}.c-unknown{background:#fbd5c4;color:#5a2410}.c-rule_interaction{background:#e3dbf5;color:#2e1f5e}.c-on_field_play,.c-external,.c-economic{background:#c9eddf;color:#0b4a33}
 .summary{font-size:17px;line-height:1.55;padding:12px 16px;border-left:4px solid var(--acc);background:var(--card);border-radius:4px;margin:6px 0 10px}
 .cls{font-size:13px;color:var(--fg);margin-bottom:6px}
 details{margin:10px 0;border:1px solid var(--line);border-radius:6px;padding:6px 12px;background:var(--card)}summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--mut)}
@@ -43,15 +43,17 @@ small{color:var(--mut)}@media(max-width:800px){body{flex-direction:column;height
 <div id="side">
  <div id="filters">
   <input type="text" id="q" placeholder="search text, law, event id">
-  <select id="pair"></select><select id="category"></select>
+  <select id="pair"></select><select id="form"></select><select id="driver"></select><select id="origin"></select>
   <select id="status"></select><select id="basis"><option value="">any basis</option><option>stated</option><option>attributed</option><option>inferred</option><option>conjecture</option><option>derived</option><option>none</option></select>
   <select id="confidence"><option value="">any confidence</option><option>high</option><option>medium</option><option>low</option></select>
   <label><input type="checkbox" id="substantive"> substantive only</label>
   <label><input type="checkbox" id="suspect"> integrity: suspect</label>
  </div>
  <div id="presets" style="padding:6px 8px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px;align-items:center"><small>Quick views:</small>
-  <button onclick="preset({basis:'stated',category:'ENJOYMENT,NOVEL_EVENT,EXTERNAL_FORCE,ECONOMY'},'Stated causes: causal categories')">Stated cause (causal)</button>
-  <button onclick="preset({basis:'stated',category:'STRUCTURAL'},'Stated purpose: structural')">Stated purpose (structural)</button>
+  <button onclick="preset({basis:'stated',driver:'on_field_play,external,economic'},'Stated causes: play or outside forces')">Stated cause (play / outside)</button>
+  <button onclick="preset({basis:'stated',driver:'rule_interaction'},'Stated: rule interaction')">Stated (rule interaction)</button>
+  <button onclick="preset({driver:'unknown',form:'rule_content'},'Rule changes with no cause stated')">No cause (to review)</button>
+  <button onclick="preset({basis:'stated',driver:'editorial'},'Stated purpose: editorial')">Stated purpose (editorial)</button>
   <button onclick="preset({basis:'stated'},'All stated')">All stated</button>
   <button onclick="preset({},'')">Reset</button><small id="plab"></small></div>
  <div id="prog"></div><div id="list"></div>
@@ -70,32 +72,33 @@ function diff(a,b){const x=(a||"").split(/(\s+)/),y=(b||"").split(/(\s+)/),n=x.l
  while(i<n)A+="<del>"+esc(x[i++])+"</del>";while(j<m)B+="<ins>"+esc(y[j++])+"</ins>";return[A,B]}
 async function init(){const m=await api("/api/meta");
  $("#pair").innerHTML='<option value="">all pairs</option>'+m.pairs.map(p=>`<option>${p}</option>`).join("");
- $("#category").innerHTML='<option value="">all categories</option>'+m.categories.map(p=>`<option>${p}</option>`).join("");
+ for(const[k,all,arr]of[["form","all forms",m.forms],["driver","all drivers",m.drivers],["origin","all origins",m.origins]])$("#"+k).innerHTML=`<option value="">${all}</option>`+arr.map(p=>`<option>${p}</option>`).join("");
  $("#status").innerHTML='<option value="">any status</option>'+m.statuses.map(p=>`<option>${p}</option>`).join("");
- for(const id of["q","pair","category","status","basis","confidence","substantive","suspect"])$("#"+id).addEventListener("input",()=>{delete extra[id];if(!Object.keys(extra).length)$("#plab").textContent="";load()});
+ for(const id of["q","pair","form","driver","origin","status","basis","confidence","substantive","suspect"])$("#"+id).addEventListener("input",()=>{delete extra[id];if(!Object.keys(extra).length)$("#plab").textContent="";load()});
  const h=location.hash.slice(1);await load();if(h)open(h)}
 let extra={};
-function preset(o,label){extra=o;for(const id of["q","pair","category","status","basis","confidence"])$("#"+id).value="";$("#substantive").checked=false;$("#suspect").checked=false;$("#plab").textContent=label?" showing: "+label:"";load()}
+function preset(o,label){extra=o;for(const id of["q","pair","form","driver","origin","status","basis","confidence"])$("#"+id).value="";$("#substantive").checked=false;$("#suspect").checked=false;$("#plab").textContent=label?" showing: "+label:"";load()}
 async function load(){const p=new URLSearchParams();
- for(const id of["q","pair","category","status","basis","confidence"])if($("#"+id).value)p.set(id,$("#"+id).value);
+ for(const id of["q","pair","form","driver","origin","status","basis","confidence"])if($("#"+id).value)p.set(id,$("#"+id).value);
  if($("#substantive").checked)p.set("substantive","1");if($("#suspect").checked)p.set("suspect","1");for(const[k,v]of Object.entries(extra))if(!p.has(k))p.set(k,v);
  const r=await api("/api/events?"+p);events=r.events;const b=r.stats.by_status;
  $("#prog").textContent=`${events.length} shown · ${r.stats.total-(b.unreviewed||0)}/${r.stats.total} reviewed (`+Object.entries(b).map(([k,v])=>k+" "+v).join(", ")+")";
  renderList()}
-function renderList(){$("#list").innerHTML=events.map(e=>`<div class="row ${e.event_id===cur?"sel":""}" data-id="${e.event_id}"><div class="id">${e.event_id} · ${esc(e.law)} <span class="tag s-${e.status}">${e.status}</span></div><div><span class="tag">${e.category}</span><span class="tag">${e.basis}</span><span class="tag">${e.confidence}</span>${e.semantic==="1"?'<span class="tag">semantic</span>':""}${e.edition_issue==="1"?'<span class="tag">edition</span>':""}</div><div class="w">${esc(e.summary||e.what)}</div></div>`).join("");
+function renderList(){$("#list").innerHTML=events.map(e=>`<div class="row ${e.event_id===cur?"sel":""}" data-id="${e.event_id}"><div class="id">${e.event_id} · ${esc(e.law)} <span class="tag s-${e.status}">${e.status}</span></div><div><span class="tag">${e.form}</span><span class="tag">${e.driver}</span><span class="tag">${e.basis}</span><span class="tag">${e.confidence}</span>${e.semantic==="1"?'<span class="tag">semantic</span>':""}${e.edition_issue==="1"?'<span class="tag">edition</span>':""}</div><div class="w">${esc(e.summary||e.what)}</div></div>`).join("");
  document.querySelectorAll(".row").forEach(r=>r.onclick=()=>open(r.dataset.id))}
-const FRIENDLY={NOT_A_CHANGE:"Not a real change",STRUCTURAL:"Structural change",SEMANTIC_WORDING:"Wording change",RELOCATION:"Text moved, merged or split",RENUMBERING:"Law renumbered",UNCATEGORISED:"Rule change, cause unknown",ENJOYMENT:"Rule change (enjoyment)",NOVEL_EVENT:"Rule change (new on-field event)",EXTERNAL_FORCE:"Rule change (outside force)",ECONOMY:"Rule change (economy of the sport)"};
+const FRIENDLY={not_a_change:"Not a real change",wording:"Wording change",restructure:"Text moved, merged, split, re-ordered or renumbered",editorial:"Editorial rule change",unknown:"Rule change, cause unknown",rule_interaction:"Rule change (reacting to another rule)",on_field_play:"Rule change (play on the field)",external:"Rule change (outside force)",economic:"Rule change (economy of the sport)"};
+const pillKey=l=>l.form==="rule_content"?l.driver:l.form;
 const BASIS={stated:"a source states the cause of this change",inferred:"the cause is inferred from context",attributed:"the cause is attributed to a named person or body",conjecture:"the source itself only guesses",derived:"established from the text itself",none:"no cause is known"};
 const pairTxt=p=>p.replace("_"," → ");
 async function open(id){cur=id;location.hash=id;det=await api("/api/event?id="+encodeURIComponent(id));renderList();const l=det.label,v=det.verdict;
  const recs=det.records.map(c=>{if(c.op==="renumber")return`<div class="card rec"><div class="meta">${c.change_id} · renumber · ${esc(c.section)}</div>Law <b>${esc(c.law_from)}</b> → Law <b>${esc(c.law_to)}</b> · text identical (no old/new wording to compare).</div>`;const[a,b]=diff(c.old_text,c.new_text);return`<div class="card rec"><div class="meta">${c.change_id} · ${c.op} · ${c.granularity} · ${esc(c.section)} · Law ${esc(c.law_from)}→${esc(c.law_to)}${c.similarity?" · sim "+c.similarity:""}</div><div class="grid"><div class="txt">${c.old_text?a:"<small>(none)</small>"}</div><div class="txt">${c.new_text?b:"<small>(none)</small>"}</div></div></div>`}).join("");
  const src=det.sources.map(s=>`<div class="card"><b>${s.id}</b> ${esc(s.title)}<br><small>${esc(s.publisher_or_author)} · ${esc(s.date)} · ${esc(s.type)}</small><br><small>${esc(s.reliability_note)}</small>${s.url_or_path&&s.url_or_path.startsWith("http")?`<br><a href="${esc(s.url_or_path)}" target="_blank" rel="noopener">source link</a>`:""}</div>`).join("");
  const gold=det.gold.map(g=>`<div class="card"><b>Rait Kerr serial ${g.serial}</b> (${esc(g.date)}, section ${esc(g.section)}, book p.${esc(g.page)}) <a href="/img/rk/${encodeURIComponent(g.page)}" target="_blank" rel="noopener">view book page</a><br>${esc(g.particulars)}</div>`).join("");
- const flags=[l.semantic_only==="1"?"wording only":"",l.scope_change==="1"?"may change scope":"",l.source_edition_issue==="1"?"edition-text problem":"",l.integrity==="suspect"?"source text doubtful":"",l.relocation_secondary?"also: text "+l.relocation_secondary.replace("_"," "):""].filter(Boolean).map(t=>`<span class="tag">${t}</span>`).join(" ");
- const cat=l.category+(l.subtype?" / "+l.subtype.replace(/_/g," "):"");
- $("#main").innerHTML=`<div class="top"><span class="pill c-${l.category}">${FRIENDLY[l.category]||l.category}</span> <b>${esc(pairTxt(l.pair))}</b> · ${esc(l.law_title||l.canonical_law||"")} · Law ${esc(l.law_from||"—")} → ${esc(l.law_to||"—")} <small>(${l.event_id})</small></div>
+ const flags=[l.semantic_only==="1"?"wording only":"",l.scope_change==="1"?"may change scope":"",l.source_edition_issue==="1"?"edition-text problem":"",l.integrity==="suspect"?"source text doubtful":"",l.form_secondary?"also: "+l.form_secondary.replace(/_/g," ")+(l.form_secondary_subtype&&l.form_secondary_subtype!=="N/A"?" ("+l.form_secondary_subtype.replace(/_/g," ")+")":""):""].filter(Boolean).map(t=>`<span class="tag">${t}</span>`).join(" ");
+ const sub=(a,b)=>a+(b&&b!=="N/A"?" / "+b.replace(/_/g," "):"");const cat="form: "+sub(l.form,l.form_subtype)+" · driver: "+sub(l.driver,l.driver_subtype)+" · origin: "+l.origin.replace(/_/g," ");
+ $("#main").innerHTML=`<div class="top"><span class="pill c-${pillKey(l)}">${FRIENDLY[pillKey(l)]||pillKey(l)}</span> <b>${esc(pairTxt(l.pair))}</b> · ${esc(l.law_title||l.canonical_law||"")} · Law ${esc(l.law_from||"—")} → ${esc(l.law_to||"—")} <small>(${l.event_id})</small></div>
  <div class="summary">${l.summary?esc(l.summary):"<i>No plain-English summary written for this row yet. See the full description below.</i>"}</div>
- <div class="cls">Label: <b>${esc(cat)}</b>${l.secondary_category?` (and ${esc(l.secondary_category)}${l.secondary_subtype?" / "+esc(l.secondary_subtype.replace(/_/g," ")):""})`:""} · confidence <b>${l.confidence}</b> · cause: <b title="${esc(BASIS[l.basis]||"")}">${l.basis}</b> <small>(${esc(BASIS[l.basis]||"")})</small> ${flags}</div>
+ <div class="cls">Label: <b>${esc(cat)}</b>${l.driver_secondary?` (second driver: ${esc(sub(l.driver_secondary,l.driver_secondary_subtype))})`:""} · confidence <b>${l.confidence}</b> · cause: <b title="${esc(BASIS[l.basis]||"")}">${l.basis}</b> <small>(${esc(BASIS[l.basis]||"")})</small> ${flags}</div>
  <div class="tabs"><button id="tlaw" onclick="showView('law')">Compare the Law's text</button><button id="trec" onclick="showView('rec')">Changed passages (${det.records.length})</button><label style="margin-left:12px"><input type="checkbox" id="hide" onchange="applyHide()"> hide unchanged text</label></div>
  <div id="lawpane"><small>loading…</small></div><div id="recpane" style="display:none"><small>Each passage is one sentence or clause the comparison found; a clause that was reworded or moved can show as a removal in one passage and an addition in another.</small>${recs}</div>
  <details><summary>Why it was labelled this way</summary><div class="card"><b>Rationale</b><div class="txt">${esc(l.rationale)}</div></div>${l.date_evidence?`<div class="card"><b>Dating</b><div class="txt">${esc(l.date_evidence)}</div></div>`:""}${l.notes?`<div class="card"><b>Notes</b><div class="txt">${esc(l.notes)}</div></div>`:""}<div class="card"><small>Label comes from: ${esc(l.label_ref)}</small></div></details>
@@ -104,7 +107,7 @@ async function open(id){cur=id;location.hash=id;det=await api("/api/event?id="+e
  <details><summary>Full technical description</summary><div class="card"><div class="txt">${esc(l.what_changed)}</div></div></details>
  <div id="bar"><div>Your verdict: <b>${v?v.status:"unreviewed"}</b> ${v?`<small>(${v.time})</small>`:""}</div>
  <textarea id="note" placeholder="Your note: what is wrong, or what you checked">${esc(v?v.note:"")}</textarea>
- <div class="grid" style="margin:6px 0"><input id="pc" placeholder="proposed category (if edited)" value="${esc(v?v.proposed_category:"")}"><input id="ps" placeholder="proposed subtype" value="${esc(v?v.proposed_subtype:"")}"></div>
+ <div class="grid" style="margin:6px 0"><input id="pc" placeholder="proposed form (if edited)" value="${esc(v?v.proposed_form:"")}"><input id="ps" placeholder="proposed driver" value="${esc(v?v.proposed_driver:"")}"><input id="po" placeholder="proposed origin" value="${esc(v?v.proposed_origin:"")}"></div>
  <button class="p" onclick="send('confirmed')">Confirm (c)</button> <button onclick="send('edited')">Edited (e)</button> <button onclick="send('rejected')">Reject (x)</button> <button onclick="send('needs_research')">Needs research (r)</button> <button onclick="send('unreviewed')">Clear</button></div>`;
  showView(view);$("#main").scrollTop=0}
 let view="law",lawCache={};
@@ -124,7 +127,7 @@ function applyHide(){const h=$("#hide")&&$("#hide").checked;document.querySelect
 async function showView(v){view=v;if(!$("#lawpane"))return;$("#lawpane").style.display=v==="law"?"":"none";$("#recpane").style.display=v==="rec"?"":"none";
  $("#tlaw").classList.toggle("on",v==="law");$("#trec").classList.toggle("on",v==="rec");
  if(v==="law"&&!$("#lawpane").dataset.done){const id=cur;try{const d=lawCache[id]||(lawCache[id]=await api("/api/law?id="+encodeURIComponent(id)));if(id!==cur)return;if(!d||!d.rows)throw new Error(d&&d.error?d.error+" (the server is probably an old copy: stop it and start review_app/server.py again)":"unexpected reply");$("#lawpane").innerHTML=renderLaw(d);$("#lawpane").dataset.done=1;applyHide()}catch(err){delete lawCache[id];if(id===cur)$("#lawpane").innerHTML="<p><b>Could not load the Law view:</b> "+esc(err.message)+"</p>"}}}
-async function send(status){if(!cur)return;await api("/api/verdict",{method:"POST",body:JSON.stringify({event_id:cur,status,note:$("#note").value,proposed_category:$("#pc").value,proposed_subtype:$("#ps").value})});
+async function send(status){if(!cur)return;await api("/api/verdict",{method:"POST",body:JSON.stringify({event_id:cur,status,note:$("#note").value,proposed_form:$("#pc").value,proposed_driver:$("#ps").value,proposed_origin:$("#po").value})});
  const e=events.find(x=>x.event_id===cur);if(e)e.status=status;const keep=$("#main").scrollTop;await load();await open(cur);$("#main").scrollTop=keep;if(status!=="unreviewed"&&status!=="edited")step(1)}
 function step(d){const i=events.findIndex(e=>e.event_id===cur);const n=events[Math.max(0,Math.min(events.length-1,i+d))];if(n)open(n.event_id)}
 document.addEventListener("keydown",ev=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;

@@ -8,7 +8,10 @@ Rules enforced ("no claim without evidence"):
   * every label other than UNCATEGORISED needs a rationale and at least one registered source id;
   * UNCATEGORISED must have basis 'none';
   * NOT_A_CHANGE labels must have basis 'derived';
-  * evidence ids must exist in data/evidence/sources.csv; category/subtype must exist in schema/taxonomy_v0.json.
+  * evidence ids must exist in data/evidence/sources.csv; category/subtype (the labellers' input vocabulary) must exist in
+    schema/label_input_vocabulary.json.
+Each validated label is then translated to the three axes of taxonomy v1.0 (schema/taxonomy_v1.json: form, driver, origin) by
+_taxonomy_v1.py, and labels/axes_overrides.json can set any of the new fields afterwards (e.g. a human decision on origin).
 
 Usage (from the repo root):
     .venv/bin/python rule_changes/scripts/08_build_labels.py
@@ -26,9 +29,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "rule_changes/labels"))
-TAX = json.load(open(ROOT / "rule_changes/schema/taxonomy_v0.json"))
-CATS = TAX["categories"]
-BASIS = set(TAX["basis_values"])
+sys.path.insert(0, str(ROOT / "rule_changes/scripts"))
+import _taxonomy_v1 as T1
+INPUT_VOCAB = json.load(open(ROOT / "rule_changes/schema/label_input_vocabulary.json"))   # labellers' vocabulary (v0.4), validated on input
+CATS = INPUT_VOCAB["categories"]
+TAX = json.load(open(ROOT / "rule_changes/schema/taxonomy_v1.json"))                    # output taxonomy (three axes)
+BASIS = set(TAX["evidence"]["basis_values"])
+AXES = {k: {v: (d["subtypes"] if isinstance(d, dict) and "subtypes" in d else []) for v, d in TAX["axes"][k]["values"].items()} for k in ("form", "driver", "origin")}
 SOURCES = {r["id"] for f_ in [ROOT / "rule_changes/data/evidence/sources.csv", *sorted((ROOT / "rule_changes/data/evidence").glob("new_sources_*.csv"))] for r in csv.DictReader(open(f_))}
 OUT = ROOT / "rule_changes/data/categories/event_labels_all.csv"
 OUT_POST = ROOT / "rule_changes/data/categories/post1947_event_labels.csv"
@@ -37,6 +44,7 @@ FIRST_YEAR = 1744
 
 KEYFILE = ROOT / "rule_changes/labels/keys.json"
 OVERRIDES = ROOT / "rule_changes/labels/overrides.json"
+AXES_OVERRIDES = ROOT / "rule_changes/labels/axes_overrides.json"
 VERDICTS = ROOT / "rule_changes/data/review/verdicts.jsonl"
 
 
@@ -78,6 +86,26 @@ def apply_override(l, e, ov, problems):
     l["notes"] = (l["notes"] + " " if l["notes"] else "") + "Corrected after verification: " + o.get("why", "")
     return l
 
+
+
+def load_axes_overrides():
+    """Post-translation corrections on the v1.0 fields (human or evidence-based decisions about form, driver or origin), guarded by the
+    event signature. Each entry: {event_id, sig, set: {form|form_subtype|form_secondary|...|driver|driver_subtype|origin: value}, why}."""
+    return {o["event_id"]: o for o in json.load(open(AXES_OVERRIDES))} if AXES_OVERRIDES.exists() else {}
+
+
+def check_axes(a, where):
+    """Validate the v1.0 fields of one event against schema/taxonomy_v1.json."""
+    assert a["form"] in AXES["form"], f"{where}: bad form {a['form']}"
+    assert a["form_subtype"] in AXES["form"][a["form"]], f"{where}: form_subtype {a['form_subtype']} not in form {a['form']}"
+    assert a["driver"] in AXES["driver"], f"{where}: bad driver {a['driver']}"
+    assert a["driver_subtype"] in AXES["driver"][a["driver"]], f"{where}: driver_subtype {a['driver_subtype']} not in driver {a['driver']}"
+    assert a["origin"] in AXES["origin"], f"{where}: bad origin {a['origin']}"
+    if a["form_secondary"]:
+        assert a["form_secondary"] in AXES["form"] and a["form_secondary_subtype"] in AXES["form"][a["form_secondary"]], f"{where}: bad form_secondary"
+    if a["driver_secondary"]:
+        assert a["driver_secondary"] in AXES["driver"] and a["driver_secondary_subtype"] in AXES["driver"][a["driver_secondary"]], f"{where}: bad driver_secondary"
+    assert (a["form"] == "not_a_change") == (a["driver"] == "N/A" and a["origin"] == "N/A") or a["form"] == "baseline", f"{where}: not_a_change must have driver and origin N/A"
 
 
 SUMMARY_FILES = sorted((ROOT / "rule_changes/labels").glob("summaries_*.json"))
@@ -329,6 +357,7 @@ def main():
     keys = json.load(open(KEYFILE)) if KEYFILE.exists() else {}
     OV = load_overrides()
     RL = load_relocations()
+    AXOV = load_axes_overrides()
     SUM = load_summaries()
     rows, missing, problems = [], [], []
     for p in sorted((ROOT / "rule_changes/data/events").glob("*.jsonl"), key=lambda p: int(p.stem.split("_")[0])):
@@ -349,14 +378,49 @@ def main():
             l = apply_override(l, e, OV, problems)
             l = apply_relocation(l, e, RL, problems)
             check(l, e)
+            ax = T1.translate(l["category"], l["subtype"], l["secondary_category"], l["secondary_subtype"], l.get("relocation_secondary", ""), int(is_semantic(l)))
+            ax["origin_note"] = "derived from driver"
+            o = AXOV.get(e["event_id"])
+            if o and o["sig"] != sig(e):
+                problems.append(f"{e['event_id']}: axes override skipped (event content changed since it was written)")
+                o = None
+            ax["axes_label_source"] = "mapped from v0.4 labels"
+            if o:
+                AXF = {"form", "form_subtype", "form_secondary", "form_secondary_subtype", "driver", "driver_subtype", "driver_secondary", "driver_secondary_subtype", "origin"}
+                bad = set(o["set"]) - AXF - {"basis", "confidence"}
+                assert not bad, f"{e['event_id']}: unknown override fields {bad}"
+                ax.update({k: v for k, v in o["set"].items() if k in AXF})
+                l = dict(l, **{k: v for k, v in o["set"].items() if k in ("basis", "confidence")})
+                assert l["basis"] in BASIS, f"{e['event_id']}: basis {l['basis']}"
+                for k, v in o.get("append", {}).items():
+                    l[k] = (l[k] + " " if l.get(k) else "") + v
+                for sid in o.get("evidence_add", []):
+                    assert sid in SOURCES, f"{e['event_id']}: unknown source {sid}"
+                    l["evidence"] = list(dict.fromkeys(list(l["evidence"]) + [sid]))
+                if "origin" in o["set"]:
+                    ax["origin_note"] = "override: " + o["why"]
+                else:
+                    ax["origin"] = T1.origin_of(ax["driver"], ax["driver_subtype"])
+                    ax["origin_note"] = "derived from driver (after axes override)"
+                ax["axes_label_source"] = o.get("source", "axes override")
+                l["notes"] = (l["notes"] + " " if l["notes"] else "") + "Axes override (" + ax["axes_label_source"] + "): " + o["why"]
+            check_axes(ax, f"{pair} {e['event_id']}")
+            semantic = ax["form"] == "wording"
+            scope = int(is_scope(l))
             rows.append(dict(event_id=e["event_id"], sig=sig(e), summary=summary_for(e, l, SUM), pair=pair, section=e["section"], canonical_law=e["canonical_law"],
                              law_title=e["law_title"], law_from=e["law_from"], law_to=e["law_to"], event_type=e["event_type"],
                              n_records=e["n_records"], numeric_audit=e["numeric_audit"]["verdict"],
-                             what_changed=l["what_changed"], category=l["category"], subtype=l["subtype"],
-                             secondary_category=l["secondary_category"], secondary_subtype=l["secondary_subtype"],
+                             what_changed=l["what_changed"], form=ax["form"], form_subtype=ax["form_subtype"],
+                             form_secondary=ax["form_secondary"], form_secondary_subtype=ax["form_secondary_subtype"],
+                             driver=ax["driver"], driver_subtype=ax["driver_subtype"],
+                             driver_secondary=ax["driver_secondary"], driver_secondary_subtype=ax["driver_secondary_subtype"],
+                             origin=ax["origin"], origin_note=ax["origin_note"], axes_label_source=ax["axes_label_source"],
                              confidence=l["confidence"], basis=l["basis"], rationale=l["rationale"],
                              evidence=";".join(l["evidence"]), date_evidence=l["date_evidence"], integrity=l["integrity"],
-                             notes=l["notes"], label_ref=l.get("_ref", "mechanical"), semantic_only=int(is_semantic(l)), scope_change=int(is_scope(l)), source_edition_issue=int(edition_issue(l)), relocation_secondary=l.get("relocation_secondary", ""), substantive_change=int((not is_semantic(l) or is_scope(l) or l["category"] == "RELOCATION" or bool(l.get("relocation_secondary"))) and l["category"] != "NOT_A_CHANGE" or l["category"] == "RELOCATION"), review_status=VERD.get(e["event_id"],{}).get("status","unreviewed"), reviewer_notes=VERD.get(e["event_id"],{}).get("note",""), taxonomy_version=TAX["version"]))
+                             notes=l["notes"], label_ref=l.get("_ref", "mechanical"), semantic_only=int(semantic), scope_change=scope,
+                             source_edition_issue=int(edition_issue(l)),
+                             substantive_change=int(ax["form"] in ("rule_content", "restructure") or (semantic and bool(scope))),
+                             review_status=VERD.get(e["event_id"],{}).get("status","unreviewed"), reviewer_notes=VERD.get(e["event_id"],{}).get("note",""), taxonomy_version=TAX["version"]))
     json.dump(keys, open(KEYFILE, "w"), indent=0, sort_keys=True)
     if rows:
         with open(OUT, "w", newline="") as f:
@@ -367,8 +431,9 @@ def main():
             w = csv.DictWriter(f, fieldnames=list(rows[0]))
             w.writeheader()
             w.writerows(r for r in rows if int(r["pair"].split("_")[0]) >= 1947)
-    c = Counter(r["category"] for r in rows)
-    print(f"{len(rows)} labelled, {len(missing)} events without a label; {dict(c)}")
+    print(f"{len(rows)} labelled, {len(missing)} events without a label")
+    for k in ("form", "driver", "origin"):
+        print(f"  {k}: {dict(Counter(r[k] for r in rows))}")
     print("without a label by pair:", dict(Counter(m[0] for m in missing)))
     if problems:
         print("LABEL RESOLUTION NOTES (merged = two hand labels now share one event, both kept; not found = the label's event no longer exists after pipeline fixes):")

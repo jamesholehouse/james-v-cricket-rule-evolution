@@ -19,14 +19,14 @@ Script: `scripts/12_density_dependence.py`. Outputs: `data/density/pair_table.cs
 Two levels, each on all editions and on "reliable" editions only (events and years summed across the 11 unreliable printings; density taken at the start of the merged gap):
 1. **Five aspect trees as five subpopulations.** Rule = provision. Births = `add`, suspensions = `remove`, revisions = other changes in `changes.csv`. Density = provisions
    present in the previous edition's tree. 174 edition gaps (137 reliable), 169 births.
-2. **The whole code.** Births = new-Law or new-provision events that are not relocations; suspensions = removals that are not relocations; density = words in the previous
-   edition (the code has no rule count that is comparable across editions). 43 gaps (32 reliable), 118 births.
+2. **The whole code.** Births = new-Law or new-provision events that are not restructures (moves, merges, splits, re-orderings; form = restructure under taxonomy v1.0); suspensions = removals that are not restructures; density = words in the previous
+   edition (the code has no rule count that is comparable across editions). 43 gaps (32 reliable), 114 births. (Under the older v0.4 categories only cross-Law relocations were excluded, giving 118 births and a whole-code exponent of +0.16 [-0.14, +0.46]; the aspect results are unchanged.)
 The gap between editions (1 to 19 years) is the exposure. The density exponent is the slope of log births per year on log density: 0 is a constant rate, 1 means births
 proportional to the number of rules (H1 in its strong form), negative means births slow as rules accumulate (H3).
 
 ## Findings (95% intervals from robust errors; see `figures/density/d3_density_coefficients.png`)
-1. **No clear density dependence in the pooled data.** Exponent about +0.1 (five aspects pooled, +0.08 [-0.40, +0.55], reliable editions) and +0.16 for the whole code
-   ([-0.14, +0.46]). Births per year are roughly flat as the rulebook fills. That is neither Schulz's clear decline nor the strong "rules breed rules" proportionality
+1. **No clear density dependence in the pooled data.** Exponent about +0.1 (five aspects pooled, +0.08 [-0.40, +0.55], reliable editions) and +0.11 for the whole code
+   ([-0.17, +0.40]). Births per year are roughly flat as the rulebook fills. That is neither Schulz's clear decline nor the strong "rules breed rules" proportionality
    (exponent 1). The negative-binomial check, which allows for the large overdispersion (Poisson dispersion 4 to 22), gives -0.39 [-1.05, +0.26] for the aspects.
 2. **The aspects differ.** Alone, follow-on (-1.66 [-3.24, -0.08]) and declaration (-1.37 [-2.40, -0.34]) show births slowing as they fill (reliable editions);
    L.B.W. (+0.79) and no-ball (+0.48) lean the other way but not significantly; wide ball (-0.25) is flat. Each has 22 to 74 births, so intervals are wide.

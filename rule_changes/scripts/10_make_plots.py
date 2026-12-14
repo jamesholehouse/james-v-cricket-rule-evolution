@@ -16,6 +16,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import _figsave  # noqa: F401  (also writes vector PDFs, PNG at >= 300 dpi)
 import numpy as np
 
 csv.field_size_limit(sys.maxsize)

@@ -83,7 +83,7 @@ Provenance of the 588 rule-content labels (column `axes_label_source`): 298 mapp
 
 ## 4. What the data show
 
-Figures are in `figures/` (refreshed from the final labels); `figures/forces/` is new. Numbers marked (d) depend on our inferred labels.
+Figures are in `figures/` (refreshed from the final labels); `figures/forces/` is new. Every figure exists as a vector PDF next to its PNG (PNGs are at 300 dpi or more); use the PDFs for the paper. Numbers marked (d) depend on our inferred labels.
 
 ### 4.1 The evolution of the Laws, on a time axis and a matches axis
 ![forces over time](figures/forces/f1_origin_through_time.png)

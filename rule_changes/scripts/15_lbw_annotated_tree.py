@@ -119,7 +119,7 @@ fig.legend(handles=[Patch(color=c, label=l) for _, l, c in ERAS], loc="upper rig
 out = ROOT / "figures/aspects/lbw_tree_annotated.pdf"
 with PdfPages(out) as pdf:
     pdf.savefig(fig)
-    fig.savefig(out.with_suffix(".png"), dpi=75)
+    fig.savefig(out.with_suffix(".png"), dpi=150)
     p2 = plt.figure(figsize=(18, 9))
     p2.text(0.04, 0.95, "Why the rules changed: the recorded reasons", fontsize=18, fontweight="bold", va="top")
     y = 0.85

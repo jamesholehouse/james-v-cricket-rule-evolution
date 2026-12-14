@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import _figsave  # noqa: F401  (also writes vector PDFs, PNG at >= 300 dpi)
 ROOT = Path(__file__).resolve().parents[1]
 p = pd.read_csv(ROOT / "data/density/pair_table.csv")
 p = p[p.level == "code"]

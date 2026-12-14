@@ -161,7 +161,7 @@ class Doc:
             h, w = maxh, maxh * iw / ih
         self.need(h + 0.1)
         ax = self.fig.add_axes([ML / W, (self.y - h) / H, w / W, h / H])
-        ax.imshow(img)
+        ax.imshow(img, interpolation="none")
         ax.axis("off")
         self.y -= h + 0.12
 

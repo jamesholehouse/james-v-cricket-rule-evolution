@@ -132,7 +132,7 @@ def build(a, name, title, unreliable):
     out = ROOT / f"figures/aspects/{a}_tree_annotated.pdf"
     with PdfPages(out) as pdf:
         pdf.savefig(fig)
-        fig.savefig(out.with_suffix(".png"), dpi=60)
+        fig.savefig(out.with_suffix(".png"), dpi=150)
         plt.close(fig)
         note = ("Each reason is the label of the whole Law change in which the rule was added or altered, so it can cover more than that one rule. Reasons were drafted by an AI and have not "
                 "been checked by a person; 'stated' means a source states it, 'inferred' or 'conjecture' means it does not. Years are the first dataset edition that prints a rule, which can lag "

@@ -1,0 +1,25 @@
+group,gaps_used,exposure,dispersion_index,p_value,events,n_gaps
+G1,all gaps,per year,15.7317044477981,0.0,93,43
+G1,all gaps,per word-year,5.198943769684345,0.0,93,43
+G1,without recodification gaps,per year,3.2856741477699587,1.8752344121963915e-10,38,36
+G1,without recodification gaps,per word-year,4.253018092723405,5.551115123125783e-16,38,36
+G2,all gaps,per year,19.423517145899243,0.0,103,43
+G2,all gaps,per word-year,3.452882959795705,2.9387603461827894e-13,103,43
+G2,without recodification gaps,per year,5.358016745159605,0.0,39,36
+G2,without recodification gaps,per word-year,1.7964742856945815,0.002629171972263089,39,36
+G3,all gaps,per year,4.007920344313568,0.0,124,43
+G3,all gaps,per word-year,8.348314821250218,0.0,124,43
+G3,without recodification gaps,per year,2.856585902695635,3.6022754112963185e-08,61,36
+G3,without recodification gaps,per word-year,5.547249470773763,0.0,61,36
+G4,all gaps,per year,2.038588879094582,8.159007028540888e-05,39,43
+G4,all gaps,per word-year,3.624374640971257,2.0761170560490427e-14,39,43
+G4,without recodification gaps,per year,1.0487408998686347,0.38968201906355593,18,36
+G4,without recodification gaps,per word-year,1.8796271835007623,0.0012448036685970276,18,36
+G5,all gaps,per year,24.74809334816669,0.0,223,43
+G5,all gaps,per word-year,42.98729535309907,0.0,223,43
+G5,without recodification gaps,per year,33.61576790189761,0.0,120,36
+G5,without recodification gaps,per word-year,54.80134869606564,0.0,120,36
+all,all gaps,per year,36.239696026490016,0.0,588,43
+all,all gaps,per word-year,30.304427638100893,0.0,588,43
+all,without recodification gaps,per year,23.973257007814578,0.0,277,36
+all,without recodification gaps,per word-year,34.52999082457001,0.0,277,36

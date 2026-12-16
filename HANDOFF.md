@@ -152,3 +152,9 @@ split and parented. Edition lag makes timing coarse.
 ## Related but separate
 The old laptop's session was opened in `jamesholehouse`'s Regulatory-Proteome-Scaling project, a different study. Nothing there is needed for
 the cricket work.
+
+## Update 2026-12-15
+- `PROJECT_SUMMARY.md` was restructured into a short 8-page summary (rendered to `PROJECT_SUMMARY.pdf`); the long version is `PROJECT_SUMMARY_DETAIL.md`.
+- New: `scripts/23_dynamics_groups.py` (five derived mechanism groups, f12), `24_neutral_vs_adaptive.py` (Kimura-style tests, f13, exploratory), `25_headline_figures.py` (`figures/headline/H1-H3`).
+- Next: relabel the 298 v0.4-mapped rule-content events under v1.0 (era comparisons of G1/G3 depend on it); provision lifetimes and Law-level rate heterogeneity for the Kimura step.
+- Nothing from this session is committed or pushed.

@@ -1,0 +1,589 @@
+event_id,pair,driver_subtype,origin,group,axes_label_source
+1755_1774_E002,1755_1774,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1755_1774_E003,1755_1774,fairness_spirit,endogenous_play,G3,inferred_batch_1755_1857
+1755_1774_E004,1755_1774,betting_stakes,exogenous,G4,mapped from v0.4 labels
+1755_1774_E005,1755_1774,gap_filling,endogenous_rulebook,G1,inferred_batch_1755_1857
+1755_1774_E006,1755_1774,equipment_exploit,endogenous_play,G1,mapped from v0.4 labels
+1755_1774_E007,1755_1774,single_incident,endogenous_play,G1,mapped from v0.4 labels
+1755_1774_E008,1755_1774,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1755_1774_E010,1755_1774,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1755_1774_E011,1755_1774,fairness_spirit,endogenous_play,G3,owner_test_set
+1755_1774_E012,1755_1774,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1774_1785_E012,1774_1785,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1786_1788_E002,1786_1788,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1786_1788_E003,1786_1788,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1786_1788_E005,1786_1788,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1786_1788_E006,1786_1788,betting_stakes,exogenous,G4,mapped from v0.4 labels
+1786_1788_E007,1786_1788,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1786_1788_E009,1786_1788,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1786_1788_E011,1786_1788,quality_of_play,unknown,G3,mapped from v0.4 labels
+1786_1788_E013,1786_1788,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1788_1803_E001,1788_1803,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1788_1803_E002,1788_1803,dress_fashion,exogenous,G4,mapped from v0.4 labels
+1788_1803_E004,1788_1803,drafting_omission,endogenous_rulebook,G5,inferred_batch_1755_1857
+1788_1803_E005,1788_1803,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1803_1806_E002,1803_1806,fairness_spirit,endogenous_play,G3,owner_test_set
+1803_1806_E003,1803_1806,documentary_first_appearance,endogenous_rulebook,G5,mapped from v0.4 labels
+1803_1806_E004,1803_1806,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+1803_1806_E006,1803_1806,single_incident,endogenous_play,G1,mapped from v0.4 labels
+1803_1806_E007,1803_1806,consequential,endogenous_rulebook,G2,inferred_batch_1755_1857
+1803_1806_E008,1803_1806,bowling_innovation,endogenous_play,G1,mapped from v0.4 labels
+1803_1806_E009,1803_1806,gap_filling,endogenous_rulebook,G1,inferred_batch_1755_1857
+1809_1816_E009,1809_1816,bowling_innovation,endogenous_play,G1,mapped from v0.4 labels
+1816_1820_E005,1816_1820,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1816_1820_E006,1816_1820,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1816_1820_E010,1816_1820,gap_filling,endogenous_rulebook,G1,inferred_batch_1755_1857
+1820_1823_E002,1820_1823,fairness_spirit,endogenous_play,G3,inferred_batch_1755_1857
+1820_1823_E003,1820_1823,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1820_1823_E008,1820_1823,documentary_first_appearance,endogenous_rulebook,G5,mapped from v0.4 labels
+1820_1823_E009,1820_1823,documentary_first_appearance,endogenous_rulebook,G5,mapped from v0.4 labels
+1820_1823_E012,1820_1823,codification_definition,endogenous_rulebook,G5,owner_test_set
+1820_1823_E013,1820_1823,fairness_spirit,endogenous_play,G3,inferred_batch_1755_1857
+1820_1823_E014,1820_1823,ground_and_pitch,exogenous,G4,inferred_batch_1755_1857
+1820_1823_E017,1820_1823,bowler_batsman_balance,endogenous_play,G3,owner_test_set
+1820_1823_E022,1820_1823,bowler_batsman_balance,endogenous_play,G3,owner_test_set
+1823_1828_E004,1823_1828,drafting_omission,endogenous_rulebook,G5,owner_confirmed_proposal
+1823_1828_E040,1823_1828,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1823_1828_E059,1823_1828,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1828_1830_E004,1828_1830,codification_definition,endogenous_rulebook,G5,inferred_batch_1755_1857
+1830_1835_E002,1830_1835,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1830_1835_E003,1830_1835,bowling_innovation,endogenous_play,G1,mapped from v0.4 labels
+1830_1835_E006,1830_1835,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1830_1835_E007,1830_1835,quality_of_play,unknown,G3,mapped from v0.4 labels
+1830_1835_E008,1830_1835,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1830_1835_E009,1830_1835,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1830_1835_E015,1830_1835,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1830_1835_E017,1830_1835,gap_filling,endogenous_rulebook,G1,inferred_batch_1830_1992
+1830_1835_E020,1830_1835,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1830_1835_E025,1830_1835,gap_filling,endogenous_rulebook,G1,owner_test_set
+1830_1835_E027,1830_1835,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1830_1835_E030,1830_1835,legislated_practice,endogenous_play,G3,inferred_batch_1830_1992
+1830_1835_E032,1830_1835,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1830_1835_E033,1830_1835,legislated_practice,endogenous_play,G3,inferred_batch_1830_1992
+1830_1835_E035,1830_1835,fairness_spirit,endogenous_play,G3,inferred_batch_1830_1992
+1830_1835_E037,1830_1835,time_saving,exogenous,G4,inferred_batch_1830_1992
+1830_1835_E043,1830_1835,legislated_practice,endogenous_play,G3,owner_confirmed_proposal
+1830_1835_E046,1830_1835,betting_stakes,exogenous,G4,mapped from v0.4 labels
+1830_1835_E047,1830_1835,betting_stakes,exogenous,G4,mapped from v0.4 labels
+1830_1835_E048,1830_1835,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1830_1992
+1830_1835_E049,1830_1835,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1830_1992
+1830_1835_E050,1830_1835,avoid_draws,unknown,G3,mapped from v0.4 labels
+1830_1835_E051,1830_1835,legislated_practice,endogenous_play,G3,inferred_batch_1830_1992
+1830_1835_E052,1830_1835,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1830_1835_E055,1830_1835,ground_and_pitch,exogenous,G4,inferred_batch_1830_1992
+1830_1835_E057,1830_1835,bowler_batsman_balance,endogenous_play,G3,owner_test_set
+1835_1857_E003,1835_1857,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1835_1857_E011,1835_1857,fairness_spirit,endogenous_play,G3,owner_test_set
+1835_1857_E012,1835_1857,consequential,endogenous_rulebook,G2,inferred_batch_1755_1857
+1835_1857_E013,1835_1857,fairness_spirit,endogenous_play,G3,inferred_batch_1755_1857
+1835_1857_E014,1835_1857,fairness_spirit,endogenous_play,G3,inferred_batch_1755_1857
+1835_1857_E026,1835_1857,ground_and_pitch,endogenous_play,G3,inferred_batch_1755_1857
+1857_1884_E001,1857_1884,reorganisation,endogenous_rulebook,G5,inferred_batch_1857_1968
+1857_1884_E002,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E004,1857_1884,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1857_1884_E005,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E006,1857_1884,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1857_1884_E008,1857_1884,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E010,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E011,1857_1884,bowling_innovation,endogenous_play,G1,mapped from v0.4 labels
+1857_1884_E014,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E017,1857_1884,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1857_1884_E019,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E021,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E023,1857_1884,consolidation,endogenous_rulebook,G5,inferred_batch_1857_1968
+1857_1884_E024,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E025,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E027,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E028,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E031,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E033,1857_1884,consolidation,endogenous_rulebook,G5,inferred_batch_1857_1968
+1857_1884_E037,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E038,1857_1884,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E040,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E041,1857_1884,fairness_spirit,endogenous_play,G3,owner_test_set
+1857_1884_E042,1857_1884,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E044,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E046,1857_1884,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E047,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E049,1857_1884,legislated_practice,endogenous_play,G3,inferred_batch_1857_1968
+1857_1884_E051,1857_1884,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E054,1857_1884,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+1857_1884_E055,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E056,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E057,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E059,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E063,1857_1884,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E064,1857_1884,tactic_abuse,endogenous_play,G1,mapped from v0.4 labels
+1857_1884_E067,1857_1884,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E068,1857_1884,gap_filling,endogenous_rulebook,G1,inferred_batch_1857_1968
+1857_1884_E069,1857_1884,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1857_1884_E070,1857_1884,avoid_draws,unknown,G3,mapped from v0.4 labels
+1857_1884_E071,1857_1884,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1857_1884_E075,1857_1884,ground_and_pitch,endogenous_play,G3,owner_test_set
+1884_1890_E011,1884_1890,time_saving,exogenous,G4,mapped from v0.4 labels
+1884_1890_E012,1884_1890,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1884_1890_E023,1884_1890,avoid_draws,unknown,G3,mapped from v0.4 labels
+1892_1896_E008,1892_1896,tactic_abuse,endogenous_play,G1,mapped from v0.4 labels
+1896_1900_E012,1896_1900,avoid_draws,unknown,G3,mapped from v0.4 labels
+1896_1900_E017,1896_1900,time_saving,exogenous,G4,mapped from v0.4 labels
+1896_1900_E029,1896_1900,tactic_abuse,endogenous_play,G1,mapped from v0.4 labels
+1896_1900_E034,1896_1900,avoid_draws,unknown,G3,mapped from v0.4 labels
+1900_1902_E002,1900_1902,avoid_draws,unknown,G3,mapped from v0.4 labels
+1900_1902_E004,1900_1902,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E018,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E019,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E020,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E022,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E025,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E027,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E028,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E029,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E030,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E031,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E032,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E033,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E034,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E035,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E036,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E037,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E038,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E039,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E040,1900_1902,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+1900_1902_E041,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E042,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E043,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E044,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E045,1900_1902,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E047,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E048,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E049,1900_1902,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E050,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E051,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E052,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E053,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E055,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E057,1900_1902,avoid_draws,unknown,G3,mapped from v0.4 labels
+1900_1902_E058,1900_1902,avoid_draws,unknown,G3,mapped from v0.4 labels
+1900_1902_E060,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1900_1902_E061,1900_1902,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1902_1906_E003,1902_1906,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1902_1906_E014,1902_1906,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1902_1906_E015,1902_1906,avoid_draws,unknown,G3,mapped from v0.4 labels
+1902_1906_E016,1902_1906,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1902_1906_E017,1902_1906,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1902_1906_E018,1902_1906,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1906_1908_E003,1906_1908,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1906_1908_E004,1906_1908,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1906_1908_E005,1906_1908,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1906_1908_E009,1906_1908,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1906_1908_E012,1906_1908,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1906_1908_E013,1906_1908,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1908_1910_E013,1908_1910,avoid_draws,unknown,G3,mapped from v0.4 labels
+1908_1910_E014,1908_1910,ground_and_pitch,exogenous,G4,owner_decision_ground_origin
+1910_1911_E003,1910_1911,legislated_practice,endogenous_play,G3,inferred_batch_1910_1932
+1910_1911_E012,1910_1911,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1911_1913_E004,1911_1913,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1911_1913_E006,1911_1913,consolidation,endogenous_rulebook,G5,inferred_batch_1910_1932
+1911_1913_E008,1911_1913,recurring_situation,endogenous_play,G1,owner_test_set
+1911_1913_E013,1911_1913,fairness_spirit,endogenous_play,G3,owner_test_set
+1913_1914_E007,1913_1914,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1913_1914_E014,1913_1914,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1913_1914_E021,1913_1914,avoid_draws,unknown,G3,mapped from v0.4 labels
+1918_1920_E028,1918_1920,avoid_draws,unknown,G3,mapped from v0.4 labels
+1920_1923_E014,1920_1923,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1920_1923_E034,1920_1923,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1920_1923_E035,1920_1923,ground_and_pitch,endogenous_play,G3,inferred_batch_1910_1932
+1923_1932_E002,1923_1932,fairness_spirit,endogenous_play,G3,inferred_batch_1910_1932
+1923_1932_E005,1923_1932,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1923_1932_E009,1923_1932,fairness_spirit,endogenous_play,G3,owner_test_set
+1923_1932_E013,1923_1932,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1923_1932_E017,1923_1932,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1923_1932_E021,1923_1932,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1923_1932_E022,1923_1932,gap_filling,endogenous_rulebook,G1,owner_test_set
+1923_1932_E023,1923_1932,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1923_1932_E025,1923_1932,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1923_1932_E028,1923_1932,equipment_manufacture,exogenous,G4,mapped from v0.4 labels
+1923_1932_E029,1923_1932,drafting_omission,endogenous_rulebook,G5,inferred_batch_1910_1932
+1923_1932_E035,1923_1932,avoid_draws,unknown,G3,mapped from v0.4 labels
+1923_1932_E036,1923_1932,avoid_draws,unknown,G3,mapped from v0.4 labels
+1923_1932_E037,1923_1932,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1923_1932_E038,1923_1932,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1923_1932_E039,1923_1932,ground_and_pitch,endogenous_play,G3,owner_test_set
+1932_1939_E001,1932_1939,codification_definition,endogenous_rulebook,G5,inferred_batch_1932_1947
+1932_1939_E002,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E004,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E006,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E007,1932_1939,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E008,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E009,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E011,1932_1939,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E012,1932_1939,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E013,1932_1939,consequential,endogenous_rulebook,G2,inferred_batch_1932_1947
+1932_1939_E015,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E016,1932_1939,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1932_1939_E017,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E019,1932_1939,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1932_1939_E020,1932_1939,recurring_situation,endogenous_play,G1,owner_training_set
+1932_1939_E021,1932_1939,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E022,1932_1939,fairness_spirit,endogenous_play,G3,inferred_batch_1932_1947
+1932_1939_E023,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E025,1932_1939,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E026,1932_1939,codification_definition,endogenous_rulebook,G5,inferred_batch_1932_1947
+1932_1939_E027,1932_1939,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1932_1939_E029,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E030,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E031,1932_1939,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E032,1932_1939,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1932_1939_E037,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E038,1932_1939,fairness_spirit,endogenous_play,G3,owner_test_set
+1932_1939_E039,1932_1939,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E040,1932_1939,tactic_abuse,endogenous_play,G1,mapped from v0.4 labels
+1932_1939_E041,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E042,1932_1939,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E043,1932_1939,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1932_1947
+1932_1939_E044,1932_1939,gap_filling,endogenous_rulebook,G1,owner_test_set
+1932_1939_E045,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E047,1932_1939,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1932_1939_E048,1932_1939,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1932_1939_E049,1932_1939,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1932_1947
+1932_1939_E050,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E051,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E052,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E053,1932_1939,medical_safety,exogenous,G4,mapped from v0.4 labels
+1932_1939_E054,1932_1939,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1932_1939_E056,1932_1939,ground_and_pitch,endogenous_play,G3,owner_test_set
+1939_1947_E002,1939_1947,no_cause_stated,unknown,U,mapped from v0.4 labels
+1939_1947_E003,1939_1947,no_cause_stated,unknown,U,mapped from v0.4 labels
+1939_1947_E004,1939_1947,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E006,1939_1947,elasticity_for_conditions,unknown,G3,mapped from v0.4 labels
+1939_1947_E007,1939_1947,ground_and_pitch,exogenous,G4,inferred_batch_1932_1947
+1939_1947_E009,1939_1947,elasticity_for_conditions,unknown,G3,mapped from v0.4 labels
+1939_1947_E011,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1932_1947
+1939_1947_E012,1939_1947,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1939_1947_E018,1939_1947,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E019,1939_1947,consolidation,endogenous_rulebook,G5,inferred_batch_1932_1947
+1939_1947_E020,1939_1947,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1939_1947_E021,1939_1947,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+1939_1947_E023,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E024,1939_1947,codification_definition,endogenous_rulebook,G5,inferred_batch_1932_1947
+1939_1947_E026,1939_1947,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E027,1939_1947,elasticity_for_conditions,unknown,G3,mapped from v0.4 labels
+1939_1947_E028,1939_1947,consequential,endogenous_rulebook,G2,inferred_batch_1932_1947
+1939_1947_E031,1939_1947,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E032,1939_1947,consolidation,endogenous_rulebook,G5,inferred_batch_1932_1947
+1939_1947_E034,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E036,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E040,1939_1947,tactic_abuse,endogenous_play,G1,inferred_batch_1932_1947
+1939_1947_E042,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E045,1939_1947,legislated_practice,endogenous_play,G3,inferred_batch_1932_1947
+1939_1947_E048,1939_1947,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1939_1947_E049,1939_1947,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E050,1939_1947,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E051,1939_1947,fairness_spirit,endogenous_play,G3,inferred_batch_1932_1947
+1939_1947_E054,1939_1947,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E059,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E060,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E061,1939_1947,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E062,1939_1947,gap_filling,endogenous_rulebook,G1,inferred_batch_1932_1947
+1939_1947_E064,1939_1947,fairness_spirit,endogenous_play,G3,owner_test_set
+1939_1947_E065,1939_1947,drafting_omission,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E068,1939_1947,fairness_spirit,endogenous_play,G3,owner_test_set
+1939_1947_E070,1939_1947,fairness_spirit,endogenous_play,G3,inferred_batch_1932_1947
+1939_1947_E072,1939_1947,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1939_1947_E076,1939_1947,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1939_1947_E077,1939_1947,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1939_1947_E081,1939_1947,elasticity_for_conditions,unknown,G3,mapped from v0.4 labels
+1939_1947_E082,1939_1947,no_cause_stated,unknown,U,mapped from v0.4 labels
+1939_1947_E086,1939_1947,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1939_1947_E089,1939_1947,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1947_1952_E001,1947_1952,codification_definition,endogenous_rulebook,G5,inferred_batch_1857_1968
+1947_1952_E002,1947_1952,ground_and_pitch,endogenous_play,G3,inferred_batch_1857_1968
+1947_1952_E003,1947_1952,ground_and_pitch,endogenous_play,G3,inferred_batch_1857_1968
+1947_1952_E005,1947_1952,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1947_1952_E007,1947_1952,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1947_1952_E009,1947_1952,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1947_1952_E012,1947_1952,fairness_spirit,endogenous_play,G3,owner_test_set
+1947_1952_E014,1947_1952,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1947_1952_E016,1947_1952,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1947_1952_E018,1947_1952,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1947_1952_E023,1947_1952,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1947_1952_E025,1947_1952,time_saving,exogenous,G4,owner_test_set
+1947_1952_E030,1947_1952,consequential,endogenous_rulebook,G2,inferred_batch_1857_1968
+1947_1952_E037,1947_1952,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1947_1952_E039,1947_1952,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1952_1962_E001,1952_1962,ground_and_pitch,exogenous,G4,inferred_batch_1830_1992
+1952_1962_E002,1952_1962,time_saving,endogenous_play,G4,owner_test_set
+1952_1962_E003,1952_1962,consequential,endogenous_rulebook,G2,inferred_batch_1830_1992
+1952_1962_E004,1952_1962,gap_filling,endogenous_rulebook,G1,inferred_batch_1830_1992
+1952_1962_E005,1952_1962,tactic_abuse,endogenous_play,G1,inferred_batch_1830_1992
+1952_1962_E008,1952_1962,gap_filling,endogenous_rulebook,G1,inferred_batch_1830_1992
+1952_1962_E010,1952_1962,legislated_practice,endogenous_play,G3,owner_confirmed_proposal
+1952_1962_E013,1952_1962,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1952_1962_E015,1952_1962,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1952_1962_E016,1952_1962,tactic_abuse,endogenous_play,G1,inferred_batch_1830_1992
+1952_1962_E017,1952_1962,fairness_spirit,endogenous_play,G3,owner_test_set
+1952_1962_E018,1952_1962,fairness_spirit,endogenous_play,G3,inferred_batch_1830_1992
+1952_1962_E020,1952_1962,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1962_1968_E001,1962_1968,ground_and_pitch,endogenous_play,G3,inferred_batch_1857_1968
+1962_1968_E004,1962_1968,gap_filling,endogenous_rulebook,G1,owner_test_set
+1962_1968_E005,1962_1968,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1962_1968_E006,1962_1968,gap_filling,endogenous_rulebook,G1,inferred_batch_1857_1968
+1962_1968_E011,1962_1968,tactic_abuse,endogenous_play,G1,inferred_batch_1857_1968
+1962_1968_E015,1962_1968,gap_filling,endogenous_rulebook,G1,owner_test_set
+1962_1968_E019,1962_1968,ground_and_pitch,exogenous,G4,inferred_batch_1857_1968
+1962_1968_E020,1962_1968,bowler_batsman_balance,endogenous_play,G3,inferred_batch_1857_1968
+1968_1980_E002,1968_1980,ground_and_pitch,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E003,1968_1980,ground_and_pitch,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E005,1968_1980,ground_and_pitch,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E006,1968_1980,ground_and_pitch,exogenous,G4,owner_training_set
+1968_1980_E008,1968_1980,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1968_1980
+1968_1980_E009,1968_1980,fairness_spirit,endogenous_play,G3,owner_test_set
+1968_1980_E013,1968_1980,gap_filling,endogenous_rulebook,G1,inferred_batch_1968_1980
+1968_1980_E014,1968_1980,no_cause_stated,unknown,U,mapped from v0.4 labels
+1968_1980_E015,1968_1980,gap_filling,endogenous_rulebook,G1,inferred_batch_1968_1980
+1968_1980_E016,1968_1980,codification_definition,endogenous_rulebook,G5,inferred_batch_1968_1980
+1968_1980_E017,1968_1980,fairness_spirit,endogenous_play,G3,owner_test_set
+1968_1980_E019,1968_1980,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1968_1980
+1968_1980_E020,1968_1980,gap_filling,endogenous_rulebook,G1,inferred_batch_1968_1980
+1968_1980_E028,1968_1980,tactic_abuse,endogenous_play,G1,owner_confirmed_proposal
+1968_1980_E029,1968_1980,fairness_spirit,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E030,1968_1980,fairness_spirit,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E032,1968_1980,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1968_1980
+1968_1980_E036,1968_1980,fairness_spirit,endogenous_play,G3,owner_test_set
+1968_1980_E041,1968_1980,legislated_practice,endogenous_play,G3,owner_confirmed_proposal
+1968_1980_E043,1968_1980,medical_safety,exogenous,G4,owner_confirmed_proposal
+1968_1980_E047,1968_1980,fairness_spirit,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E048,1968_1980,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+1968_1980_E050,1968_1980,fairness_spirit,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E053,1968_1980,legislated_practice,endogenous_play,G3,inferred_batch_1968_1980
+1968_1980_E054,1968_1980,tactic_abuse,endogenous_play,G1,owner_confirmed_proposal
+1968_1980_E055,1968_1980,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+1968_1980_E056,1968_1980,fairness_spirit,endogenous_play,G3,owner_test_set
+1968_1980_E060,1968_1980,no_cause_stated,unknown,U,mapped from v0.4 labels
+1968_1980_E061,1968_1980,equipment_manufacture,exogenous,G4,owner_confirmed_proposal
+1968_1980_E062,1968_1980,ground_and_pitch,exogenous,G4,owner_test_set
+1968_1980_E063,1968_1980,fairness_spirit,endogenous_play,G3,inferred_batch_1968_1980
+1980_1992_E001,1980_1992,fairness_spirit,endogenous_play,G3,inferred_batch_1830_1992
+1980_1992_E003,1980_1992,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1830_1992
+1980_1992_E005,1980_1992,fairness_spirit,endogenous_play,G3,inferred_batch_1830_1992
+1980_1992_E006,1980_1992,medical_safety,exogenous,G4,owner_test_set
+1980_1992_E008,1980_1992,consequential,endogenous_rulebook,G2,inferred_batch_1830_1992
+1980_1992_E012,1980_1992,no_cause_stated,unknown,U,mapped from v0.4 labels
+1980_1992_E014,1980_1992,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+1980_1992_E015,1980_1992,consequential,endogenous_rulebook,G2,inferred_batch_1830_1992
+1980_1992_E016,1980_1992,gap_filling,endogenous_rulebook,G1,owner_test_set
+1992_2000_E002,1992_2000,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+1992_2000_E004,1992_2000,ground_and_pitch,endogenous_play,G3,inferred_batch_1992_2000
+1992_2000_E005,1992_2000,ground_and_pitch,endogenous_play,G3,inferred_batch_1992_2000
+1992_2000_E006,1992_2000,ground_and_pitch,exogenous,G4,inferred_batch_1992_2000
+1992_2000_E007,1992_2000,time_saving,exogenous,G4,owner_test_set
+1992_2000_E009,1992_2000,gap_filling,endogenous_rulebook,G1,inferred_batch_1992_2000
+1992_2000_E011,1992_2000,codification_definition,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E012,1992_2000,consolidation,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E014,1992_2000,fairness_spirit,endogenous_play,G3,owner_test_set
+1992_2000_E016,1992_2000,codification_definition,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E017,1992_2000,codification_definition,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E018,1992_2000,codification_definition,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E019,1992_2000,gap_filling,endogenous_rulebook,G1,inferred_batch_1992_2000
+1992_2000_E020,1992_2000,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E021,1992_2000,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+1992_2000_E022,1992_2000,recurring_situation,endogenous_play,G1,owner_test_set
+1992_2000_E023,1992_2000,legislated_practice,endogenous_play,G3,owner_training_set
+1992_2000_E024,1992_2000,gap_filling,endogenous_rulebook,G1,inferred_batch_1992_2000
+1992_2000_E025,1992_2000,bowler_batsman_balance,endogenous_play,G3,inferred_batch_1992_2000
+1992_2000_E032,1992_2000,notes_revision,endogenous_rulebook,G5,mapped from v0.4 labels
+1992_2000_E033,1992_2000,gap_filling,endogenous_rulebook,G1,inferred_batch_1992_2000
+1992_2000_E034,1992_2000,legislated_practice,endogenous_play,G3,owner_confirmed_proposal
+1992_2000_E036,1992_2000,codification_definition,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E037,1992_2000,tactic_abuse,endogenous_play,G1,owner_test_set
+1992_2000_E038,1992_2000,gap_filling,endogenous_rulebook,G1,inferred_batch_1992_2000
+1992_2000_E042,1992_2000,consequential,endogenous_rulebook,G2,inferred_batch_1992_2000
+1992_2000_E043,1992_2000,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+1992_2000_E047,1992_2000,equipment_manufacture,exogenous,G4,owner_test_set
+1992_2000_E048,1992_2000,equipment_manufacture,exogenous,G4,inferred_batch_1992_2000
+1992_2000_E049,1992_2000,consolidation,endogenous_rulebook,G5,inferred_batch_1992_2000
+1992_2000_E052,1992_2000,equipment_manufacture,exogenous,G4,inferred_batch_1992_2000
+1992_2000_E055,1992_2000,equipment_manufacture,exogenous,G4,inferred_batch_1992_2000
+1992_2000_E056,1992_2000,codification_definition,endogenous_rulebook,G5,inferred_batch_1992_2000
+2000_2008_E001,2000_2008,codification_definition,endogenous_rulebook,G5,inferred_batch_2000_2008
+2000_2008_E003,2000_2008,equipment_manufacture,exogenous,G4,owner_test_set
+2000_2008_E005,2000_2008,conflict_resolution,endogenous_rulebook,G2,owner_confirmed_proposal
+2000_2008_E007,2000_2008,tactic_abuse,endogenous_play,G1,owner_test_set
+2000_2008_E008,2000_2008,tactic_abuse,endogenous_play,G1,inferred_batch_2000_2008
+2000_2008_E009,2000_2008,tactic_abuse,endogenous_play,G1,inferred_batch_2000_2008
+2000_2008_E013,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E014,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E015,2000_2008,conflict_resolution,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E017,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E018,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E019,2000_2008,conflict_resolution,endogenous_rulebook,G2,owner_test_set
+2000_2008_E020,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E023,2000_2008,recurring_situation,endogenous_play,G1,inferred_batch_2000_2008
+2000_2008_E035,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E036,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E040,2000_2008,equipment_manufacture,exogenous,G4,owner_test_set
+2000_2008_E041,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E042,2000_2008,conflict_resolution,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E044,2000_2008,conflict_resolution,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E045,2000_2008,medical_safety,endogenous_play,G4,owner_test_set
+2000_2008_E046,2000_2008,fairness_spirit,endogenous_play,G3,inferred_batch_2000_2008
+2000_2008_E048,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E049,2000_2008,consequential,endogenous_rulebook,G2,inferred_batch_2000_2008
+2000_2008_E053,2000_2008,equipment_manufacture,exogenous,G4,inferred_batch_2000_2008
+2008_2010_E002,2008_2010,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2008_2010_E003,2008_2010,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2008_2010_E010,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E011,2008_2010,ground_and_pitch,endogenous_play,G3,inferred_batch_2008_2010
+2008_2010_E012,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,owner_test_set
+2008_2010_E015,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E018,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E019,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E020,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E024,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E025,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E026,2008_2010,ground_and_pitch,endogenous_play,G3,inferred_batch_2008_2010
+2008_2010_E028,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E029,2008_2010,tactic_abuse,endogenous_play,G1,inferred_batch_2008_2010
+2008_2010_E030,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E033,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E034,2008_2010,consolidation,endogenous_rulebook,G5,owner_confirmed_proposal
+2008_2010_E037,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E038,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E039,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E040,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E043,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E044,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E045,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E046,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E047,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2008_2010_E048,2008_2010,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2008_2010_E049,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E050,2008_2010,tactic_abuse,endogenous_play,G1,inferred_batch_2008_2010
+2008_2010_E051,2008_2010,conflict_resolution,endogenous_rulebook,G2,owner_confirmed_proposal
+2008_2010_E053,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E055,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E057,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E059,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E061,2008_2010,recurring_situation,endogenous_play,G1,inferred_batch_2008_2010
+2008_2010_E062,2008_2010,recurring_situation,endogenous_play,G1,inferred_batch_2008_2010
+2008_2010_E065,2008_2010,medical_safety,exogenous,G4,inferred_batch_2008_2010
+2008_2010_E066,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E068,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E069,2008_2010,recurring_situation,endogenous_play,G1,owner_test_set
+2008_2010_E070,2008_2010,recurring_situation,endogenous_play,G1,owner_test_set
+2008_2010_E071,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E072,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E073,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E080,2008_2010,fairness_spirit,endogenous_play,G3,owner_test_set
+2008_2010_E082,2008_2010,consequential,endogenous_rulebook,G2,inferred_batch_2008_2010
+2008_2010_E083,2008_2010,recurring_situation,endogenous_play,G1,inferred_batch_2008_2010
+2008_2010_E088,2008_2010,fairness_spirit,endogenous_play,G3,inferred_batch_2008_2010
+2008_2010_E089,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E090,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E091,2008_2010,tactic_abuse,endogenous_play,G1,inferred_batch_2008_2010
+2008_2010_E092,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E093,2008_2010,gap_filling,endogenous_rulebook,G1,inferred_batch_2008_2010
+2008_2010_E094,2008_2010,clarification_umpire_workability,endogenous_rulebook,G5,inferred_batch_2008_2010
+2008_2010_E096,2008_2010,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E001,2010_2017,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2010_2017_E002,2010_2017,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2010_2017_E003,2010_2017,equipment_manufacture,exogenous,G4,owner_confirmed_proposal
+2010_2017_E005,2010_2017,notes_revision,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E006,2010_2017,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+2010_2017_E007,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E008,2010_2017,ground_and_pitch,exogenous,G4,owner_confirmed_proposal
+2010_2017_E010,2010_2017,conflict_resolution,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E011,2010_2017,fairness_spirit,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E012,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E013,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E014,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E015,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E018,2010_2017,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+2010_2017_E019,2010_2017,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+2010_2017_E021,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E022,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E024,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E025,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E026,2010_2017,tactic_abuse,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E028,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E032,2010_2017,fairness_spirit,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E033,2010_2017,fairness_spirit,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E034,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E035,2010_2017,medical_safety,exogenous,G4,owner_confirmed_proposal
+2010_2017_E036,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E038,2010_2017,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2010_2017_E039,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2010_2017_E040,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E041,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E042,2010_2017,single_incident,endogenous_play,G1,mapped from v0.4 labels
+2010_2017_E043,2010_2017,bowling_innovation,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E044,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E045,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E046,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E047,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E048,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E049,2010_2017,bowler_batsman_balance,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E051,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E052,2010_2017,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+2010_2017_E053,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E054,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E055,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E056,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E057,2010_2017,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2010_2017_E058,2010_2017,recurring_situation,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E060,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E061,2010_2017,recurring_situation,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E062,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E063,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E065,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E072,2010_2017,recurring_situation,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E073,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E074,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E075,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E076,2010_2017,fairness_spirit,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E077,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E079,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2010_2017_E080,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E081,2010_2017,bowler_batsman_balance,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E082,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E083,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E084,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E086,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E088,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E091,2010_2017,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2010_2017_E093,2010_2017,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2010_2017_E094,2010_2017,tactic_abuse,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E095,2010_2017,tactic_abuse,endogenous_play,G1,owner_confirmed_proposal
+2010_2017_E096,2010_2017,bowler_batsman_balance,endogenous_play,G3,owner_confirmed_proposal
+2010_2017_E097,2010_2017,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2010_2017_E100,2010_2017,consequential,endogenous_rulebook,G2,owner_confirmed_proposal
+2010_2017_E101,2010_2017,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2010_2017_E102,2010_2017,bowler_batsman_balance,endogenous_play,G3,mapped from v0.4 labels
+2010_2017_E105,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E106,2010_2017,ground_and_pitch,exogenous,G4,owner_confirmed_proposal
+2010_2017_E107,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E108,2010_2017,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2010_2017_E109,2010_2017,medical_safety,exogenous,G4,mapped from v0.4 labels
+2010_2017_E111,2010_2017,reorganisation,endogenous_rulebook,G5,owner_confirmed_proposal
+2017_2019_E001,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E002,2017_2019,gap_filling,endogenous_rulebook,G1,owner_confirmed_proposal
+2017_2019_E014,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E015,2017_2019,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2017_2019_E018,2017_2019,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E019,2017_2019,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2017_2019_E021,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E023,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,owner_confirmed_proposal
+2017_2019_E024,2017_2019,codification_definition,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E036,2017_2019,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2017_2019_E045,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E049,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E050,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E051,2017_2019,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2017_2019_E052,2017_2019,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2017_2019_E055,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E062,2017_2019,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2017_2019_E063,2017_2019,consequential,endogenous_rulebook,G2,mapped from v0.4 labels
+2017_2019_E066,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E067,2017_2019,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels
+2017_2019_E068,2017_2019,clarification_umpire_workability,endogenous_rulebook,G5,mapped from v0.4 labels
+2017_2019_E069,2017_2019,fairness_spirit,endogenous_play,G3,mapped from v0.4 labels

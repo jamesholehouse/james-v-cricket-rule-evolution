@@ -1,208 +1,263 @@
-# The rule-change project: a summary of everything done so far
+# How do the Laws of Cricket change? Origins, dynamics and a genome-style reading of rule evolution
 
-State at 2026-12-14. A single document to write the work up from. Companion notes: `NOVELTY_AND_NARRATIVES.md` (what is new, framings),
-`LABELLING_GUIDE.md` and `TAXONOMY_v1.pdf` (the coding scheme), `DATA_BRIEF.md` (files), `HANDOFF.md` (how to resume), `STATED_CAUSES.md`
-(changes whose cause a source states), `DENSITY_DEPENDENCE.md`, `ORG_THEORY_NOTES_A.md` and `_B.md` (theory reading notes).
+State at 2026-12-15. This is the short summary; `PROJECT_SUMMARY_DETAIL.md` holds every number and the full sensitivity and novel-situation analyses.
+Figures not shown in the main text are in Appendix A (all regenerated on 2026-12-16 from the final labels). Other notes: `NOVELTY_AND_NARRATIVES.md`, `LABELLING_GUIDE.md`, `TAXONOMY_v1.pdf`, `HANDOFF.md`, `DENSITY_DEPENDENCE.md`, `ORG_THEORY_NOTES_A.md` and `_B.md`.
 
-## 1. What this is
+## The work in one page
 
-Edition-to-edition changes in the Laws of Cricket, for all 44 editions (1752-2019), i.e. 43 consecutive edition gaps (diffed from the 1744 code
-via Rait Kerr's baseline). For each change we record what happened to the text, what prompted it and where the cause lies, with the evidence for
-the claim. The sub-project sits beside the whole-code analysis of the manuscript (*Three Centuries of the Laws of Cricket Reveal Core Principles of the
-Evolution of Regulatory Mechanisms*: rulebook size, Zipf-Mandelbrot word statistics, tree depth, cross-reference networks) and answers a different
-question: not how the rulebook grows, but what makes it change.
+**The question.** The manuscript shows how the Laws of Cricket grow (words double every 48 years in time, but grow only as matches^0.40 in matches played). This sub-project asks what makes them change, and how far the causes lie inside the game and the rulebook (endogenous) or outside it (exogenous).
 
-**The headline questions**
-1. How do the Laws evolve in detail, on a time axis and on a matches-played axis?
-2. Which forces change them, and how far are those forces endogenous (the game or the rulebook itself) or exogenous (outside the game)?
-3. Can the Laws serve as a model system for the study of regulatory evolution in general, and as a source of targets for the agent-based model
-   of rule growth?
+**What we built.** The 43 gaps between the 44 editions (1752-2019) are broken into 1,506 change events. Each is labelled on three axes (form, driver, origin) with the evidence for the label. 588 events change what the rules require (rule content); these are the events analysed below.
 
-## 2. The dataset
+**Six results**
+1. **Most change is internal to the rulebook, not caused by the outside world.** Of 588 rule-content events, 64% are endogenous to the rulebook, 25% respond to play, 6% are exogenous and 4% are unknown. By net text added the split is 54% / 34% / 10% (exogenous changes are rarer but larger). Play outnumbers exogenous change in every one of 20 alternative definitions we tried (ratio 2.3 to 6.1).
+2. **Five mechanisms drive change** (derived from the driver subtypes): holes found through play (16%), conflict inside the rulebook (18%), norms and fairness (21%), outside pressure (7%) and rulebook maintenance (38%). Their mix shifts: norms and fairness fall and conflict rises in recent decades.
+3. **The exogenous fraction is small and has no trend.** Share of events by era: 9%, 5%, 4%, 6%, 17%, 5%.
+4. **Density dependence (Schulz).** Rule-content change per year rises with rulebook size, with an exponent of 0.73 [0.40, 1.05] (roughly proportional to size), but births of new Laws and provisions do not (0.15 [-0.17, 0.47]). Conflict-driven change is superlinear (1.79 [1.17, 2.40]). Per match played, change falls steeply as matches accumulate.
+5. **Rule change is not a constant-rate clock.** It is strongly episodic (dispersion index 36 against 1 for a Poisson clock; 24 after dropping recodification gaps). The one exception is outside pressure, whose rate is clock-like once recodifications are dropped (dispersion 1.05, 18 events).
+6. **A genome-style reading is promising but not yet tested.** Section 6 sets out the analogy and which tests the current data can and cannot support.
 
-| Quantity | Value |
+**Main caveat.** Labels are mostly inferred: only 88 events have a source that states the cause, and 182 labels are batch drafts. The robust claims are the ordering "play over exogenous" and the "no clock" result. The claim "the majority is rulebook-internal" is fragile (41% to 76% across definitions).
+
+## 1. Data and classification
+
+| | |
 |---|---|
-| Editions / consecutive gaps | 44 / 43 |
-| Change events (grouped diff records) | 1,506 (5,551 records inside them, plus 574 mechanical records) |
-| Form: not a change / rule content / restructure / wording | 621 / 588 / 150 / 147 |
-| Rule-content events by origin | endogenous rulebook 378, endogenous play 147, exogenous 37, unknown 26 |
-| Rule-content events by driver | editorial 227, rule interaction 155, on-field play 146, external 44, economic 10, unknown 6 |
-| Evidence basis, all events | derived 799, inferred 608, stated 88, none 5, attributed 3, conjecture 3 |
-| Registered sources | about 70 (`data/evidence/sources.csv`); texts in `data/evidence/text/` |
-| Gold chronology | Rait Kerr 1950 ch. 6, 138 serials (1744-1947), transcribed from page images (`data/gold/raitkerr_chronology.csv`) |
+| Editions, gaps | 44 editions (1752-2019), 43 gaps |
+| Events | 1,506: not a change 621, rule content 588, restructure 150, wording 147 |
+| Evidence | stated cause 88 events, inferred 608, derived 799 |
+| Matches axis | cumulative men's matches from 1877 (26 of the 43 gaps) |
 
-### How it was built (pipeline: `scripts/run_pipeline.sh`)
-1. Segment each edition into Laws and units (`01_segment_laws.py`, `01b_segment_eras.py`).
-2. Diff consecutive editions into candidate change records (`02_diff_editions.py`), with a token-level classifier that separates wording from substance.
-3. Follow Laws across editions (`04_build_law_table.py`: 142 canonical Laws) and group records into events (`06_group_events.py`).
-4. Mechanical checks: numeric audit, presence in ACS transcriptions, text found elsewhere (`07`, `08a-c`).
-5. Labels: hand-written modules per pair plus `labels/axes_overrides.json`; `08_build_labels.py` enforces "no claim without evidence".
-6. Datasets (`09_build_datasets.py`), figures (`10`, `12`, `13`, `19`), aspect trees (`11`, `15`, `16`), taxonomy PDF (`17`), stated causes (`18`).
-7. Validation: the diff recovered 11/11 pilot-pair entries of Rait Kerr's chronology; Opus verification reports A-E (`verification/`) were applied.
+Each event has three labels (full definitions in `LABELLING_GUIDE.md` and `TAXONOMY_v1.pdf`):
+- **form**: what happened to the text (not a change, wording, restructure, rule content).
+- **driver**: what prompted it, in five families (on-field play, rule interaction, external, economic, editorial) with 33 subtypes, or `unknown`.
+- **origin**: where the cause lies (endogenous: play; endogenous: rulebook; exogenous; mixed; unknown). Origin is derived from the driver and follows where the cause arises, not the subtype name. For example, rolling and mowing norms are endogenous to play, while rain is exogenous.
 
-### Data-integrity lessons (`DATA_INTEGRITY_FINDINGS.md`)
-- The AI clean-up of the digitised texts can **invent numbers** where OCR was illegible (ball, bat and bail sizes in several editions); a numeric "change"
-  needs a check against raw OCR and an independent transcription (ACS codes, MCC documents).
-- Edition labels are not exact dates, and some changes appear one edition late; some editions are wrong or unreliable printings (flagged `source_edition_issue`).
-- 621 of 1,506 events are not changes at all (OCR noise, format, segmentation artefacts). Example resolved this week: `1980_1992_E009` looked like a change to
-  Law 28 ("bail"/"pulling") but the 1992 raw OCR is degraded on the same page ("slumps"), so it is `not_a_change / ocr_noise`.
+Rule: "no claim without evidence". `basis = stated` only if a registered source states the cause of that event. Otherwise the label is `inferred` and flagged.
 
-## 3. The classification (taxonomy v1.0)
+**How the labels were made.** Of the 588 rule-content labels, 298 were mapped across from the older v0.4 scheme. For the 266 events with no known cause, Claude drafted labels; five or six events per edition pair were held out as a blind test for the owner, and the rest were applied as batch labels (182). Owner-confirmed labels number 108. On the test sets Claude's first drafts agreed with the owner on the driver 2 to 4 times in 6, so the owner's judgement reshaped the conventions. Six events stay `unknown` by decision.
 
-Three axes; each has an explicit `unknown` or `N/A`, so nothing is forced into a box. Full definitions: `schema/taxonomy_v1.json`, `LABELLING_GUIDE.md`, `TAXONOMY_v1.pdf`.
+## 2. Where the rulebook grows, and what prompted it
 
-| Axis | Question | Values |
+![growth](figures/headline/H1_growth_and_change.png)
+
+- Words double every 47-48 years in time and follow words ~ matches^0.40, as the manuscript found (a, b). Change is not steady: rule-content events per year are dominated by a few recodifications (1902, 1938-47, 2000-2017; c).
+- **What prompted growth** is asked three ways in H2a. Events: 64% rulebook, 25% play, 6% exogenous. Additions (146 new Laws or provisions): 71%, 18%, 6%. Net text added (188,794 characters): 54%, 34%, 10%. Essentially all net growth comes from rule-content events; restructures and rewordings net to about -8,000 characters.
+- By cause, the largest text contributors are fairness and spirit (about 39,000 characters), codification (36,000), gap filling (25,000), clarification (19,000) and equipment manufacture (15,000).
+
+![origins](figures/headline/H2_origins.png)
+
+## 3. Endogenous versus exogenous: how to see it
+
+Origin is a column in `data/final/substantive_changes.csv` (`origin`, plus `driver_subtype`, `basis` and `axes_label_source` for how far to trust it). To list the exogenous changes: filter `form == rule_content` and `origin == exogenous` (37 events). They are ground and weather 11, equipment manufacture 10, medical safety 6, time saving 5, betting 4 and dress 1. Examples:
+- ball circumference reduced (1923-32, equipment manufacture); the bat blade must be wood (1968-80, equipment);
+- stumps with metal fittings flagged as dangerous (1932-39, medical safety);
+- over lengthened from four to five balls (1884-90, time saving); bets on players' runs (1755-74, betting);
+- change of wickets after rain (1820-23, ground and weather).
+
+Three points matter for interpretation.
+- **Exogenous is a convention-dependent category.** Moving ground and pitch wholly to exogenous raises the exogenous share from 6% to 9%; treating unknowns as exogenous raises it to 11%. Across the 19 alternative definitions (excluding a constructed causal-core case) it ranges from 3% to 11% (H2c above).
+- **Endogenous play is also fragile**: 13% to 43% (the top is a trusted subset, which over-represents causal changes). Treating `fairness_spirit` as non-play drops it from 25% to 16%.
+- **No trend toward exogenous change**: shares by era are 9%, 5%, 4%, 6%, 17%, 5% (H2b). The 1981-2000 peak is a handful of equipment and safety changes.
+
+## 4. Five dynamics of rule change
+
+Instead of a cause for each event, the driver subtypes are grouped by what kind of exploration put pressure on the rulebook. The grouping is **derived** by one editable table in `scripts/23_dynamics_groups.py`, so it can be varied without relabelling.
+
+| Group | What it means | Driver subtypes | Events |
+|---|---|---|---|
+| G1 holes found through play | a case or tactic the rules did not cover | gap_filling, single_incident, recurring_situation, bowling_innovation, tactic_abuse, equipment_exploit | 93 (16%) |
+| G2 conflict inside the rulebook | two provisions clash, or one change forces another | conflict_resolution, consequential | 103 (18%) |
+| G3 norms, fairness and tuning of practice | what the game should be like; adjusting established practice | fairness_spirit, avoid_draws, bowler_batsman_balance, legislated_practice, quality_of_play, elasticity_for_conditions, rolling and mowing norms | 124 (21%) |
+| G4 outside pressure | forces from outside the game | equipment, medical, dress, legal, betting, time saving, fixtures, professionalism, weather | 39 (7%) |
+| G5 maintenance and articulation | making existing rules clear, defined, consolidated | clarification, codification, notes revision, drafting omission, consolidation | 223 (38%) |
+| unclassified | no cause found | no_cause_stated | 6 |
+
+![dynamics](figures/forces/f12_dynamics_groups.png)
+
+- Panel a uses all labels; panel d uses only events labelled under v1.0 (n = 17, 25, 11, 83, 37, 117 per era). **Use panel d for era comparisons.** The 298 labels mapped from the older v0.4 scheme could not use `gap_filling`, `recurring_situation` or `legislated_practice`, because v0.4 had no such options. That produces artefacts in panel a, for example a tiny G1 before 1932. A relabelling of those 298 events under v1.0 is the fix and is not yet done.
+- In the comparable sample, **G3 (norms and fairness) falls from about half of all change before 1932 to about 10% after 2000**, while **G1 (holes) rises from about 17% to about 31%** and **G2 (conflict) jumps to 32% in 2001-2020**. The early rulebook was being tuned to what the game should be; the later rulebook is being repaired where its own parts collide and where play finds holes. Counts before 1932 are small.
+- Moving a single subtype between groups changes shares by a few points; the one large move is `clarification_umpire_workability` into G1 (G1 doubles). We keep it in G5 because a clarification adds no new situation to the game.
+
+## 5. Density dependence: Schulz's lens
+
+Schulz (1998, *Limits to bureaucratic growth: the density dependence of organizational rule births*) argues that rule births in organisations rise and then fall as the rulebook fills (the code is crowded and the demand for new rules is already met). We test this with Poisson models of events per gap, using gap length as exposure and rulebook size (words) or matches played as the density measure.
+
+![density](figures/headline/H3_density_dependence.png)
+
+- **No sign of saturation in births.** New Laws and provisions do not depend on size (0.15 [-0.17, 0.47]). Total rule-content change rises roughly in proportion to size (0.73), so a bigger book is revised more, not less. This is a different regime from Schulz's: the Laws are a revised code, not a code of new births.
+- **Conflict is superlinear** (G2: 1.79 [1.17, 2.40]; 1.33 [0.83, 1.83] without recodification gaps). A plausible reading is that conflicts scale with the number of interacting provisions, faster than the number of provisions. This is a hypothesis, not a finding.
+- **Per match played**, every group's rate falls (exponent between -0.3 and -1.0), least for conflict. The later rulebook changes less per match even though it is larger.
+- **Aspect trees.** Five aspects (LBW, no-ball, wide, follow-on, declaration) were rebuilt as content trees at every edition (5-6 nodes at first appearance; 15-58 by 2019). Births per provision show no clear density dependence, and births rise when other provisions are suspended in the same gap (recycling, Schulz's H5). Density and time are collinear (r about 0.7-0.9), so exponents are descriptive.
+- **Fragility.** The whole-code size exponent roughly halves when recodification gaps are dropped (0.73 to 0.41 [0.04, 0.78]). Details and the aspect-level analysis are in `PROJECT_SUMMARY_DETAIL.md` and `DENSITY_DEPENDENCE.md`.
+
+![LBW tree](figures/aspects/lbw_tree_annotated.png)
+
+## 6. Rules and genomes: a neutral versus adaptive reading (exploratory)
+
+**The analogy.** Kimura's neutral theory says most substitutions that become fixed in a population are not selected; the rate of neutral fixation equals the mutation rate, independent of population size. It gives a clock. Selection shows up as departures from the clock and as elevated change at some sites. The Laws offer a way to ask whether rulebook growth is a neutral or an adaptive process.
+
+| Genome | Rulebook |
+|---|---|
+| site, gene | provision, Law |
+| mutation | a proposed or trialled change |
+| fixation | adoption into a printed edition and survival there |
+| substitution rate | rate of rule-content events per edition gap |
+| non-synonymous versus synonymous | changes that alter what is required versus rewordings |
+| genome bloat, non-coding DNA | notes, definitions and clarifications that add text without new requirements (G5) |
+| selection pressure from environment | outside pressure (G4) and holes found through play (G1) |
+| population size | number of rule-makers and players (the MCC committee is small; matches played is large) |
+
+**What the current data can say** (script 24, `figures/forces/f13_neutral_vs_adaptive.png`):
+
+![neutral](figures/forces/f13_neutral_vs_adaptive.png)
+
+- **a. Non-synonymous share.** Of rule-content plus wording events, 61% to 92% (by era) alter requirements. Most change is not cosmetic. The count of wording events depends on diff granularity, so this is only a rough guide.
+- **b. The clock is rejected.** Events per gap are over-dispersed relative to a Poisson clock (dispersion index 36 overall, 24 without recodifications; G5 25 and 34, G2 19 and 5, G1 16 and 3). The exception is outside pressure: G4 has dispersion 2.0, falling to 1.05 (p = 0.39, 18 events) without recodifications. So change that comes from outside looks like a steady background rate, while change that comes from inside is episodic. Recodification bursts are themselves a form of episodic change that no neutral clock would predict.
+- **c. Per-site rate.** Events per 1,000 words per year fall with rulebook size (log-log slope -0.32), so the rate per unit of text is not size-independent. In a neutral world the per-site rate does not depend on the size of the system; here a larger book is changed less per word, which is more like increasing constraint (purifying selection, or text that is rarely touched) than like a neutral clock.
+
+**What it cannot yet say.** Gene-level fixation needs provisions, not events: how long does a provision survive unchanged, how often is a change reversed, how heterogeneous are the rates across Laws. We have this only for the five aspect trees. The first step is a provision lifetime and reversal analysis (a survival curve, the analogue of the site frequency spectrum) and a rate heterogeneity analysis across Laws (are some Laws "fast-evolving" and others "conserved"?). Selection coefficients by rule type could then follow: a rule type whose variants spread and persist is "selected for". This is the parked Kimura project; the groups in section 4 give the rule-type categories.
+
+## 7. Narratives and a possible collaboration
+
+| Narrative | Evidence now | Status |
 |---|---|---|
-| **form** | What happened to the text? | not_a_change, wording, restructure, rule_content (baseline for the first edition) |
-| **driver** | What prompted it? | on_field_play (bowling_innovation, tactic_abuse, equipment_exploit, single_incident, bowler_batsman_balance, avoid_draws, quality_of_play, fairness_spirit, recurring_situation, legislated_practice); rule_interaction (consequential, conflict_resolution, gap_filling); external (equipment_manufacture, ground_and_pitch, dress_fashion, medical_safety, legal_social); economic (betting_stakes, time_saving, fixtures_scheduling, professionalism); editorial (codification_definition, clarification_umpire_workability, consolidation, reorganisation, relocation, renumbering, notes_revision, documentary_first_appearance, drafting_omission, elasticity_for_conditions, wording); unknown |
-| **origin** | Where does the cause lie? | endogenous_play, endogenous_rulebook, exogenous, mixed, unknown, N/A; derived from the driver, overridden with a written reason |
-| evidence | How do we know? | `basis` (stated, attributed, inferred, conjecture, derived, none) and `confidence` (high, medium, low) |
+| A. The rulebook is mostly a self-organised system: its internal logic (maintenance, conflict, norms) produces most change | 64% of events, 54% of text; fragile to definitions | defensible as "about half to two thirds" |
+| B. Outside shocks are rare but large (more text per event) | 6% of events, 10% of text; no trend | supported |
+| C. Change is episodic, not a clock; recodifications dominate | dispersion 36; 1902, 1947, 2000 bursts | supported |
+| D. The mix of mechanisms shifts: from tuning norms to repairing internal conflict | G3 about 50% to 10%; G2 12% to 32% | suggestive; small early samples, relabelling needed |
+| E. Density dependence differs from Schulz: no births saturation, but change tracks size and conflict is superlinear | exponents in section 5 | descriptive; collinear with time |
+| F. Rule change as molecular evolution: clock rejected, per-site rate falls with size | section 6 | exploratory; needs provision-level data |
 
-A second thing an event does goes in `form_secondary` or `driver_secondary` (for example a rule change that also moves text).
+What is new relative to histories of the Laws and the whole-code manuscript: a complete, evidence-tagged event table across 268 years, an explicit endogenous/exogenous axis with sensitivity analysis, and the match-count axis. See `NOVELTY_AND_NARRATIVES.md`.
 
-### Coding conventions decided with the owner (2026-12-12 to 14)
-- **Form:** `rule_content` if a rewording could change how the game is officiated; `wording` only for pure rewording, renaming or tidying. A "restructure" must not hide a policy change.
-- **Origin follows where the cause arises, not the driver subtype.** A hazard created by players is `endogenous_play` even under `external / medical_safety`
-  (deliveries over head height); environmental hazards (weather, light) are `exogenous`. `fairness_spirit` is `endogenous_play` (the Spirit of the Game is a norm of how players behave). `ground_and_pitch` defaults to
-  `endogenous_play` because pitch preparation is part of the game; rain and wet-ground cases are overridden to `exogenous`. `avoid_draws`, `quality_of_play` and `elasticity_for_conditions` stay origin `unknown`.
-- **Subtypes:** `tactic_abuse` = exploiting or breaking the Laws; `legislated_practice` = a deliberate standing practice the Laws already address, with no documented incident; `single_incident` needs a documented incident;
-  `consequential` = this provision must follow a change elsewhere; `conflict_resolution` = two provisions clashed; `gap_filling` = nothing covered the case (the default for a new ruling on an uncovered case, since it may have come from the rule-makers working through examples, with no incident in play);
-  `recurring_situation` only when the change is plainly about something routine in play.
-- **Authority transfers** between captains, umpires and sides are policy (`fairness_spirit`), not editorial; the editorial reading is kept as the secondary driver.
-- **Evidence rule:** `basis = stated` only if a registered source states the cause of that specific change; a preface that states the aim of a whole revision gives `inferred`. An unknown cause must have basis `none`. Where MCC texts and web sources disagree on dates, the MCC texts win.
+**For a conversation with Schulz** (the owner's idea). The natural pitch is narratives D and E: a 268-year archive from a single rule-maker in which every rule change carries a cause label and an evidence grade, so rule births can be related to density and to what prompted the rule; and a regime where births do not saturate while revisions scale with size. Open questions to put to him: whether revisions and births should obey the same density logic, and how to define the organisational demand for rules in a code that is revised rather than created.
 
-### Qualitative coding protocol (how the 266 unknown-cause events were classified)
-Method used for every edition pair, 2026-12-12 to 14:
-1. Read the events and any change document; if a registered source states the cause, `basis = stated` plus the evidence ids.
-2. Draft labels (`labels/drafts/`); decide form first, then driver, subtype and origin.
-3. Hold back 5-6 events as a **blind test set** for the owner to label; compare, record the owner's labels (`owner_test_set`), then apply the rest as batch labels (`inferred_batch_<pair>`, basis `inferred`, confidence `low`).
-4. Agreement between the first drafts and the owner on the test sets was about 2/6 to 4/6 on driver and lower on subtype. The owner's judgement shifted conventions (more `fairness_spirit`, `tactic_abuse`, `gap_filling` than first drafts used) and the conventions were rewritten and applied to the earlier drafts.
-5. Events with no discoverable cause stay `unknown`. Six remain: `1939_1947_E002`, `E003`, `E082`; `1968_1980_E014`, `E060`; `1980_1992_E012`.
+## 8. Limits, and what to do next
 
-Provenance of the 588 rule-content labels (column `axes_label_source`): 298 mapped from the earlier v0.4 labels (many with stated causes), 182 Claude batch drafts not individually reviewed (an 8-label random sample was checked and agreed), 57 owner-confirmed proposals, 47 owner test-set labels, 3 owner training-set labels, 1 owner decision.
+**Limits.** Labels are mostly inferred (88 stated, 182 batch drafts unreviewed); events are grouped diff records, not rules; edition labels can lag by one edition; recodifications inflate counts; the matches axis starts in 1877; word counts come from AI-cleaned texts.
 
-## 4. What the data show
+**Robustness** (details in `PROJECT_SUMMARY_DETAIL.md` section 4.6): play over exogenous in all 20 definitions; the rulebook-internal majority is fragile; the density exponent is positive in all scenarios but halved without recodifications; random misclassification of batch labels moves shares by about 2 points at most, so the risk is systematic conventions.
 
-Figures are in `figures/` (refreshed from the final labels); `figures/forces/` is new. Every figure exists as a vector PDF next to its PNG (PNGs are at 300 dpi or more); use the PDFs for the paper. Numbers marked (d) depend on our inferred labels.
+**Next steps, in order of value**
+1. Relabel the 298 mapped rule-content events under v1.0 (blind test set, then batch) so that eras are comparable (section 4).
+2. A second coder on 40-60 events, for agreement figures and for the form definition.
+3. Provision lifetimes, reversals and Law-level rate heterogeneity (the Kimura step); revision hazard per Law.
+4. Re-run the density and growth results under the sensitivity scenarios.
+5. A related-work search and the special-issue abstract (the owner's; abstract due 15 April 2027, paper 1 September 2027).
+6. Republish the two claude.ai pages (still show v0.4 categories).
 
-### 4.1 The evolution of the Laws, on a time axis and a matches axis
-![forces over time](figures/forces/f1_origin_through_time.png)
-- Rule-content changes per year are very uneven: bursts at 1902, 1938-1947, 2000 and the 2008-2017 codes; long quiet stretches (1857-1884).
-- Words in the rulebook grow exponentially in time (doubling time about 48 years); against cumulative matches played (men's matches, 1877 on) they follow a sublinear power law, words ~ matches^0.40,
-  matching the manuscript. Cumulative rule-content changes since 1877 scale as matches^0.73 (play-driven), 0.39 (rulebook-driven), 0.57 (exogenous) (d).
-- The rate of change per match played falls steeply as matches accumulate (f2a): the later rulebook changes less per match, even though it is larger.
-![vs matches](figures/forces/f2_forces_vs_matches.png)
-![model system](figures/forces/f6_model_system_regularities.png)
-Earlier figures (`figures/01-13*.png`): 01 rule change over time; 02-03 additions and subtractions; 04-05 mergers and splits; 06 changes with a cause on a timeline; 07 growth vs change;
-08 Rait Kerr's chronology vs detected changes; 09 most-changed Laws; 10 composition by era; 11-13 review queues, label accuracy and label support.
+## 9. Reproduce
 
-### 4.2 The forces and their origins (d)
-**What the origin figures count.** Only events with form `rule_content` (588): changes to what the rules require. Restructures (merges, splits, moves, re-orderings), rewordings, artefacts and renumberings are excluded. It is not only additions: by event type the 588 are numeric changes 214, revisions of existing provisions 174, new provisions 80, new Laws 66, rewordings that change officiating 27, removed provisions 12, relocations that change meaning 10, removed Laws 5. Births (new Law or provision, 146) are analysed separately in 4.3.
-
-![driver subtypes](figures/forces/f3_driver_subtypes.png)
-![driver by era](figures/forces/f4_driver_by_era.png)
-- Of 588 rule-content changes, 64% are endogenous to the rulebook (378), 25% respond to play (147), 6% exogenous (37), 4% unknown (26).
-- Play-driven changes outnumber exogenous ones four to one. Largest play subtypes: `fairness_spirit` 53, `bowler_batsman_balance` 24, `tactic_abuse` 20, `ground_and_pitch` 15 (endogenous by convention).
-- Exogenous changes: ground and weather 11, equipment manufacture 10, medical safety 6, time saving 5, betting 4, dress 1.
-- Share of known-origin changes that are exogenous by era: 1744-99 11%, 1800-49 12%, 1850-99 2%, 1900-49 3%, 1950-79 8%, 1980-99 14%, 2000-19 7%. No monotonic trend.
-- Era hazards for the agent-based model: `data/final/forces_by_era.csv` (events per year and per 1000 matches by driver subtype and era).
-- Of the 88 events with a stated cause, 41 are causal (play, economic, external) and 8 rule-interaction; the rest editorial (`STATED_CAUSES.md`). Stated causes cluster in the pre-1947 period because Rait Kerr explains them.
-
-### 4.2b What prompted growth: additions and net text added (d)
-Two ways of asking "what prompted growth", both restricted to rule-content events (`data/final/additions_by_cause.csv`, `growth_by_cause.csv`):
-- **Additions** (new Laws or provisions, 146 events): rulebook-driven 104 (71%), play-driven 27 (18%), exogenous 9 (6%), unknown 6 (4%). By subtype: codification_definition 32, clarification_umpire_workability 32, gap_filling 16, fairness_spirit 14, notes_revision 10.
-- **Net text added** (characters of new text minus old text, summed over each event's records; 188,794 characters in all): rulebook-driven 102,282 (54%), play-driven 64,758 (34%), exogenous 19,248 (10%), unknown 2,506 (1%).
-  Exogenous changes are 6% of events but 10% of net growth, so each adds more text than the typical change (equipment specifications 15,000 characters; ground and pitch 7,000). Largest single contributors: `fairness_spirit` (about 39,000), `codification_definition` (36,000), `gap_filling` (25,000), `clarification_umpire_workability` (19,000), `equipment_manufacture` (15,000).
-- Restructures, rewordings and artefacts add no net text (net -8,000 characters in all). So essentially all growth of the rulebook comes through rule-content events.
-- Play-driven share of text growth (positive additions only): 15-39% in every era before 1980, 66% in 1980-99, 30% in 2000-19 (f9b); rulebook-driven dominates elsewhere. Growth and additions are lumpy: the 1902 codification (Notes and Instructions) and the 1939 and 2000-2019 recodifications dominate.
-- Against matches played (1877 on), cumulative net characters scale roughly as matches^0.46 (rulebook), ^1.2 (play) and ^1.3 (exogenous): play-driven and outside-driven growth accelerate with matches, rulebook-driven growth does not. This is based on few large steps (1980, 2000), so treat it as descriptive.
-![additions](figures/forces/f8_additions_by_origin.png)
-![growth](figures/forces/f9_growth_by_cause.png)
-
-### 4.3 Density dependence of rule change (after Schulz 1998)
-![density by origin](figures/forces/f5_density_by_origin.png)
-- Whole-code Poisson models with gap length as exposure (`data/final/forces_fits.csv`): rule-content changes per year rise with rulebook size, exponent 0.73 [0.40, 1.05]; against matches 0.35 [0.11, 0.59].
-  Births (new Law or provision) do not depend on size (0.15 [-0.17, 0.47]) or on matches (-0.19 [-0.54, 0.15]).
-- By origin the exponents are similar (play 0.67, rulebook 0.79, exogenous 0.66 on size).
-- Share of rule-content events that are births: 18% play-driven, 28% rulebook-driven, 24% exogenous (exploratory).
-- The earlier aspect-level analysis (`DENSITY_DEPENDENCE.md`, `figures/density/`): births per provision show no clear density dependence (+0.1); density and time cannot be separated (correlation 0.7-0.9);
-  births rise with suspensions in the same gap (recycling, Schulz H5); new Laws do not shrink as the code fills; births burst at 1902 (codification of Notes and Instructions), 1914 and 2000.
-- Caveat for all of 4.3: edition-level data, few events per gap, recodification bursts, density and time collinear. Treat exponents as descriptive.
-![births vs time](figures/density/d5_births_vs_time_loglog.png)
-
-### 4.4 Evolving trees of regulation for individual aspects
-Five aspects (L.B.W., no-ball, wide ball, follow-on, declaration) were rebuilt by hand as content trees at every edition, with what each change meant in practice and its cause label
-(`data/aspects/<a>/`; spec `ASPECT_TREES_SPEC.md`). Tree size grows from 5-6 nodes at first appearance to: L.B.W. 24, no-ball 58, wide 23, follow-on 15, declaration 19 nodes (2019), with mean branching 1.6-2.8 and depth 3-4.
-- Annotated trees: `figures/aspects/<aspect>_tree_annotated.pdf` (nodes coloured by year of introduction, numbered reasons from the cause labels), tree evolution small multiples (`*_tree_evolution.png`), branching distributions
-  (`*_branching.png`, `aspects_branching_compare.png`), growth and dispersion (`aspects_growth_dispersion.png`).
-- A labelled interactive viewer exists (`review_app/trees.html` via `scripts/14_rule_tree_viewer.py`); the published claude.ai copies still show the old v0.4 categories and should be republished.
-![lbw tree](figures/aspects/lbw_tree_annotated.png)
-
-### 4.5 Findings of the whole-code manuscript (for context)
-Rulebook size grows exponentially in time and as a sublinear power law in matches (words ~ matches^0.4, unique words ~ ^0.5, leaves ^0.41, nodes ^0.45); Zipf-Mandelbrot fits are good every year but the exponent varies 0.7-0.9
-(punctuated); trees get deeper and show phase transitions (branching around 1939); interdependency networks show falling Gini of in-strength and rising reciprocity, clustering and modularity; central Laws shift from gameplay to officiating.
-This sub-project reproduces the size scaling independently from the processed texts (f6a, b).
-
-### 4.6 Sensitivity of the headline results to our definitions
-`scripts/21_sensitivity.py` changes one convention at a time (19 scenarios besides the baseline) and recomputes the headline quantities
-(`data/final/sensitivity_scenarios.csv`, `figures/forces/f10_sensitivity.png`). Scenario groups: how origin is derived from the driver (ground and pitch,
-fairness and spirit, authority transfers, the three subtypes whose origin is unknown, economic drivers, medical safety, gap filling, consequential and
-conflict resolution, and best/worst cases for the unknown origins); which events count as rule content (drop rewordings and relocations, drop recodification gaps, drop
-suspect events, causal core only); and which labels are trusted (owner-labelled or stated-cause events only, drop Claude's batch labels, confidence medium or high).
-![sensitivity](figures/forces/f10_sensitivity.png)
-- **Robust:** play-driven changes outnumber exogenous ones in every scenario (ratio 2.3 to 6.1; baseline 4.0). The exogenous share of rule-content events stays between 3.5% and 11.4% (18.5% only when
-  restricted to the causal core by construction). Random misclassification of the batch labels barely matters (even flipping half of them at random moves the shares by about 2 points at most: `sensitivity_noise.csv`);
-  the risk is systematic conventions, not random error.
-- **Moderately sensitive:** the play share ranges from 13.5% to 42.7% (16% if `fairness_spirit` is not counted as endogenous play; 34% if `gap_filling` is attributed to play; 43% in the trusted subset).
-  The exogenous share moves from 4.6% (ground and pitch all endogenous) to 9.3% (ground and pitch all exogenous) of known-origin events.
-- **Fragile:** the claim that most change is rulebook-internal (baseline 64%). It falls to 47% if `consequential` and `conflict_resolution` events are treated as origin unknown, and to 41% in the trusted subset
-  (owner-labelled or stated-cause events, which over-represent causal changes); it rises to 77% among medium or high confidence events. The majority claim depends on trusting the editorial and rule-interaction labels.
-- **Density dependence:** the exponent of the rate of rule change on rulebook size is positive in every scenario but roughly halves, 0.73 [0.40, 1.05] to 0.41 [0.04, 0.78], when recodification gaps are dropped
-  and to 0.44 [0.02, 0.86] when only medium or high confidence events are kept. For play-driven and exogenous changes separately the intervals include zero in those two scenarios.
-- **Not covered by this analysis:** the form definition (is a rewording that might change officiating `rule_content`?) cannot be varied mechanically, because it depends on judgement per event; it needs a second coder on a sample.
-
-### 4.7 Rules that respond to novel or unlegislated situations
-`scripts/22_novel_situations.py` -> `figures/forces/f11_novel_situations.{png,pdf}`, `data/final/novel_situations_by_era.csv`, `novel_situations_fits.csv`. Three cumulative tiers of driver subtype (editable in the script):
-**A** (core) gap_filling, single_incident, recurring_situation; **B** adds new player behaviour (bowling_innovation, tactic_abuse, equipment_exploit); **C** adds new outside conditions (equipment_manufacture, medical_safety, dress_fashion).
-Considered and left out: legislated_practice (already addressed by the Laws), consequential and conflict_resolution (arise inside the rulebook), fairness_spirit, avoid_draws and bowler_batsman_balance (norms or feedback, not new situations).
-![novel situations](figures/forces/f11_novel_situations.png)
-- **Fraction of rule change (rule-content events).** Tier A 67 of 588 (11%); B 93 (16%); C 111 (19%). Of the 146 additions (new Laws or provisions), 18 (12%) are tier A. Composition of tier A: gap_filling 52, recurring_situation 12, single_incident 3.
-  Documented single incidents are rare; `gap_filling` is 78% of tier A and 39 of those 52 are batch labels where gap filling was applied as the default for a new ruling on a case the old text left open (a convention, see section 3).
-- **By era.** Tier A share: 11% (1745-1830), 5%, 2% (1885-1932), 14%, 19%, 15% (2001-2020). This rise is **largely a labelling artefact**: 78 of the 89 events in 1885-1932 carry labels mapped from the older v0.4 scheme, which had no gap_filling. Among events labelled under v1.0 only
-  (owner or batch labels) the tier A share is roughly flat: 18%, 16%, 18%, 25%, 22%, 22%. The defensible statement is that about 15-25% of rule change in the comparably labelled sample responds to novel or unlegislated situations, with no clear trend.
-- **Growth with matches played (1877 on, 26 gaps).** Cumulative tier A changes scale as matches^0.79, B 0.77, C 0.82, against 0.67 for all rule-content changes. But in the comparably labelled subset tier A scales as 0.78 against 0.91 for all events, so there is no robust evidence that novel-situation rules grow faster or slower than other change.
-  Per match played the rate of tier A changes falls as matches^-0.62 [-0.99, -0.25] (non-A: -0.81 [-1.02, -0.60]; Poisson, exposure = matches in the gap); the intervals overlap. Against rulebook size, tier A's exponent is 1.08 [0.45, 1.71] against 0.69 [0.37, 1.00] for the rest.
-- **Reading.** The number of novel-situation rules keeps growing with matches played but at a falling rate per match (about matches^-0.6), the same qualitative pattern as for all rule change. To say more, the pre-1947 events need relabelling under v1.0 (a second pass over the 298 mapped rule-content labels) so that the tiers are comparable across eras.
-
-## 5. How this supports the three goals
-1. **Evolution in detail:** the event table, the era/gap tables and the figures in 4.1, on both axes; the aspect trees in 4.4.
-2. **Forces and origins:** the taxonomy (section 3), the origin and driver figures (4.2), the density-by-origin fits (4.3), and the era hazard table for the agent-based model.
-3. **Model system:** cricket gives one rule-maker, a complete archive, a bounded domain with an external count of play, and rare shocks; the same measurements (rate against size, origin split, tree branching, networks) are portable
-   to other regulation (the manuscript compares the US Code). Candidate narratives and framings: `NOVELTY_AND_NARRATIVES.md`.
-
-## 6. Limits and caveats
-- Labels are mostly inferred. Of 588 rule-content labels only 88 events have a stated cause; 182 batch labels are unreviewed. Origin is derived from the driver, so conventions matter (sensitivity table to be done).
-- Edition lag: dataset editions are not exact printing dates, so the x-position of an event can be off by one edition.
-- Events are counts of grouped diff records, not rules; recodification years inflate counts (2000, 2008-10, 2017) and counts depend on how text was segmented.
-- The matches axis exists only from 1877 (26 of the 43 gaps).
-- Word counts come from the processed (AI-cleaned) texts, not the manuscript's own pipeline; the fitted exponent reproduces the manuscript's 0.40.
-- The 6 unknown-cause events are left unknown on purpose.
-
-## 7. Ideas and open items
-- **Kimura-style fixation dynamics of rules** (owner idea, 2026-12-14): estimate selection coefficients of rule types from the persistence, spread and reversal of rule variants. Separate project; first step is provision lifetimes and reversals in the five aspect trees.
-- Suggested analyses not yet done (`ORG_THEORY_NOTES_B.md` section 5): revision hazard per Law with random effects; sorting by depth of new nodes in the trees; consolidation and migration counts; edition lag; cause-specific births versus revisions (a first look is in 4.3).
-- A sensitivity table for the origin conventions; a second coder on a random sample; human review of the batch labels.
-- Older open items: `HANDOFF.md` section 4 (a wrong label on `1992_2000_E024`, absorbed-Law removal counting, unsegmented 1902-1932 instruction sections, remaining wide-ball items).
-- Writing: the special-issue abstract (European Journal of Risk Regulation, due 15 April 2027, full paper 1 September 2027) and a good copy of `cricket_PNAS_format-6.pdf`.
-
-## 8. Reproduce
 ```bash
 .venv/bin/python rule_changes/scripts/08_build_labels.py && .venv/bin/python rule_changes/scripts/09_build_datasets.py
-.venv/bin/python rule_changes/scripts/10_make_plots.py          # figures 01-13
-.venv/bin/python rule_changes/scripts/12_density_dependence.py  # density models and d1-d4
-.venv/bin/python rule_changes/scripts/13_births_vs_time_loglog.py
-.venv/bin/python rule_changes/scripts/19_forces_figures.py      # figures/forces and data/final/forces_*.csv
-.venv/bin/python rule_changes/scripts/11_aspect_trees.py; .venv/bin/python rule_changes/scripts/15_lbw_annotated_tree.py; .venv/bin/python rule_changes/scripts/16_annotated_trees.py
-.venv/bin/python rule_changes/scripts/17_taxonomy_pdf.py; .venv/bin/python rule_changes/scripts/18_stated_causes.py
+.venv/bin/python rule_changes/scripts/19_forces_figures.py      # detailed figures and tables
+.venv/bin/python rule_changes/scripts/21_sensitivity.py
+.venv/bin/python rule_changes/scripts/23_dynamics_groups.py     # five groups, f12
+.venv/bin/python rule_changes/scripts/24_neutral_vs_adaptive.py # f13
+.venv/bin/python rule_changes/scripts/25_headline_figures.py    # H1-H3
+.venv/bin/python rule_changes/scripts/20_summary_pdf.py         # this document as PDF
 ```
-Run from the repo root.
+Run from the repo root. Every figure also exists as a vector PDF next to its PNG.
+
+## Appendix A. Figure appendix
+
+Every figure also exists as a vector PDF next to its PNG. Counts underlying all of them: 588 rule-content events; origin endogenous rulebook 378, endogenous play 147, exogenous 37, unknown 26.
+
+### A1. Forces and origins
+![Rule-content events through time by origin (endogenous: play, endogenous: rulebook, exogenous, unknown), and by era.](figures/forces/f1_origin_through_time.png)
+*Rule-content events through time by origin (endogenous: play, endogenous: rulebook, exogenous, unknown), and by era.*
+
+![Forces against matches played (1877 on): cumulative change and rate per match, by origin.](figures/forces/f2_forces_vs_matches.png)
+*Forces against matches played (1877 on): cumulative change and rate per match, by origin.*
+
+![Rule-content events by driver subtype, coloured by origin.](figures/forces/f3_driver_subtypes.png)
+*Rule-content events by driver subtype, coloured by origin.*
+
+![Driver mix by era.](figures/forces/f4_driver_by_era.png)
+*Driver mix by era.*
+
+![Forms of change (rule content, restructure, wording) through time.](figures/forces/f7_forms_through_time.png)
+*Forms of change (rule content, restructure, wording) through time.*
+
+![What prompted growth: new Laws and provisions by origin, through time and by cause.](figures/forces/f8_additions_by_origin.png)
+*What prompted growth: new Laws and provisions by origin, through time and by cause.*
+
+![Net characters of text added, by cause and by era.](figures/forces/f9_growth_by_cause.png)
+*Net characters of text added, by cause and by era.*
+
+![Model-system regularities: words against time (doubling time) and against matches played (power law).](figures/forces/f6_model_system_regularities.png)
+*Model-system regularities: words against time (doubling time) and against matches played (power law).*
+
+![Sensitivity of the headline results to 20 alternative definitions, with the random-misclassification test.](figures/forces/f10_sensitivity.png)
+*Sensitivity of the headline results to 20 alternative definitions, with the random-misclassification test.*
+
+![Rules that respond to novel or unlegislated situations (tiers A, B, C): share, growth with matches, rate per match.](figures/forces/f11_novel_situations.png)
+*Rules that respond to novel or unlegislated situations (tiers A, B, C): share, growth with matches, rate per match.*
+
+
+### A2. Density dependence (Schulz) and births
+![Rate of rule-content change against rulebook size and matches, by origin, with Poisson fits.](figures/forces/f5_density_by_origin.png)
+*Rate of rule-content change against rulebook size and matches, by origin, with Poisson fits.*
+
+![Birth rate of provisions against density (aspect level).](figures/density/d1_birth_rate_vs_density.png)
+*Birth rate of provisions against density (aspect level).*
+
+![The same, reliable editions only.](figures/density/d1b_birth_rate_vs_density_reliable.png)
+*The same, reliable editions only.*
+
+![Rulebook growth and births through time.](figures/density/d2_growth_and_births.png)
+*Rulebook growth and births through time.*
+
+![Density coefficients from the birth models.](figures/density/d3_density_coefficients.png)
+*Density coefficients from the birth models.*
+
+![Size of new Laws against the size of the code.](figures/density/d4_size_of_new_laws.png)
+*Size of new Laws against the size of the code.*
+
+![Births against time, log-log, cumulative and per-gap rate.](figures/density/d5_births_vs_time_loglog.png)
+*Births against time, log-log, cumulative and per-gap rate.*
+
+
+### A3. Edition-to-edition change (earlier figures, refreshed)
+![Rule change over time, all events.](figures/01_rule_change_over_time.png)
+*Rule change over time, all events.*
+
+![Additions.](figures/02_additions.png)
+*Additions.*
+
+![Subtractions.](figures/03_subtractions.png)
+*Subtractions.*
+
+![Rulebook growth against amount of change.](figures/07_growth_vs_change.png)
+*Rulebook growth against amount of change.*
+
+![The most-changed Laws.](figures/09_most_changed_laws.png)
+*The most-changed Laws.*
+
+![Composition of change by era.](figures/10_composition_by_era.png)
+*Composition of change by era.*
+
+
+### A4. Evolving trees for individual aspects
+![L.B.W. tree at every edition.](figures/aspects/lbw_tree_evolution.png)
+*L.B.W. tree at every edition.*
+
+![No-ball: annotated tree (nodes coloured by year of introduction, numbered reasons).](figures/aspects/noball_tree_annotated.png)
+*No-ball: annotated tree (nodes coloured by year of introduction, numbered reasons).*
+
+![Wide ball: annotated tree.](figures/aspects/wide_tree_annotated.png)
+*Wide ball: annotated tree.*
+
+![Follow-on: annotated tree.](figures/aspects/followon_tree_annotated.png)
+*Follow-on: annotated tree.*
+
+![Declaration: annotated tree.](figures/aspects/declare_tree_annotated.png)
+*Declaration: annotated tree.*
+
+![Branching distributions compared across the five aspects.](figures/aspects/aspects_branching_compare.png)
+*Branching distributions compared across the five aspects.*
+
+![Growth and dispersion of the aspect trees.](figures/aspects/aspects_growth_dispersion.png)
+*Growth and dispersion of the aspect trees.*
+

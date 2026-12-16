@@ -1,4 +1,4 @@
-"""20_summary_pdf.py - render PROJECT_SUMMARY.md and NOVELTY_AND_NARRATIVES.md to rule_changes/PROJECT_SUMMARY.pdf (matplotlib only).
+"""20_summary_pdf.py - render PROJECT_SUMMARY.md to rule_changes/PROJECT_SUMMARY.pdf (matplotlib only).
 
     .venv/bin/python rule_changes/scripts/20_summary_pdf.py
 
@@ -16,8 +16,9 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.font_manager import FontProperties
 
 ROOT = Path(__file__).resolve().parents[1]
-DOCS = ["PROJECT_SUMMARY.md", "NOVELTY_AND_NARRATIVES.md"]
-OUT = ROOT / "PROJECT_SUMMARY.pdf"
+import sys
+DOCS = [sys.argv[1]] if len(sys.argv) > 1 else ["PROJECT_SUMMARY.md"]   # optional argument: another markdown file under rule_changes/
+OUT = ROOT / (Path(DOCS[0]).stem + ".pdf")
 
 W, H = 8.27, 11.69
 ML, MR, MT, MB = 0.75, 0.75, 0.7, 0.75

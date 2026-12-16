@@ -112,3 +112,6 @@ persistence of provisions across recodifications, and the driver and origin labe
 - Done (first version): sensitivity of the origin shares to 20 definitional scenarios (`scripts/21_sensitivity.py`). Still to do: per-era sensitivity, the form definition (needs the second coder), and the choice of which scenarios the owner wants reported.
 - A second coder on a random sample, to give an agreement figure.
 - A related-work search beyond the notes in this repository.
+
+## Added 2026-12-16: additions versus modifications
+Narrative: additions and modifications behave differently. Additions (146 events) do not depend on rulebook size (0.15 [-0.17, 0.47]) and fall fastest per match played (-1.15); modifications (415) track size (1.01 [0.66, 1.37]) and carry more net text (116,000 vs 79,000 characters). Caveat: without recodification gaps the exponents are 0.43 (additions) and 0.70 (modifications), so the contrast is not robust. Relevant to Schulz, who studied births. Details: `PROJECT_SUMMARY_DETAIL.md` section 4.9.

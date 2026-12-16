@@ -180,6 +180,14 @@ Considered and left out: legislated_practice (already addressed by the Laws), co
 
 Script 23 derives `dynamics_group` from `driver_subtype` (and origin for `ground_and_pitch`) through one editable table. Counts over the 588 rule-content events: G1 holes found through play and innovation 93; G2 conflict inside the rulebook 103; G3 norms, fairness and tuning of established practice 124 (includes `legislated_practice` and rolling/mowing norms); G4 pressure from outside the game 39 (includes weather cases of `ground_and_pitch`); G5 rulebook maintenance and articulation 223; 6 unclassified. Figure: `figures/forces/f12_dynamics_groups`. Among events labelled under v1.0 only, G1 rises from about 17% before 1932 to 31% after 2000, and G2 jumps to 32% in 2001-2020 (the 2000 recodification). Per-match rates fall for every group, least steeply for G2 (exponent -0.32). Moving a single subtype between groups changes shares by at most a few points, except moving clarification into G1, which doubles G1. Group labels are derived, so the same caveat about batch labels applies.
 
+### 4.9 Additions versus modifications versus removals
+
+`scripts/26_additions_vs_changes.py` -> `figures/forces/f14_additions_vs_changes`, `f15_density_by_operation`, `data/final/operation_class_counts.csv`, `operation_class_fits.csv`, `operation_class_fits_no_recodification.csv`. Operation class from `event_type`: addition (new_law 66, new_provision 80), modification (numeric_change 214, revision 174, rewording 27), removal (removed_provision 12, law_removed 5), relocation 10.
+- Net text: additions +78,930, modifications +115,787, removals -6,127, relocations +204 (total 188,794 characters).
+- Mix by origin: additions 18% of play, 28% of rulebook, 24% of exogenous events. By group: G5 35%, G1 24%, G4 23%, G3 22%, G2 9% additions (G2 82% modifications).
+- Density on words (events per year, exposure = years): additions 0.15 [-0.17, 0.47]; modifications 1.01 [0.66, 1.37]; removals 0.25 [-0.27, 0.77] (17 events). Without recodification gaps: additions 0.43 [0.07, 0.78]; modifications 0.70 [0.36, 1.05]. By group, modifications: G1 1.35 [0.72, 1.98], G2 2.21 [1.44, 2.97], G3 0.64 [0.37, 0.91], G4 1.00 [0.63, 1.37], G5 0.73 [0.27, 1.19].
+- Per match played (26 gaps): additions -1.15 [-1.45, -0.85]; modifications -0.66 [-0.85, -0.47]; removals -1.09 (11 events).
+
 ## 5. How this supports the three goals
 1. **Evolution in detail:** the event table, the era/gap tables and the figures in 4.1, on both axes; the aspect trees in 4.4.
 2. **Forces and origins:** the taxonomy (section 3), the origin and driver figures (4.2), the density-by-origin fits (4.3), and the era hazard table for the agent-based model.

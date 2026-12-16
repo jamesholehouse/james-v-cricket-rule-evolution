@@ -1,0 +1,11 @@
+subset,events,addition,addition_net_chars,modification,modification_net_chars,removal,removal_net_chars,relocation,relocation_net_chars
+all,588,146,78930,415,115787,17,-6127,10,204
+endogenous_play,147,27,31197,116,34043,2,-625,2,143
+endogenous_rulebook,378,104,40183,255,65132,12,-3086,7,53
+exogenous,37,9,5589,27,13651,0,0,1,8
+unknown,26,6,1961,17,2961,3,-2416,0,0
+G1,93,22,11758,70,30442,0,0,1,5
+G2,103,9,2080,84,4403,5,-1037,5,13
+G3,124,27,31747,93,18353,2,-625,2,143
+G4,39,9,5589,29,13561,0,0,1,8
+G5,223,79,27756,136,45580,7,-2049,1,35

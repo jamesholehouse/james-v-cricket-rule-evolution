@@ -37,6 +37,8 @@ How do the Laws of a sport change over time, and how far are the changes caused 
 
 Among events labelled with the final scheme, G3 fell from about half of all change before 1932 to about 10% after 2000, while G1 rose from about 17% to about 31% and G2 jumped to 32% in 2001-2020. Counts before 1932 are small, and the early labels used an older vocabulary, so treat the trend as a hypothesis. The groups are computed from the driver subtypes by a single table (`scripts/23_dynamics_groups.py`), so rugby can redefine the table without changing the code.
 
+**Additions versus modifications.** Each rule-content event also has an operation type: addition (new Law or provision, 25% of events), modification of an existing rule (71%) or removal (3%). Modifications add more net text (116,000 against 79,000 characters). In the density analysis, additions do not depend on rulebook size (0.15, -0.17 to 0.47) while modifications rise in proportion to it (1.01, 0.66 to 1.37); without recodification gaps the two exponents are 0.43 and 0.70, so the contrast is fragile. Rugby should report additions, modifications and removals separately (`scripts/26_additions_vs_changes.py`).
+
 ![density](figures/headline/H3_density_dependence.png)
 
 **5. Density dependence (Schulz).** Schulz (1998) argued that the rate at which organisations make new rules first rises and then falls as the rulebook fills, because the code becomes crowded and the demand for new rules is met. We asked the same question of the Laws using Poisson models of events per edition gap, with gap length as exposure and rulebook size (words) or matches played as the density measure.

@@ -158,3 +158,4 @@ the cricket work.
 - New: `scripts/23_dynamics_groups.py` (five derived mechanism groups, f12), `24_neutral_vs_adaptive.py` (Kimura-style tests, f13, exploratory), `25_headline_figures.py` (`figures/headline/H1-H3`).
 - Next: relabel the 298 v0.4-mapped rule-content events under v1.0 (era comparisons of G1/G3 depend on it); provision lifetimes and Law-level rate heterogeneity for the Kimura step.
 - Nothing from this session is committed or pushed.
+- 2026-12-16: added `scripts/26_additions_vs_changes.py` (additions vs modifications vs removals, f14, f15); `PROJECT_SUMMARY.md` rewritten to cover everything (shape of change, additions vs changes, origins, mechanisms, novel situations, Schulz density, aspect trees, sensitivity, Kimura reading); old figures kept in Appendix A.

@@ -1,0 +1,3 @@
+subset,class,x_variable,events,exponent,ci_low,ci_high
+all,addition,"words, without recodification gaps",94,0.4277893117481094,0.07107263282853393,0.7845059906676849
+all,modification,"words, without recodification gaps",169,0.700185053345548,0.35503512880761195,1.0453349778834842

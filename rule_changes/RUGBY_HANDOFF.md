@@ -47,6 +47,7 @@ Cricket subtypes that need rugby equivalents (suggestions to be checked by someo
 - betting_stakes, time_saving, professionalism: professionalism (1995) and broadcasting (television match official, game length) may be large exogenous or economic drivers. Define them before labelling.
 - legal_social, dress_fashion, equipment_manufacture (ball, boots, protective equipment): keep.
 - New rugby-specific processes to represent: **trial laws and experimental variations** (a change is trialled, then adopted, modified or dropped). Record the trial status as an extra field. This is directly useful for the fixation analysis (section 7): it gives proposed and rejected variants, which cricket lacks.
+- **Operation type** (`event_type`: new_law, new_provision, numeric_change, revision, rewording, removed_provision, law_removed, relocation, renumbering) is separate from the three axes and is kept the same in rugby, so additions, modifications and removals can be compared across sports (`scripts/26_additions_vs_changes.py`).
 - Scoring-value changes (the value of a try and other scores) and other rule-of-the-game constants are rule_content with a numeric change; the numeric audit applies.
 
 **Lessons from cricket that are costly to repeat**
@@ -112,6 +113,7 @@ Report in every analysis how many events in each era are expert-labelled, batch-
 | Rulebook growth: words against time and against matches | `19_forces_figures.py`, `25_headline_figures.py` | edition list; the matches file (see below) |
 | Origins of events, additions, net text | `19`, `25` | origin mapping `ORIGIN_BY_SUBTYPE` in `_taxonomy_v1.py` |
 | Sensitivity to definitions | `21_sensitivity.py` | the scenarios, which name cricket subtypes; the recodification set `{1835, 1884, 1947, 1980, 2000, 2010, 2017}` |
+| Additions, modifications, removals | `26_additions_vs_changes.py` | the event_type to class mapping |
 | Five dynamics groups | `23_dynamics_groups.py` | `MAP` and `ALT_MAP` |
 | Density dependence (Schulz): Poisson GLM, robust errors, exposure `log(years)`, covariate log words or log matches | `19`, `25` | era bins; edition years |
 | Constant-rate clock and per-site rate | `24_neutral_vs_adaptive.py` | recodification gaps |
